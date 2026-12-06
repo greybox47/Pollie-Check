@@ -222,16 +222,19 @@ function SpendDetail({ p }: { p: Person }) {
   const max = Math.max(...qs.map((q) => q.total));
   return (
     <div className="space-y-3">
-      <p className="text-sm text-muted">Office and travel costs paid for this person's office, as reported by the Independent Parliamentary Expenses Authority (IPEA). Staff travel is included; staff wages are not.</p>
-      {[...qs].sort((a, b) => b.q.localeCompare(a.q)).map((q) => {
+      <p className="text-sm text-muted">Tap a quarter to see what it was spent on. Office and travel costs paid for this person's office, as reported by the Independent Parliamentary Expenses Authority (IPEA). Staff travel is included; staff wages are not.</p>
+      {[...qs].sort((a, b) => b.q.localeCompare(a.q)).map((q, i) => {
         const f = SITE.meta.quarters[q.q];
         const cats = Object.entries(q.cats).sort((a, b) => b[1] - a[1]);
         return (
-          <details key={q.q} className="group">
+          <details key={q.q} className="group/q" open={i === 0}>
             <summary className="cursor-pointer list-none">
-              <div className="flex items-center justify-between text-sm">
+              <div className="flex items-center justify-between gap-2 text-sm">
                 <span>{quarterLabel(q.q)}</span>
-                <span className="font-semibold">{money(q.total)}<Src href={f?.file} label="data file" /></span>
+                <span className="flex items-center gap-1">
+                  <span className="font-semibold">{money(q.total)}<Src href={f?.file} label="data file" /></span>
+                  <ChevronDown className="size-4 shrink-0 text-subtle transition group-open/q:rotate-180" />
+                </span>
               </div>
               <div className="mt-1 h-2.5 rounded-full bg-bg-elevated">
                 <div className="h-2.5 rounded-full bg-primary" style={{ width: `${Math.max(2, (q.total / max) * 100)}%` }} />
