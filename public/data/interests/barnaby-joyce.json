@@ -1,0 +1,515 @@
+{
+ "name": "Barnaby Joyce",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/e5d/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Danglemah, NSW — Residential Rural Property",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Baradine, NSW — Rural Property",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 1,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "VANGUARD",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "ANZ",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "BOC",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "CBA",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "COL",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "IOO",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "VCX",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "WES",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "MAQUARIE BANK",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "5GN",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "AAC",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "APX",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "BHP",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "CBA",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "BOC",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "LYC",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "MQG",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "NAB",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "RMS",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "XYZ",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "WDS",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "1SN",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-05",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "trusts",
+   "label": "Trusts",
+   "one": "trust",
+   "many": "trusts",
+   "count": 1,
+   "others": [
+    "children"
+   ],
+   "entries": [
+    {
+     "t": "James Michael Joyce Trust — Testamentary Trust — Bloodline Beneficiary",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "James Michael Joyce Trust — Testamentary Trust — Bloodline Beneficiary",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Sebastian Joyce Trust — Share Investment — Master Sebastian Joyce (as trustee)",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Mortgage on rural property — RAB",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Overdraft on rural property — RAB",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Overdraft on stock — Westpac",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 3,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings — Westpac",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — NAB",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — Regional Australia Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Investment Account — CBA",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — Regional Australia Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — Macquarie",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Investment — CBA",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — Regional Australia Bank",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Stock and Crop",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Parliamentary Superannuation",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Suncorp Superannuation",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Sale of Stock and crops",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Sale of Stock",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Noted in previous declarations",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Noted in previous declarations",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 7,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "As noted in previous declaration.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Two nights accommodation at Hamilton Island (20 Sep 2025 & 21 Sep 2025) provided by Stanbroke Pastoral Company.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-30",
+     "unsure": false
+    },
+    {
+     "t": "Two nights accommodation at Hamilton Island (20 Sep 2025 & 21 Sep 2025) provided by Stanbroke Pastoral Company.",
+     "who": "partner",
+     "src": "added",
+     "date": "2025-09-30",
+     "unsure": false
+    },
+    {
+     "t": "Return flight from Sunshine Coast Airport to Mount Isa Airport to accompany One Nation Leader to meet with flood impacted communities. Provided by Hancock Prospecting Pty Ltd. 10/01/2026.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-12",
+     "unsure": false
+    },
+    {
+     "t": "Lunch provided by the Daily Telegraph - 29.1.2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-30",
+     "unsure": false
+    },
+    {
+     "t": "13 April 2026 - Flight from Brisbane to Sydney - Provided by Hancock Prospecting Pty Ltd.\nNo cost to taxpayer.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-04-29",
+     "unsure": false
+    },
+    {
+     "t": "Part Funded International Airfares - (Tamworth/London/Tamworth),\nAccommodation, Hospitality (4 nights) and conference membership -\nprovided by Alliance for Responsible Citizenship Conference 2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-13",
+     "unsure": false
+    },
+    {
+     "t": "Part Funded International Airfares - (Tamworth/London/Tamworth),\nAccommodation, Hospitality (4 nights) and conference membership -\nprovided by Alliance for Responsible Citizenship Conference 2026",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-07-13",
+     "unsure": false
+    },
+    {
+     "t": "Admission ticket to Game 3, 2026 State of Origin Brisbane and hospitality (8 July 2026). Provided by Woodham Petroleum Pty Ltd.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-21",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 7,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Qantas Chairman's Lounge",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "National Party NSW",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Tamworth RSL Sub Branch",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Tamworth Business Chamber",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Tamworth Jockey Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "West Tamworth Leagues Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Bundarra Sport & Recreation Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "University of New England Standing Committee of Convocation Committee Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2025-08-15"
+    },
+    {
+     "t": "Qantas Chairman's Lounge",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

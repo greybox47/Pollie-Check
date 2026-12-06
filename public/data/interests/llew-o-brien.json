@@ -1,0 +1,250 @@
+{
+ "name": "Llew O'Brien",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/265991/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Chatsworth, Qld — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Chatsworth, Qld — Residential",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Chatsworth, Qld — Rural Land",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mortgage — NAB",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Credit Cards — NAB",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage — NAB",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 5,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings — NAB",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — NAB",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — NAB",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — Police Cr Union",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — ING",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — NAB",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — NAB",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — NAB",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — NAB",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — Police Cr Union",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Motorbike",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Car",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Flights from Brisbane to Perth on 21 October and from Perth to Canberra on 25 October provided by the Right to Life Association of WA.",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-11-23",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 9,
+   "others": [],
+   "entries": [
+    {
+     "t": "Noosa Chamber of Commerce",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Cooroy Chamber of Commerce",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Gympie Chamber of Commerce",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Murgon Business Development Assn",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "LNP",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Patron, PTSD Dogs",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Murgon RSL",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Gympie RSL",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Sunshine Beach Surf Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

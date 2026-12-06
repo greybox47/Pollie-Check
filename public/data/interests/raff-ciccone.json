@@ -1,0 +1,284 @@
+{
+ "name": "Raff Ciccone",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/281503",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Huntingdale, VIC — Investment",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Oakleigh East, VIC — Investment",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Melbourne, VIC — Residential",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "CICC1 Pty Ltd ATF The Ciccone Trust",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "trusts",
+   "label": "Trusts",
+   "one": "trust",
+   "many": "trusts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Joint beneficiary — CICC1 Pty Ltd ATF The Ciccone Trust — Property investment (as trustee)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Joint beneficiary — CICC1 Pty Ltd ATF The Ciccone Trust — Property investment",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "registeredDirectorshipsOfCompanies",
+   "label": "Company directorships",
+   "one": "directorship",
+   "many": "directorships",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "As Trustee for The Ciccone Trust — CICC1 Pty Ltd",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "National Australia Bank — Mortgage on investment property",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "National Australia Bank — Mortgage on residential property",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Bank of Melbourne — Savings",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "National Australia Bank — Savings",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "National Australia Bank — Investments",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Superannuation - Retail Employees Superannuation Trust (REST)",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Rental income",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "ASTRA television subscription in electorate office",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Qantas Chairman’s lounge",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Australia Beyond lounge",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 9,
+   "others": [],
+   "entries": [
+    {
+     "t": "2 x tickets and hospitality to Collingwood v Brisbane Lions on 20 September 2025 at the Melbourne Cricket Ground guest of the Australian Football League",
+     "who": null,
+     "src": "added",
+     "date": "2025-10-19",
+     "unsure": false
+    },
+    {
+     "t": "1 x ticket and hospitality to Caulfield Cup Carnival on 15 October 2025 at the Caulfield Racecourse guest of the Melbourne Racing Club",
+     "who": null,
+     "src": "added",
+     "date": "2025-10-19",
+     "unsure": false
+    },
+    {
+     "t": "1 x ticket and hospitality to Derby Day on 1 November 2025 at the Flemington Racecourse guest of the Victoria Racing Club",
+     "who": null,
+     "src": "added",
+     "date": "2025-11-16",
+     "unsure": false
+    },
+    {
+     "t": "2 x ticket and hospitality to the Australian Open on 30 January 2026 at Melbourne Park guest of Sportsbet",
+     "who": null,
+     "src": "added",
+     "date": "2026-02-05",
+     "unsure": false
+    },
+    {
+     "t": "1 x ticket and hospitality to Caulfield Blue Diamond on 21 February 2026 at the Caulfield Racecourse guest of the Melbourne Racing Club",
+     "who": null,
+     "src": "added",
+     "date": "2026-03-13",
+     "unsure": false
+    },
+    {
+     "t": "2 x tickets to St Kilda v Collingwood on 8 March 2026 at the Melbourne Cricket Ground guest of the Australian Football League",
+     "who": null,
+     "src": "added",
+     "date": "2026-04-03",
+     "unsure": false
+    },
+    {
+     "t": "1 x ticket and hospitality to Warrnambool May Racing Carnival on 7 May 2026 at the Warrnambool Racecourse guest of the Warrnambool Racing Club",
+     "who": null,
+     "src": "added",
+     "date": "2026-05-25",
+     "unsure": false
+    },
+    {
+     "t": "2 x tickets to Geelong v Collingwood on 9 May 2026 at the Melbourne Cricket Ground guest of the Weekly Times",
+     "who": null,
+     "src": "added",
+     "date": "2026-05-25",
+     "unsure": false
+    },
+    {
+     "t": "1 x ticket and hospitality to Caulfield Cup on 17 October 2026 at the Caulfield Racecourse guest of the Melbourne Racing Club",
+     "who": null,
+     "src": "added",
+     "date": "2026-11-05",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "officeHolderDonating",
+   "label": "Groups they hold office in or donate to",
+   "one": "group",
+   "many": "groups",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Member of the Australian Labor Party National Executive",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member of the Australian Labor Party (Victorian Branch)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member of RSL Victoria (Affiliate)",
+     "who": null,
+     "src": "added",
+     "date": "2025-12-19",
+     "unsure": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,324 @@
+{
+ "name": "Madonna Jarrett",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/298574/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Personal loan - camper — RACV Finance",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Personal loan (with spouse) — Wai Cheung Choi",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-06-26"
+    },
+    {
+     "t": "Vehicle Lease — SG Fleet",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Credit card — Citibank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 3,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings (with spouse) — St George",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — Commonwealth Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings (with spouse) — Citibank US",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — Lloyds Bank UK",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — NAB",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "HSBC account",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-06-26",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 6,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Car",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Camper trailer",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation Zurich",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation - Q Super (ART)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation - Vivium",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "US 401K pension",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation - Commonwealth super",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation - Q super (ART)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation - Mercer",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Employed by Hawker Britton",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "T shirt, cap, stubby coolers, bottle of gin - Lion Group - 27 August 2025",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-19",
+     "unsure": false
+    },
+    {
+     "t": "T shirt, cap, stubby coolers, bottle of gin - Lion Group - 27 August 2025",
+     "who": "partner",
+     "src": "added",
+     "date": "2025-09-19",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Event hosted by Endeavour Group 23 July 2025",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-19",
+     "unsure": false
+    },
+    {
+     "t": "2 X tickets mid winter ball from Lion 27 August 2025",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-19",
+     "unsure": false
+    },
+    {
+     "t": "Unrequested flight upgrade from Qantas on 11 November 2026 - Brisbane to Canberra.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-17",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 7,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "United Workers Union",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Labor Party",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Queensland Irish Association",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Suncorp Stadium",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Brisbane Broncos",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "United Workers Union",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Labor Party",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Queensland Irish Association",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Suncorp Stadium",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Richmond Football Club",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Chairman's Lounge Qantas",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-19",
+     "unsure": false
+    },
+    {
+     "t": "Virgin Lounge Membership",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-26",
+     "unsure": false
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

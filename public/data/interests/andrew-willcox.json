@@ -1,0 +1,1154 @@
+{
+ "name": "Andrew Willcox",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/286535/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 4,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mt St John - Townsville — Owner/Landlord",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Garbutt - Townsville — Owner/Landlord",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Currajong - Townsville — Owner/Landlord",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Bowen — Residential Owner Occupied",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mt St John - Townsville — Owner/Landlord",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Garbutt - Townsville — Owner/Landlord",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Currajong - Townsville — Owner/Landlord",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Bowen — Residential Owner Occupied",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 18,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "A & R Land Pty Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "AJRW Investments Pty Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "A & R Property Development Pty Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "AR Supa Management Pty Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "A & R Willcox Pty Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "JSTW Holdings Pty Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "JSTW Properties Pty Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "OAG Properties Pty Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "OAG Holdings Pty Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "OAG Investments Pty Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "R & A Corporation Pty Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rayand Pty Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rayandwill Pty Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rayandwill Land Pty Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rayandwill Investments Pty Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rayandwill Properties Pty Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rayandwill Holdings Pty Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "JSTW Land Pty Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Telstra Corp Limited",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Better Shares Global Sustainability Leaders ETF",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "A & R Land Pty Ltd",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "AJRW Investments Pty Ltd",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "A & R Property Development Pty Ltd",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "AR Supa Management Pty Ltd",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "A & R Willcox Pty Ltd",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "JSTW Holdings Pty Ltd",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "JSTW Properties",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "OAG Properties Pty Ltd",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "OAG Investments Pty Ltd",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "R & A Corporation Pty Ltd",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rayand Pty Ltd",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rayandwill Pty Ltd",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rayandwill Holdings Pty Ltd",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rayandwill Investments Pty Ltd",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rayandwill Properties Pty Ltd",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rayandwill Land Pty Ltd",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "JSTW Land Pty Ltd",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "trusts",
+   "label": "Trusts",
+   "one": "trust",
+   "many": "trusts",
+   "count": 17,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "The Fun Trust — Investment Entity — Beneficiary",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Fun Trust No 2 — Investment Entity — Beneficiary",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Fun Trust No 3 — Investment Entity — Beneficiary",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Georgia Trust — Investment Entity — Beneficiary",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Georgia Trust No 2 — Investment Entity — Beneficiary",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Georgia Trust No 3 — Investment Entity — Beneficiary",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Owen Trust — Investment Entity — Beneficiary",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Owen Trust No 2 — Investment Entity — Beneficiary",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Owen Trust No 3 — Investment Entity — Beneficiary",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Jack Willcox Trust — Investment Entity — Beneficiary",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Jack Willcox Trust No 2 — Investment Entity — Beneficiary",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Shannon Willcox Trust — Investment Entity — Beneficiary",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Shannon Willcox Trust No 2 — Investment Entity — Beneficiary",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Tom Willcox Trust — Investment Entity — Beneficiary",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Tom Willcox Trust No 2 — Investment Entity — Beneficiary",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The A & R Investment Trust — Finance Entity — Beneficiary",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Willcox Trading Trust — Property Management — Beneficiary",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Fun Trust — Investment Entity — Beneficiary",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Fun Trust No 2 — Investment Entity — Beneficiary",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Fun Trust No 3 — Investment Entity — Beneficiary",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Georgia Trust — Investment Entity — Beneficiary",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Georgia Trust No 2 — Investment Entity — Beneficiary",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Georgia Trust No 3 — Investment Entity — Beneficiary",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Owen Trust — Investment Entity — Beneficiary",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Owen Trust No 2 — Investment Entity — Beneficiary",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Owen Trust No 3 — Investment Entity — Beneficiary",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Jack Willcox Trust — Investment Entity — Beneficiary",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Jack Willcox Trust No 2 — Investment Entity — Beneficiary",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Shannon Willcox Trust — Investment Entity — Beneficiary",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Shannon Willcox Trust No 2 — Investment Entity — Beneficiary",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Tom Willcox Trust — Investment Entity — Beneficiary",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Tom Willcox Trust No 2 — Investment Entity — Beneficiary",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The A & R Investment Trust — Finance Entity — Beneficiary",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Willcox Trading Trust — Property Management — Beneficiary",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "registeredDirectorshipsOfCompanies",
+   "label": "Company directorships",
+   "one": "directorship",
+   "many": "directorships",
+   "count": 17,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "A & R Land Pty Ltd — Trustee Company",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "AJRW Investments Pty Ltd — Trustee Company",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "A & R Property Development Pty Ltd — Trustee Company",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "AR Supa Management Pty Ltd — Trustee Company",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "A & R Willcox Pty Ltd — Trustee Company",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "JSTW Holdings Pty Ltd — Trustee Company",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "JSTW Properties — Trustee Company",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "OAG Properties Pty Ltd — Trustee Company",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "OAG Investments Pty Ltd — Trustee Company",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "R & A Corporation Pty Ltd — Trustee Company",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rayand Pty Ltd — Passive Investments",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rayandwill Pty Ltd — Trustee Company",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rayandwill Holdings Pty Ltd — Trustee Company",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rayandwill Investments Pty Ltd — Trustee Company",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rayandwill Properties Pty Ltd — Trustee Company",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rayandwill Land Pty Ltd — Trustee Company",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "JSTW Land Pty Ltd — Trustee Company",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "A & R Land Pty Ltd — Trustee Company",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "AJRW Investments Pty Ltd — Trustee Company",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "A & R Property Development Pty Ltd — Trustee Company",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "AR Supa Management Pty Ltd — Trustee Company",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "A & R Willcox Pty Ltd — Trustee Company",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "JSTW Holdings Pty Ltd — Trustee Company",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "JSTW Properties — Trustee Company",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "OAG Properties Pty Ltd — Trustee Company",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "OAG Investments Pty Ltd — Trustee Company",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "R & A Corporation Pty Ltd — Trustee Company",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rayand Pty Ltd — Passive Investments",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rayandwill Pty Ltd — Trustee Company",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rayandwill Holdings Pty Ltd — Trustee Company",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rayandwill Investments Pty Ltd — Trustee Company",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rayandwill Properties Pty Ltd — Trustee Company",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rayandwill Land Pty Ltd — Trustee Company",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "JSTW Land Pty Ltd — Trustee Company",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "partnerships",
+   "label": "Partnerships",
+   "one": "partnership",
+   "many": "partnerships",
+   "count": 5,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "The Jack, Shannon & Tom Partnership No 1 — Beneficiary of Partners Trust — Property Investment",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Jack, Shannon & Tom Partnership No 2 — Beneficiary of Partners Trust — Property Investment",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Georgia Owen Fun Partnership — Beneficiary of Partners Trust — Property Investment",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Georgia Owen Fun Partnership No 2 — Beneficiary of Partners Trust — Property Investment",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Georgia Owen Fun Partnership No 3 — Beneficiary of Partners Trust — Property Investment",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Jack, Shannon & Tom Willcox Partnership No 1 — Beneficiary of Partners Trust — Property Investment",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Jack, Shannon & Tom Willcox Partnership No 2 — Beneficiary of Partners Trust — Property Investment",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Georgia Owen Fun Partnership — Beneficiary of Partners Trust — Property Investment",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Georgia Owen Fun Partnership No 2 — Beneficiary of Partners Trust — Property Investment",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Georgia Owen Fun Partnership No 3 — Beneficiary of Partners Trust — Property Investment",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "investments",
+   "label": "Investments",
+   "one": "investment",
+   "many": "investments",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Shareholder — AMP",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Commercial Loan — Bendigo Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Commercial Loan — Bendigo Loan",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 13,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings Account — WBC",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Account — WBC",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Account — WBC",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Account — WBC",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Account — WBC",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Maxi Fund — WBC",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Account — WBC",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Account — WBC",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Account — WBC",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Account — WBC",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Account — WBC",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Statement Account — Bendigo Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Account — WBC",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Account — WBC",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Account — WBC",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Account — WBC",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Account — WBC",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Maxi Fund — WBC",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Account — WBC",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Account — WBC",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Account — WBC",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Account — WBC",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Account — WBC",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Account — CBA",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Statement Account — Bendigo Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Term Deposit - WBC",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-07",
+     "unsure": false
+    },
+    {
+     "t": "Term Deposit - WBC",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-05-07",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Dividends - Bowen Farmers Transport Pty Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Foxtel Subscription",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 5,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "QANTAS Chairmans Lounge Membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Australia Beyond Membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Ticket and accommodation for Cowboys v Bulldogs game - 12 July 25 - Bravus Mining & Resources",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Ticket and accommodation for Cowboys v Bulldogs game - 12 July 25 - Bravus Mining & Resources",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Ticket for Brisbane Ashes Cricket Series - 5 December 25 - RACQ",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-30",
+     "unsure": false
+    },
+    {
+     "t": "Ticket & accommodation for Cowboys v Tigers game - 29 August 2026 - Bravus Mining & Resources",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-11",
+     "unsure": false
+    },
+    {
+     "t": "Ticket & accommodation for Cowboys v Tigers game - 29 August 2026 - Bravus Mining & Resources",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-09-11",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 5,
+   "others": [],
+   "entries": [
+    {
+     "t": "Bowen Pistol Club - Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Kennedy Masonic Lodge - Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "National Servicemen's Association of Australia - Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Chamber of Commerce Mackay - Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "LNP - Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

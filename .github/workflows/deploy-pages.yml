@@ -1,0 +1,74 @@
+name: Publish the site
+
+# Runs when code or data is pushed to main, and is called by the weekly refresh.
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the latest code and data
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install the checker's tools
+        run: pip install beautifulsoup4 lxml
+
+      - name: Gatekeeper - data checks (stops here if anything is wrong)
+        run: python pipeline/check.py
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install site tools
+        run: npm ci
+
+      - name: Work out the site address from GitHub's Pages settings
+        id: pages
+        uses: actions/configure-pages@v5
+
+      - name: Build the site
+        env:
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          VITE_REPORT_URL: https://github.com/${{ github.repository }}/issues/new?title=Correction:%20&body=What%27s%20wrong%3F%0A%0ALink%20to%20the%20official%20source%3A%0A
+        run: |
+          npm run build
+          cp dist/index.html dist/404.html
+
+      - name: Upload the site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./dist
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Publish
+        id: deployment
+        uses: actions/deploy-pages@v4

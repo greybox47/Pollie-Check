@@ -1,0 +1,202 @@
+{
+ "name": "Glenn Sterle",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/e68",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Kardinya WA — Residential",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Kingston ACT — Residential/Investment",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Kingston ACT — Investment",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Bankwest — Mortgage on Investment/Residential Property",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Bankwest — Mortgage on Investment Property",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 5,
+   "others": [],
+   "entries": [
+    {
+     "t": "Westpac — 2 X Joint Savings Accounts",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Bankwest — Joint Savings Account",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Bankwest — Savings Account",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Westpac — Credit Card",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "American Express — Credit Card",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "TWU Superannuation Account",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Foxtel Subscription - Electorate Office",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Complimentary Membership - Qantas Chairman's Lounge",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Complimentary Membership - The Club Virgin Australia",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "Travel to Bangkok (18/11/25 - 21/11/25) which included airfares, accommodation and hospitality to open 4 Season Co’s latest supplement warehouse provided by 4 Season Company Pty Ltd.",
+     "who": null,
+     "src": "added",
+     "date": "2025-11-26",
+     "unsure": false
+    },
+    {
+     "t": "Accommodation and Hospitality supplied by Victorian Transport Association to attend their state conference on Sunday 22 March at Silverwater Resort San Remo",
+     "who": null,
+     "src": "added",
+     "date": "2026-03-30",
+     "unsure": false
+    },
+    {
+     "t": "Accommodation and hospitality supplied by TWU NSW to attend their 2026 Delegates Conference on 26-28 August 2026 at Rooty Hill NSW",
+     "who": null,
+     "src": "added",
+     "date": "2026-09-09",
+     "unsure": false
+    },
+    {
+     "t": "Return flights provided by Crestlink from Broome to Koolan Island and Cockatoo Island for a site visit on Monday, 5 October 2026.",
+     "who": null,
+     "src": "added",
+     "date": "2026-10-14",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "officeHolderDonating",
+   "label": "Groups they hold office in or donate to",
+   "one": "group",
+   "many": "groups",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Australian Labor Party - Donor",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Member TWU WA Branch",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Medibank Private",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  }
+ ]
+}

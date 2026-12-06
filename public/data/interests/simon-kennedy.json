@@ -1,0 +1,440 @@
+{
+ "name": "Simon Kennedy",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/267506/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Maroubra — Investment",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Maroubra — Investment",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Residential Home - Sutherland Shire",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-19",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Taj Kaia Super Pty Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Jolt Australia",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Routing Company",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "registeredDirectorshipsOfCompanies",
+   "label": "Company directorships",
+   "one": "directorship",
+   "many": "directorships",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Taj Kaia Super Pty Ltd — Self managed super",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Banksia Growth Pty Ltd — Investment Company",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "investments",
+   "label": "Investments",
+   "one": "investment",
+   "many": "investments",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Managed funds: Blackbird Venture Fund; Compass Private Investment Fund",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-08",
+     "unsure": false
+    },
+    {
+     "t": "SMSF: BarenJoey First Ag Credit Fund, SecondQuarter Fund, IREN, Infravision, Pacific Equities Mines,",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-13",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 4,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mortgage — Heritage Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Credit Card — Heritage Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Credit Card — Amazon",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Credit Card — Bank West",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage — Heritage Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Credit Card — Heritage Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Credit Card — Chase",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Resi Mac Mortgage",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-05-21",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 3,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings Accounts — Heritage Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Account — Bank of America",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Retirement/ Superannuation Fund, USA — MIO",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Accounts — Heritage Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Saving Account — Bank of America",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Salary from UNSW",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Salary from NSW Health",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 8,
+   "others": [],
+   "entries": [
+    {
+     "t": "Complementary home tickets to St George Dragons Rugby League Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Complementary home tickets to Cronulla-Sutherland Sharks Rugby League Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Complementary home tickets to Canterbury-Bankstown Bulldogs Rugby League Club Complimentary Foxtel account",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "NRL Finals Tickets supplied by the NRL.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-19",
+     "unsure": false
+    },
+    {
+     "t": "Cronulla Sharks Signed Jersey",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-13",
+     "unsure": false
+    },
+    {
+     "t": "Globe Clothing & Accessories (Steve Hill)",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-29",
+     "unsure": false
+    },
+    {
+     "t": "Football Australia Tickets and Hotel Room",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-29",
+     "unsure": false
+    },
+    {
+     "t": "Canterbury Bulldogs Tickets",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-29",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 3,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Complementary Access to Qantas Airways Chairmen's Lounge",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Complementary Access to Virgin Airways Lounge",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Complementary Access to Virgin Airways Lounge",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Complementary Access to Qantas Airways Chairman's Lounge",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Complimentary Australian Open Tickets from Tennis Australia",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-19",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 5,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Membership of the Liberal Party of Australia, NSW Division",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Honorary Membership of Elouera Surf Life Saving Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Membership of the Gymea Bowling Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Membership of the Cronulla RSL",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Membership of the Ramsgate RSL",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Membership of the Liberal Party of Australia, NSW Division",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australasian Society for HIV, Viral Hepatitis and Sexual Health Medicine",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australasian Society of Infectious Diseases",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "International Immunocompromised Host Society",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Attendance at the McKinnon Institute for Political Leadership's 2025 Advanced Political Leadership programme.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "￿Fawkes capital fund",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-21",
+     "unsure": false
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

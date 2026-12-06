@@ -1,0 +1,520 @@
+{
+ "name": "Louise Miller-Frost",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/296272/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 5,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Cumberland Park — residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Glynde — family residence",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Goolwa — investment",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "McCracken — investment",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Cumberland Park — residential",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Glynde — family residence",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Crafers — family residence",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Canberra (residential)",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-03",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "trusts",
+   "label": "Trusts",
+   "one": "trust",
+   "many": "trusts",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Soaring Eagle Holdings — Trustee for the Cheater Family Trust #2 — sole director and shareholder",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "registeredDirectorshipsOfCompanies",
+   "label": "Company directorships",
+   "one": "directorship",
+   "many": "directorships",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Belair Primary School — community member, Governing Council",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Soaring Eagle Holdings — trustee of family trust",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Kim C Consulting — consulting services and directorships",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Flinders University Governing Council",
+     "who": "partner",
+     "src": "removal",
+     "removed": "2026-11-03",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mortgages on residential and investment properties — Macquarie Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on residential and investment properties — Macquarie Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings / transaction account — Peoples Choice Credit Union",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — Colonial First Choice",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings / transaction account — NAB",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Business Account Kim C Consulting — NAB",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Business Account Soaring Eagle Holdings — NAB",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Car",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "superannuation: Hostplus",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Car",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "superannuation: Australian Super and Super SA",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Consulting and directorships",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "PWC retired partner pension",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Qantas Chairman's Lounge Membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Lounge Membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Invitation and hospitality to SANFL game at Adelaide Oval for self plus spouse\nInvitation and hospitality to SANFL Grand Final at Adelaide Oval for self plus spouse",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-24",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Save the Children delegation to East Timor to view Australian Aid funded programs (funded via Gates Foundation donation to save The Children)",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-10",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 19,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Glenelg Football Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Blackwood Football Club Axeman’s Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Fringe Donors Circle",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "SA Film Corp Screen Circle",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "StateTheatre Dramatic Women",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Jam Factory",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rotary Club of Holdfast Bay (honorary)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mitcham Historical Society",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Vice Patron, Somerton Surf Life Saving Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Patron, Adelaide Hills Choral Society",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Friends of Belair National Park",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Friends of Old Government House",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Services Union",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "United Workers Union",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Impact 100",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Adelaide Crows Football Club",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Netherby Tennis Club",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Kingswood Tennis Club",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Reade Park Tennis Club",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "OzFish",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-04",
+     "unsure": false
+    },
+    {
+     "t": "Rotary Club of Holdfast Bay - honorary member",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-15",
+     "unsure": false
+    },
+    {
+     "t": "Operation Flinders Foundation",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-02",
+     "unsure": false
+    },
+    {
+     "t": "Holdfast Bay Residents Alliance",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-03",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Chair Alwyndor Management Committee",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member, Advisory Board Sarah Group Holdings",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Board Member, Australian Unity Limited",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Board Member, RAA and RAA Insurance",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Chair Audit, Finance, Investment and Risk Committee, Minda Inc",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member Governing Council, Flinders University, and Chair Advisory Board for the College of Government, Business and Law",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Return to Work SA",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Warriparinga Advisory Team (representing Southern Cultural Immersion)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member of SA NT State Advisory Council for the Committee for Economic Development Australia (CEDA)",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-11-03",
+     "unsure": false
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

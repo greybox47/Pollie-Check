@@ -1,0 +1,194 @@
+{
+ "name": "Anne Aly",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/13050/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Madeley, WA — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Madeley, WA — Residential",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Hyperpower Pty Ltd",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Superannuation Fund",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation Fund",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Lending rights from books previously authored",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Salary for employment",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-09-09"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 3,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Qantas Chairman’s Lounge membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Club membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Qantas Chairman’s Lounge membership",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Club membership",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "10 x tickets to Perth Ashes Day 1 for Local Junior Cricket Clubs - gifted by Westpac Bank. Donated to Ballajura Landsdale Cricket Club. Total value $1900.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-09",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "2x tickets to Midwinter Ball 2026 from eBay",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-09",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Member of Australian Labor Party (ALP) and United Workers Union (UWU)",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-09",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 0,
+   "others": [],
+   "entries": [
+    {
+     "t": "Employed at the WA Corruption and Crime Commission",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-09-09"
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

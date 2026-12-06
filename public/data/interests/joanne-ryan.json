@@ -1,0 +1,276 @@
+{
+ "name": "Joanne Ryan",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/249224/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Werribee, Victoria — Residential (Joint with Partner",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Werribee, Victoria — Residential (Joint with Partner)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "JRJM One Pty Ltd (Private Company) - 5 Shares",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "JRJM One Pty Ltd (Private Company) - 5 Shares",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "trusts",
+   "label": "Trusts",
+   "one": "trust",
+   "many": "trusts",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "JRJM Family Trust — Residential Investment — Beneficiary",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "JRJM Family Trust — Residential Investment — Beneficiary",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "registeredDirectorshipsOfCompanies",
+   "label": "Company directorships",
+   "one": "directorship",
+   "many": "directorships",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "JRJM One Pty Ltd — Property Investment",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mortgage on Residence (with Partner) — National Australia Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on Residential Investment (with Partner) — National Australia Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on Residence (with Partner) — National Australia Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on Residential Investment (with Partner) — National Australia Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 3,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Transaction Account (Joint with Partner) — National Australia Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Transaction Account (Joint with Partner) — National Australia Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Account — Great Southern Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Transaction Account (Joint with Partner) — National Australia Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Transaction Account (Joint with Partner) — National Australia Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "2 Tickets to 2025 Suncorp Super Netball Grand Final Lunch and Match in Melbourne on Saturday 2nd August 2025 as guest of Netball Australia.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-21",
+     "unsure": false
+    },
+    {
+     "t": "Pre game hospitality for 2 guests from Melbourne Vixens at Suncorp Super Netball Grand Final.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-21",
+     "unsure": false
+    },
+    {
+     "t": "2 Tickets to Constellation Cup with hospitality at John Cain Arena on Saturday 17th October 2025 as guest of Netball Australia.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-19",
+     "unsure": false
+    },
+    {
+     "t": "2 Tickets to 2026 Suncorp Super Netball Grand Final Lunch and Match\nat John Cain Arena in Melbourne on Saturday 4th July 2026 as guest of Netball Australia.\nPost game hospitality for 2 guests from Melbourne Vixens at Suncorp\nSuper Netball Grand Final.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-04",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 6,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Member - Australian Labor Party VIC Division",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member - Australian Workers Union",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member and Ambassador - Melbourne Vixens",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Membership - Qantas Chairmans Lounge",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Membership - Virgin Velocity Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Membership - National Press Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Membership - Virgin Velocity Club",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Membership - National Press Club",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2025-08-21"
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

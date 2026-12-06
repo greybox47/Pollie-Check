@@ -1,0 +1,237 @@
+{
+ "name": "Bob Katter",
+ "source": "https://static.aph.gov.au/-/media/03_Senators_and_Members/32_Members/Register/48p/KN/Katter_48P.pdf?rev=f4c0af70059e4f12ad239ee385296746&hash=F4C4AD0016530BF8EE16F56EE7DD1C28",
+ "checked": "2026-12-05",
+ "read": "2026-12-06",
+ "kind": "house-transcribed",
+ "how": "Parliament published this statement as pictures of paper pages, not text. We copied it by hand, word for word, and checked every word twice.",
+ "cats": [
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "A number of AMP shares",
+     "who": "self",
+     "asWritten": false,
+     "page": 2,
+     "src": "statement"
+    },
+    {
+     "t": "She does not provide me with this information – regards this as personal business and I respect her wishes in these matters",
+     "who": "partner",
+     "asWritten": false,
+     "page": 2,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "trusts",
+   "label": "Trusts",
+   "one": "trust",
+   "many": "trusts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "I may have some interest in cattle operations in the gulf. Also I have close friends and relatives that will benefit directly and indirectly with the creation and opening up of the beef highway into Indonesia and China.",
+     "who": "self",
+     "asWritten": false,
+     "crossed": true,
+     "page": 2,
+     "src": "statement"
+    },
+    {
+     "t": "And in mining nothing definite at this stage but I intend to take up old mining tenements discovered by myself prior to going into Parliament and involve myself in other mining activities but there are no specifics at this stage.",
+     "who": "self",
+     "asWritten": false,
+     "page": 2,
+     "src": "statement"
+    },
+    {
+     "t": "My wife has an interest in a trust that has interests in some cattle operations in Cape York.",
+     "who": "partner",
+     "asWritten": false,
+     "crossed": true,
+     "page": 2,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Loans — ANZ, Commonwealth, NAB, Metway and others",
+     "who": "self",
+     "asWritten": false,
+     "page": 3,
+     "src": "statement"
+    },
+    {
+     "t": "I assume that my wife has property loans and other loans — She does business with the above and other banks from time to time",
+     "who": "partner",
+     "asWritten": false,
+     "page": 3,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "The usual saving and cheque accounts — ANZ, Commonwealth, Westpac etc.",
+     "who": "self",
+     "asWritten": false,
+     "page": 4,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Part ownership of a rental property in Charters Towers",
+     "who": "self",
+     "asWritten": false,
+     "page": 4,
+     "src": "statement"
+    },
+    {
+     "t": "None of the present that I can think of",
+     "who": "partner",
+     "asWritten": false,
+     "page": 4,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Refer to page 2,2 (I) \"Family and business trust and nominee companies\"",
+     "who": "self",
+     "asWritten": false,
+     "page": 4,
+     "src": "statement"
+    },
+    {
+     "t": "I may from time to time get royalties from book sales.",
+     "who": "self",
+     "asWritten": false,
+     "page": 4,
+     "src": "statement"
+    },
+    {
+     "t": "Income from investment properties",
+     "who": "partner",
+     "asWritten": false,
+     "page": 4,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Use of a private aircraft from time to time, sometimes during election campaigns – probably not happening these days.",
+     "who": "self",
+     "asWritten": false,
+     "page": 5,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "I have in-laws that have extensive dealings with Government.",
+     "who": "self",
+     "asWritten": false,
+     "page": 5,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Some members of my family have interests in cattle",
+     "who": "self",
+     "asWritten": false,
+     "page": 5,
+     "src": "statement"
+    }
+   ]
+  }
+ ],
+ "transcription": {
+  "copied": "2026-12-06",
+  "pages": 6,
+  "how": "Typed form, printed and scanned (no text layer). Copied word for word from the page images, including the member's own spelling.",
+  "checked": "Each page read at 200-300 dpi, then every typed word checked against a separate machine reading (Tesseract OCR) of the same page. Hand-drawn marks checked by eye at high zoom.",
+  "notes": [
+   "Page 2: the two cattle paragraphs (the member's and his wife's) have a hand-drawn line through them on the form. They are shown crossed out, as on the form, and not counted.",
+   "Page 6: the alterations page says N/A for additions and deletions, dated 26/08/25.",
+   "Section 3 (property), spouse row: left blank on the form."
+  ],
+  "copiedFrom": "https://static.aph.gov.au/-/media/03_Senators_and_Members/32_Members/Register/48p/KN/Katter_48P.pdf?rev=f4c0af70059e4f12ad239ee385296746&hash=F4C4AD0016530BF8EE16F56EE7DD1C28",
+  "formChanged": false,
+  "copyFile": "config/transcriptions/katter.json"
+ },
+ "warnings": []
+}

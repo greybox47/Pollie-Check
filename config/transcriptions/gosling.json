@@ -1,0 +1,72 @@
+{
+  "name": "Luke Gosling",
+  "mpid": "245392",
+  "source": "https://static.aph.gov.au/-/media/03_Senators_and_Members/32_Members/Register/48p/GJ/Gosling_48P.pdf?rev=ddfb21f111ee479e8a5c4a7dd6626524&hash=2390DE68517173F8F93C6FF96C395BAF",
+  "pages": 7,
+  "transcribed": "2026-12-06",
+  "how": "Pages 1-6 are phone photos of a printed form; page 7 is a scan. No text layer. Copied word for word from the page images, including the member's own spelling.",
+  "checked": "Each page read at full resolution, then every typed word checked against a separate machine reading (Tesseract OCR) of the same page. Handwriting and hand-drawn lines checked by eye at high zoom.",
+  "sections": {
+    "3": [
+      {"who": "self", "page": 2, "fields": [["Location", "Ludmilla, NT"], ["Purpose for which owned", "Family Home"]]},
+      {"who": "partner", "page": 2, "fields": [["Location", "Same as above"], ["Purpose for which owned", "Jointly own the family home above"]]}
+    ],
+    "6": [
+      {"who": "self", "page": 3, "fields": [["Nature of liability", "Home loan mortgage"], ["Creditor", "AFG Homeloans"]]},
+      {"who": "partner", "page": 3, "fields": [["Nature of liability", "As above"], ["Creditor", "Mortgage is in joint account"]]}
+    ],
+    "8": [
+      {"who": "self", "page": 3, "fields": [["Nature of account", "Savings"], ["Name of bank/institution", "NAB"]]},
+      {"who": "partner", "page": 3, "fields": [["Nature of account", "Savings"], ["Name of bank/institution", "ING"]]}
+    ],
+    "9": [
+      {"who": "partner", "page": 4, "fields": [["Nature of any other assets", "Car"]]}
+    ],
+    "10": [
+      {"who": "self", "page": 4, "fields": [["Nature of income", "MP Salary"]]},
+      {"who": "partner", "page": 4, "fields": [["Nature of income", "Sole Trader Income"]]}
+    ],
+    "11": [
+      {"who": "self", "page": 4, "fields": [["Details of gifts", "QANTAS Chairmans Lounge"]]},
+      {"who": "self", "page": 4, "fields": [["Details of gifts", "Virgin Lounge"]]},
+      {"who": "self", "page": 4, "fields": [["Details of gifts", "Supercars VIP Tix"]]},
+      {"who": "partner", "page": 4, "fields": [["Details of gifts", "QANTAS Chairmans Lounge"]]},
+      {"who": "partner", "page": 4, "fields": [["Details of gifts", "Virgin Lounge"]]}
+    ],
+    "12": [
+      {"who": "self", "page": 4, "crossed": true, "fields": [["Details of travel/hospitality", "Supercars VIP"]]},
+      {"who": "self", "page": 4, "crossed": true, "fields": [["Details of travel/hospitality", "Brewers Association Lunch"]]},
+      {"who": "self", "page": 4, "crossed": true, "fields": [["Details of travel/hospitality", "Excellence in Building and Construction Awards"]]},
+      {"who": "self", "page": 4, "hand": true, "fields": [["Details of travel/hospitality", "Flights return to North Kimberley airport for work."]]}
+    ],
+    "13": [
+      {"who": "self", "page": 5, "fields": [["Name of organisation", "Territory Labor"]]},
+      {"who": "self", "page": 5, "fields": [["Name of organisation", "SDA"]]},
+      {"who": "self", "page": 5, "fields": [["Name of organisation", "Emily's List"]]},
+      {"who": "self", "page": 5, "fields": [["Name of organisation", "Australian Republican Movement"]]},
+      {"who": "self", "page": 5, "fields": [["Name of organisation", "AFANT"]]},
+      {"who": "self", "page": 5, "fields": [["Name of organisation", "AIBC NT"]]},
+      {"who": "self", "page": 5, "fields": [["Name of organisation", "AIIA NT"]]},
+      {"who": "self", "page": 5, "fields": [["Name of organisation", "Order of Australia Association NT"]]},
+      {"who": "self", "page": 5, "fields": [["Name of organisation", "Veterans Australia NT"]]},
+      {"who": "self", "page": 5, "fields": [["Name of organisation", "RSL SA/NT"]]},
+      {"who": "self", "page": 5, "fields": [["Name of organisation", "Darwin Ski Club"]]},
+      {"who": "self", "page": 5, "fields": [["Name of organisation", "Trailer Boat Club"]]},
+      {"who": "self", "page": 5, "fields": [["Name of organisation", "Casuarina Club"]]},
+      {"who": "self", "page": 5, "fields": [["Name of organisation", "Railway Club"]]},
+      {"who": "self", "page": 5, "fields": [["Name of organisation", "Buffalo Club"]]},
+      {"who": "partner", "page": 5, "fields": [["Name of organisation", "Territory Labor"]]},
+      {"who": "partner", "page": 5, "fields": [["Name of organisation", "Darwin Ski Club"]]}
+    ]
+  },
+  "alterations": [
+    {"page": 6, "date": "19/08/2025", "asWritten": "19/08/2025", "type": "remove", "item": "13. Memberships", "who": "self", "details": "CPSU", "withStatement": true},
+    {"page": 7, "date": "06/08/2026", "asWritten": "6/8/26", "type": "add", "item": "12. Sponsored Travel or Hospitality", "who": "self", "details": "Tickets for Darwin Cup Day 2026 03 August 2026 from Mungalalu North Kimberley Airport"}
+  ],
+  "notes": [
+    "Pages 1-6 are the 47th Parliament form (it asks for interests as at the 21 May 2022 election). On page 1 '47th' is changed to '48th' by hand, initialled and dated 19/8/2025.",
+    "Page 4, item 12: the three typed entries (Supercars VIP; Brewers Association Lunch; Excellence in Building and Construction Awards) have hand-drawn lines through them. They are shown crossed out, as on the form, and not counted. The flights entry beside them is handwritten.",
+    "Page 6 was lodged with the statement (same date, 19/08/2025). CPSU is not on the page 5 list, so its removal doesn't lower the count. Page 6: the typed date 22/08/2022 is crossed out and 19/08/2025 written in by hand. The page also lists '14. Other interests' under ADDITION with nothing written in the details box, so nothing is shown for it.",
+    "Page 1: the Registry's 'PROCESSED' stamp date can't be read in the photo."
+  ]
+}

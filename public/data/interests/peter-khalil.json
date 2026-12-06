@@ -1,0 +1,348 @@
+{
+ "name": "Peter Khalil",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/101351/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Pascoe Vale, Victoria — Investment",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-06-18"
+    },
+    {
+     "t": "Murrumbeena, Victoria — Investment",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Pascoe Vale, Victoria — Investment",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-06-18"
+    },
+    {
+     "t": "Murrumbeena, Victoria — Investment",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Arcana Partners Pty Ltd",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "registeredDirectorshipsOfCompanies",
+   "label": "Company directorships",
+   "one": "directorship",
+   "many": "directorships",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Arcana Partners Pty Ltd — Research/Consulting",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mortgage — ANZ",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Credit Card — AMEX",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage — ANZ",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Credit card — AMEX",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings — Westpac",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — ANZ",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — Westpac",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — ANZ",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Australian Super",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "CSS",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Unisuper",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Super",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Rental income from investment property",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rental income from investment property",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 9,
+   "others": [],
+   "entries": [
+    {
+     "t": "One ticket to CommBank Matildas vs Argentina, 30 May 2025. Courtesy of Football Australia - $600",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-19",
+     "unsure": false
+    },
+    {
+     "t": "One ticket to A-League Match Melbourne City vs Melbourne Victory, 31 May 2025. Courtesy of A-League - Value unknown",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-19",
+     "unsure": false
+    },
+    {
+     "t": "2 x AFL Semi Final Tickets - 20 September 2025 - value unknown - courtesy of AFL",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-03",
+     "unsure": false
+    },
+    {
+     "t": "2 x National Press Club address tickets on 2 December 2025, courtesy of Anacta Strategies, value unknown",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-18",
+     "unsure": false
+    },
+    {
+     "t": "2 tickets to The 'O', on 22 January, courtesy of Tennis Australia, valued at approximately $1200 per person.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-02-16",
+     "unsure": false
+    },
+    {
+     "t": "2 x tickets, A League Grand Final, 16 May 2026, value unknown",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-04",
+     "unsure": false
+    },
+    {
+     "t": "1 x guest pass courtesy of RedOwl, Collingwood vs Melbourne AFL Game, 8 June, value unknown",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-18",
+     "unsure": false
+    },
+    {
+     "t": "2 x President's Club tickets - Collingwood v Geelong - 30 July, courtesy of Collingwood Football Club, $595 per ticket",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-24",
+     "unsure": false
+    },
+    {
+     "t": "3 x tickets to Hahn Australia Cup final on 10 October 2026, courtesy of football Australia. Value unknown.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-22",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Qantas Chairman's Lounge",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Chairman's Lounge",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Qantas Chairman's Lounge",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Chairman's Lounge",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "ALP Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Australian Workers' Union",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

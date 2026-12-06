@@ -1,0 +1,417 @@
+{
+ "name": "Garth Hamilton",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/291387/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 3,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Newtown — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "South Toowoomba — Investment",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-05-25"
+    },
+    {
+     "t": "Middle Ridge — Investment",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Newtown — Residential",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "South Toowoomba — Investment",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-05-25"
+    },
+    {
+     "t": "Middle Ridge — Investment",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Residential, Middle Ridge, purchase",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-25",
+     "unsure": false
+    },
+    {
+     "t": "Residential, Middle Ridge, purchase",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-05-25",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "trusts",
+   "label": "Trusts",
+   "one": "trust",
+   "many": "trusts",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Garth & Louise Hamilton Family Trust — Property investment — Joint beneficiary (as trustee)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Garth & Louise Hamilton Family Trust — Property investment — Joint beneficiary (as trustee)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "partnerships",
+   "label": "Partnerships",
+   "one": "partnership",
+   "many": "partnerships",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "G & L Hamilton Partnership — Financial partner — Consulting",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "G & L Hamilton Partnership — Financial partner — Consulting",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 5,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mortgage on residential property - Newtown — CBA",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on investment property - South Toowoomba — CBA",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on investment property - Middle Ridge — NAB",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Credit card — CBA",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Credit card — ING",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on residential property - Newtown — CBA",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on investment property - South Toowoomba — CBA",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on investment property - Middle Ridge — NAB",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Credit card — CBA",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 2,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings account — CBA",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Transaction account — ING",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings account — CBA",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings account — CBA",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings account — Heritage People's Choice",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 4,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Car",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation - QSuper",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation - AMP",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation - UK Occupational Pension Scheme",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Car",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation - AMP",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation - Lloyds",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation - BUSSQ",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Rent - Investment property - South Toowoomba",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rent - Investment property - Middle Ridge",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rent - Investment property - South Toowoomba",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rent - Investment property - Middle Ridge",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Business income",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Employment income",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Tickets and hospitality - Rugby game at Suncorp Stadium (April 2025) - Courtesy of Suncorp",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-11",
+     "unsure": false
+    },
+    {
+     "t": "2 x tickets to Australian Grand Prix- Melbourne, Saturday 7 March 2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-25",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "Membership - QANTAS Chairman's Lounge",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Membership - Virgin Australia Beyond Program",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Upper Flagstone Rural Fire Brigade (Volunteer firefighter)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Self paid member of the Downs Club Toowoomba",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-25",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 0,
+   "others": [
+    "children"
+   ],
+   "entries": [
+    {
+     "t": "Dependent child - Academic scholarship",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

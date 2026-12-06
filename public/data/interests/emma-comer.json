@@ -1,0 +1,195 @@
+{
+ "name": "Emma Comer",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/316551/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 5,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Electorate allowance — Suncorp",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — Commonwealth",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "savings — Wise Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Joint savings — Up Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "savings — Up Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings (with partner) — Up Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 10,
+   "others": [],
+   "entries": [
+    {
+     "t": "2 General Admission to State Of Origin game 1 Wednesday 28 May 2025 (no hospitality)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Invitation from Suncorp",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Membership of Qantas Chairman's Lounge",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Membership of Virgin Beyond",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "4 Corporate tickets - Broncos V Titans",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Incl Hospitality",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "invitation from Suncorp",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Dolphins V Rabbitohs - 2 Corporate Tickets",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "included hospitality",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Invitation from Redcliffe Dolphins",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Self and partner attended Lady Gaga concert and hospitality on 9 December 2025 at Suncorp Stadium Brisbane as the guests of WestPac Bank (each ticket $700 p/p)",
+     "who": "self",
+     "src": "added",
+     "date": "2026-02-19",
+     "unsure": false
+    },
+    {
+     "t": "08 March 2026 Dolphins V Rabbitohs - 2 Corporate Tickets\nincluded hospitality\nInvitation from Redcliffe Dolphins",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-03",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "Member - Queensland Labor Party",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member - Australian Workers Union",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member - Australian Institute of International Affairs",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member - Emily's List",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-02-19"
+    },
+    {
+     "t": "Redcliffe Art Society - Patron\nRedcliffe Sub Branch of the TPI Federation - Patron\nRedcliffe and District Family History Group - Patron",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-03",
+     "unsure": false
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

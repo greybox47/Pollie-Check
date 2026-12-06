@@ -1,0 +1,469 @@
+{
+ "name": "Zaneta Mascarenhas",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/298800/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "East Victoria Park — Residential",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "House (East Victoria Park, WA) - Investment (joint with spouse)",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-04",
+     "unsure": false
+    },
+    {
+     "t": "House (East Victoria Park, WA) - Investment (joint with spouse)",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-11-04",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "lluka Resources Limited",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Telstra Corporation Limited",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Deterra Royalties Limited",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-18",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "investments",
+   "label": "Investments",
+   "one": "investment",
+   "many": "investments",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Managed Funds — ANZ",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mortgage — State Custodians",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on investment property (joint with spouse) - P&N Bank",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-04",
+     "unsure": false
+    },
+    {
+     "t": "Mortgage on investment property (joint with spouse) - P&N Bank",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-11-04",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 5,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings — ANZ",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Transaction & savings — Bank Australia",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Transaction & savings — HSBC",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — NAB",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — NAB",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — Unibank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Offset account joint with spouse - P&N Bank",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-04",
+     "unsure": false
+    },
+    {
+     "t": "Offset account joint with spouse - P&N Bank",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-11-04",
+     "unsure": false
+    },
+    {
+     "t": "Savings account - P&N Bank",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-11-04",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Superannuation - Australian Super",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation - AMP",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 4,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings interest",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Shareholder dividends",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Managed funds",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Salary",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings interest",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rental Income - East Victoria Park, WA, Property (joint with spouse)",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-04",
+     "unsure": false
+    },
+    {
+     "t": "Rental Income - East Victoria Park Property (joint with spouse)",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-11-04",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 6,
+   "others": [],
+   "entries": [
+    {
+     "t": "Qantas Chairman's Lounge Access",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Perth Airport Car Access Card",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Beyond Lounge Access",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Foxtel subscription for Electorate Office",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "McKinnon Institute Advanced Political Leadership Course\nCost: $32,000 (plus GST) which includes covering the costs of tuition, induction, residential intensive and workshop (accommodation for 7-9 nights) and all meals and refreshments",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-18",
+     "unsure": false
+    },
+    {
+     "t": "McKinnon Institute for Political Leadership) Scholar Series Program 2025\nCost: $2,500 (excluding GST) which was a full day of professional development inclusive of tuition, subject matter experts and catering",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-20",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Tickets x 2 – 20th Anniversary Gala Dinner – Perth, 11 Oct 2025 | from Waalitj Foundation",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-22",
+     "unsure": false
+    },
+    {
+     "t": "Received flight upgrade (first class) on Qantas Airways from LA to Sydney for a delegation, 16 July 2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-06",
+     "unsure": false
+    },
+    {
+     "t": "1 Ticket - AAMRI Rising Star Award dinner - Parliament House, 12 Aug 2026 | from Association of Australian Medical Research Institutes",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-26",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 12,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Amnesty International",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Conservation Foundation",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Manufacturers Workers Union",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Como Bowling & Recreation Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Curtin Student Guild (life member)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "East Victoria Park Primary Schools Parents & Citizens Association",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Emily's List",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Fabians",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Professionals Australia",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Star Street Uniting Church (associate member)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "WA Labor",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Welfare Rights and Advocacy Service",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "100 Women",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Professionals Australia",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "RTRFM",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Unibank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "WA Labor",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Billabong Community Early Learning Centre",
+     "who": "self",
+     "src": "removal",
+     "removed": "2025-08-18",
+     "unsure": false
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

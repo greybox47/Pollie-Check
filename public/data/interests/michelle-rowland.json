@@ -1,0 +1,405 @@
+{
+ "name": "Michelle Rowland",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/159771/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Potts Point, Caves Beach — Residential investment",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Potts Point, Caves Beach, Kenthurst — Residential investment",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Share in Elysium Pty Ltd (private company)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Share in Elysium Pty Ltd (private company)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "trusts",
+   "label": "Trusts",
+   "one": "trust",
+   "many": "trusts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Pericles Unit Trust/Elysium Pty Ltd — Real property investments in Glenwood, Randwick and Kingston — Yes",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Pericles Unit Trust/Elysium Pty Ltd — Real property investments in Glenwood, Randwick and Kingston — Yes",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Pericles Unit Trust/Elysium Pty Ltd — Real property investments as above — Self (as trustee)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Pericles Unit Trust/Elysium Pty Ltd — Real property investments as above — Self (as trustee)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "registeredDirectorshipsOfCompanies",
+   "label": "Company directorships",
+   "one": "directorship",
+   "many": "directorships",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Elysium Pty Ltd — Trustee of Pericles Unit Trust",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Elysium Pty Ltd — Trustee of Pericles Unit Trust",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "partnerships",
+   "label": "Partnerships",
+   "one": "partnership",
+   "many": "partnerships",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Corrs Chambers Westgarth — Partner — Legal Practice",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Joint mortgages with spouse — CBA",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Joint mortgages with spouse — CBA",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Motor vehicle loan - CBA",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-18",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 1,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings accounts — CBA",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings accounts — CBA",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings accounts - CBA",
+     "who": "children",
+     "src": "added",
+     "date": "2025-08-18",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Legalsuper superannuation account",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "ARIA superannuation account",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "AMP superannuation",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Income from investments set out above",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Income from investments set out above",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Thomson Reuters \"Family Law 7th Edition\" by Grant Riethmuller and Robin Smith (hardcopy)",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-08",
+     "unsure": false
+    },
+    {
+     "t": "Two tickets for self and spouse to the 2025 Midwinter Ball in Parliament House on 27 August as guests of Foxtel Group",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-08",
+     "unsure": false,
+     "removed": "2025-09-08"
+    },
+    {
+     "t": "Two tickets for self and spouse to the 2026 Midwinter Ball in Parliament House on 1 July as guests of Free TV Australia.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-06",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 6,
+   "others": [],
+   "entries": [
+    {
+     "t": "Two tickets for self and guest (not spouse) from Rugby Australia to watch the Wallabies vs Fiji at McDonald Jones Stadium, Newcastle on 6 July 2025",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-18",
+     "unsure": false
+    },
+    {
+     "t": "Tickets and hospitality for the Eels vs Knights game on Sunday 7 September for self and two daughters (3) as guests of the Parramatta Eels",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-08",
+     "unsure": false
+    },
+    {
+     "t": "Two tickets for self and guest (not spouse) from Future Women to attend the Future Women Federal Budget Dinner in Canberra on 13 May 2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-09",
+     "unsure": false
+    },
+    {
+     "t": "Accommodation for one night (4 July) at the Hilton Hotel, Sydney from the Transport Workers Union (TWU) for the NSW Labor conference weekend, 4-5 July 2026.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-06",
+     "unsure": false
+    },
+    {
+     "t": "Tickets and hospitality for the Eels vs Knights game on Sunday 30 August for self, spouse and daughters (4) as guests of Parramatta Eels",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-17",
+     "unsure": false
+    },
+    {
+     "t": "Ticket (self) and hospitality from Venues NSW to Bledisloe Cup - Wallabies vs All Blacks at Accor Stadium in Sydney on 17 October 2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-27",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Qantas Chairman's Lounge",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Australia Beyond Lounge",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Qantas Chairman's Lounge",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Australia Beyond Lounge",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Law Society of NSW",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "University of Melbourne - Senior Fellow (Melbourne Law Masters)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Garran Advisory is a newly established Australian advisory firm that is exclusively focused on providing advisory services to support Australian federal and state governments. 100% of the shares of Garran Advisory are held by Gavin MacLaren, CEO and Senior Partner of Corrs Chambers Westgarth, on trust for the Corrs Chambers Westgarth partnership of which spouse (Michael Chaaya) is a partner.",
+     "who": "partner",
+     "src": "added",
+     "date": "2025-08-18",
+     "unsure": false
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

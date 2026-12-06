@@ -1,0 +1,247 @@
+{
+ "name": "Tim Ayres",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/16913",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Sydney, NSW — Residence",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "South Coast, NSW — Holiday house and investment property",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Bank of Adelaide — Home mortgage",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "ME Bank — Credit Card",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Commonwealth Bank — Mortgage on Holiday House",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "CBA — Savings account/Offset",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Adelaide Bank — Savings account/Offset",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Teachers Mutual — Savings account",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "ANZ — Savings account",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Superannuation related insurance",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Occasional rental income",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Complimentary subscription to Foxtel television provided by Astra Subscription Media Australia to my Electorate Office to the value of $1,600.00 per annum",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 13,
+   "others": [],
+   "entries": [
+    {
+     "t": "Qantas Chairman's lounge membership",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Rex Airline Lounge Membership",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Lounge membership",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "2 x tickets to the Rabbitohs Red and Green Ball courtesy of the Rabbitohs Corporate Team",
+     "who": null,
+     "src": "added",
+     "date": "2025-09-07",
+     "unsure": false
+    },
+    {
+     "t": "2 x tickets to the NRL & NRLW grand final courtesy of NRL events",
+     "who": null,
+     "src": "added",
+     "date": "2025-09-30",
+     "unsure": false
+    },
+    {
+     "t": "Hospitality and Accommodation to facilitate a briefing, tour and announcement at Olympic Dam, provided by BHP",
+     "who": null,
+     "src": "added",
+     "date": "2025-11-04",
+     "unsure": false,
+     "removed": "2025-11-11"
+    },
+    {
+     "t": "Hospitality, Charter flights and Accommodation to facilitate a briefing, tour and announcement at Olympic Dam, provided by BHP",
+     "who": null,
+     "src": "added",
+     "date": "2025-11-11",
+     "unsure": false
+    },
+    {
+     "t": "2 x tickets to On the Steps: Jimmy Barnes and Kate Ceberano at Sydney Opera House Forecourt courtesy of The Mushroom Group",
+     "who": null,
+     "src": "added",
+     "date": "2026-02-02",
+     "unsure": false
+    },
+    {
+     "t": "2 x tickets to Rabbitohs Season Launch courtesy of the South Sydney Rabbitohs",
+     "who": null,
+     "src": "added",
+     "date": "2026-03-04",
+     "unsure": false
+    },
+    {
+     "t": "3 x tickets to NRL game courtesy of the South Sydney Rabbitohs",
+     "who": null,
+     "src": "added",
+     "date": "2026-03-15",
+     "unsure": false
+    },
+    {
+     "t": "2 x tickets to Mackenzie courtesy of Bell Shakespeare",
+     "who": null,
+     "src": "added",
+     "date": "2026-06-30",
+     "unsure": false
+    },
+    {
+     "t": "2 x tickets to Midwinter Ball courtesy of Fortescue",
+     "who": null,
+     "src": "added",
+     "date": "2026-09-14",
+     "unsure": false
+    },
+    {
+     "t": "1 x ticket to the National Press Club courtesy of Woolworths Group",
+     "who": null,
+     "src": "added",
+     "date": "2026-09-14",
+     "unsure": false
+    },
+    {
+     "t": "2 x tickets to Minister King's National Press Club Address courtesy of BHP",
+     "who": null,
+     "src": "added",
+     "date": "2026-10-14",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "officeHolderDonating",
+   "label": "Groups they hold office in or donate to",
+   "one": "group",
+   "many": "groups",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Member of the National Executive of the Australian Labor Party",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  }
+ ]
+}

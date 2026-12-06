@@ -1,0 +1,309 @@
+{
+ "name": "Chris Gatenby",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/324140",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "West Launceston — Residence (joint with spouse)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Newnham — Investment property (with spouse)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Newstead — Investment property (with spouse)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "St Helens — Investment property (with spouse)",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "CBA",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Alcoa",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Doge/Bitcoin",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "ANZ — Mortgage on residence",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "ANZ — Mortgage on investment properties x 3",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Westpac — Credit card",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 6,
+   "others": [],
+   "entries": [
+    {
+     "t": "Westpac — Savings",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Westpac — Cash investment",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Westpac — Share trading",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "ANZ — Offset",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Lloyds Bank — Savings",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "CBA — Savings (joint with family)",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 7,
+   "others": [],
+   "entries": [
+    {
+     "t": "Life insurance – AIA",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Private Pension (UK) – Scottish Widows",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Private Pension (UK) – AVIVA",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation – Guild Group (Life, TPD, IP)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation – PSSAP (Life, TPD)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Potential Future National Insurance Pension (UK)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Motor vehicle",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Rental income from investment properties",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "officeHolderDonating",
+   "label": "Groups they hold office in or donate to",
+   "one": "group",
+   "many": "groups",
+   "count": 18,
+   "others": [],
+   "entries": [
+    {
+     "t": "Vice-President, Trevallyn Branch, Tasmanian Division of the Liberal Party",
+     "who": null,
+     "src": "statement",
+     "removed": "2026-12-01"
+    },
+    {
+     "t": "Bass Electorate Executive, Tasmanian Division of the Liberal Party",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Fellow, Institute of Managers and Leaders",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Life Member, Midland Agricultural Association",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Donor, Tasmanian Division of the Liberal Party",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Donor, ‘Partner’, Gatenby Investment Trust",
+     "who": null,
+     "src": "statement",
+     "removed": "2026-12-01"
+    },
+    {
+     "t": "Member, Liberal Party of Australia (Tas Division)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member, Launceston Chamber of Commerce",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member, North Melbourne Football Club",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member, Tasmania Devils Football Club",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member, Tasmanian Online Lions Club",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member, Harvest Market, Launceston",
+     "who": null,
+     "src": "statement",
+     "removed": "2026-12-01"
+    },
+    {
+     "t": "Member, Tasmanian Turf Club",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member, Melbourne Cricket Club",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member, Old Launcestonians Football Club Social",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Associate Member, Northern Midlands Business Association (free)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member, The Launceston Club",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member, Friends of QVMAG",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Old Geelong Grammarian",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Old Launcestonian",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Donor, ‘Companion’, Gatenby Investment Fund",
+     "who": null,
+     "src": "added",
+     "date": "2026-12-01",
+     "unsure": false
+    }
+   ]
+  }
+ ]
+}

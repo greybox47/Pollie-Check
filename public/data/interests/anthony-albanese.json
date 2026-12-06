@@ -1,0 +1,890 @@
+{
+ "name": "Anthony Albanese",
+ "source": "https://static.aph.gov.au/-/media/03_Senators_and_Members/32_Members/Register/48p/AB/Albanese_48P.pdf?rev=f95620e9c92f43628f0c1567e447af8a",
+ "checked": "2026-12-05",
+ "read": "2026-12-06",
+ "kind": "house-transcribed",
+ "how": "Parliament published this statement as pictures of paper pages, not text. We copied it by hand, word for word, and checked every word twice.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "House – Marrickville, NSW — Former home / investment",
+     "who": "self",
+     "asWritten": false,
+     "page": 2,
+     "src": "statement"
+    },
+    {
+     "t": "House – Central Coast, NSW — Investment (joint with spouse)",
+     "who": "self",
+     "asWritten": false,
+     "page": 2,
+     "src": "statement"
+    },
+    {
+     "t": "House – Central Coast, NSW — Investment (joint with spouse – as per above)",
+     "who": "partner",
+     "asWritten": false,
+     "page": 2,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mortgage Central Coast Property (joint with spouse) — Commonwealth Bank",
+     "who": "self",
+     "asWritten": false,
+     "page": 3,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage Central Coast Property (joint with spouse) — Commonwealth Bank",
+     "who": "partner",
+     "asWritten": false,
+     "page": 3,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings Account — Commonwealth Bank",
+     "who": "self",
+     "asWritten": false,
+     "page": 3,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Account — UniBank",
+     "who": "self",
+     "asWritten": false,
+     "page": 3,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Account — Teachers Mutual Bank",
+     "who": "partner",
+     "asWritten": false,
+     "page": 3,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Superannuation (AustralianSuper)",
+     "who": "self",
+     "asWritten": false,
+     "page": 4,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation (AustralianSuper)",
+     "who": "partner",
+     "asWritten": false,
+     "page": 4,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Rental Income – Marrickville Property",
+     "who": "self",
+     "asWritten": false,
+     "page": 4,
+     "src": "statement"
+    },
+    {
+     "t": "Rental Income – Central Coast Investment Property (joint with spouse)",
+     "who": "self",
+     "asWritten": false,
+     "page": 4,
+     "src": "statement"
+    },
+    {
+     "t": "Employee – Teachers Mutual Bank",
+     "who": "partner",
+     "asWritten": false,
+     "page": 4,
+     "src": "statement"
+    },
+    {
+     "t": "Rental Income – Central Coast Investment Property (joint with spouse)",
+     "who": "partner",
+     "asWritten": false,
+     "page": 4,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 48,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Wooden Carving of Garuda Statue from His Excellency General (Retd) Prabowo Subianto, President of the Republic of Indonesia – surrendered (donated and displayed in the Australian Embassy in Jakarta)",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-12",
+     "unsure": false,
+     "page": 6
+    },
+    {
+     "t": "Carved Terracotta Plaque from His Holiness Pope Leo XIV, Supreme Pontiff",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-12",
+     "unsure": false,
+     "page": 6
+    },
+    {
+     "t": "White Felt Stetson Hat from The Right Honourable Mark Carney, Prime Minister of Canada",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-12",
+     "unsure": false,
+     "page": 6
+    },
+    {
+     "t": "Vase and bowl from Sky News / The Australian",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-12",
+     "unsure": false,
+     "page": 6
+    },
+    {
+     "t": "Hei Tiki Pounamu Pendant from Ngāi Tahu Māori Leadership - surrendered (displayed in Parliamentary Office)",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-08",
+     "unsure": false,
+     "page": 7
+    },
+    {
+     "t": "Spouse - Hei Tiki Pounamu Pendant from Ngāi Tahu Māori Leadership - surrendered (displayed in Parliamentary Office)",
+     "who": "partner",
+     "src": "added",
+     "date": "2025-09-08",
+     "unsure": false,
+     "page": 7
+    },
+    {
+     "t": "Cricket bat signed by Pat Cummins from Cricket for Climate – surrendered (displayed in Parliamentary Office)",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-08",
+     "unsure": false,
+     "page": 7
+    },
+    {
+     "t": "Dog scarf from INPEX",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-08",
+     "unsure": false,
+     "page": 7
+    },
+    {
+     "t": "Rabbitohs jersey and book from Australasian Union of Jewish Students",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-08",
+     "unsure": false,
+     "page": 7
+    },
+    {
+     "t": "Pig's Tusk Bracelet from The Hon Jotham Napat, Prime Minister of Vanuatu - surrendered (displayed in Commonwealth/Parliamentary Office)",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-09",
+     "unsure": false,
+     "page": 8
+    },
+    {
+     "t": "Nalnal (wooden object) from Chief Teriki Tivatelapa Poilepa, Vanuatu – surrendered (donated and displayed in the Australian Embassy in Vanuatu)",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-09",
+     "unsure": false,
+     "page": 8
+    },
+    {
+     "t": "Framed Bilas from The Hon James Marape, Prime Minister of Papua New Guinea - surrendered (displayed in Commonwealth/Parliamentary Office)",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-09",
+     "unsure": false,
+     "page": 8
+    },
+    {
+     "t": "Framed Signed Matildas Jersey from Football Australia",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-09",
+     "unsure": false,
+     "page": 8
+    },
+    {
+     "t": "Fullerton Hotel - Acrylic on Canvas by Ng Siang Hoi from Mr Lawrence Wong, Prime Minister of the Republic of Singapore – surrendered",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-11",
+     "unsure": false,
+     "page": 9
+    },
+    {
+     "t": "Boxes of honey and dried dates from His Highness Sheikh Mohamed bin Zayed Al Nahyan, President of the United Arab Emirates – surrendered",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-11",
+     "unsure": false,
+     "page": 9
+    },
+    {
+     "t": "Artisanal Emirati Spherical Box (Jinani II) from His Highness Sheikh Mohamed bin Zayed Al Nahyan, President of the United Arab Emirates – surrendered (donated and displayed in the Australian Embassy in Abu Dhabi)",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-11",
+     "unsure": false,
+     "page": 9
+    },
+    {
+     "t": "Jewellery Box from His Highness Sheikh Mohamed bin Zayed Al Nahyan, President of the United Arab Emirates – surrendered (donated and displayed in the Australian Embassy in Abu Dhabi)",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-11",
+     "unsure": false,
+     "page": 9
+    },
+    {
+     "t": "Desk Set with Stationery from The Honorable Donald J. Trump, President of the United States of America – surrendered (displayed in Commonwealth/Parliamentary Office)",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-11",
+     "unsure": false,
+     "page": 9
+    },
+    {
+     "t": "Friendship bracelet from Florence (student)",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-11",
+     "unsure": false,
+     "page": 9
+    },
+    {
+     "t": "Silver Model of Peacock from Shri Rajnath Singh, Defence Minister of India – surrendered",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-20",
+     "unsure": false,
+     "page": 10
+    },
+    {
+     "t": "Gift Box - Coasters, Jewellery box, Brooch, Beads and Bracelet from Dato' Seri Dr Wan Azizah Wan Ismail, Spouse to the Prime Minister of Malaysia – surrendered",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-20",
+     "unsure": false,
+     "page": 10
+    },
+    {
+     "t": "Framed Royal Pahang Songket from The Hon Dato' Seri Anwar Ibrahim, Prime Minister of Malaysia – surrendered (donated and for display in the Australian Embassy in Malaysia)",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-20",
+     "unsure": false,
+     "page": 10
+    },
+    {
+     "t": "Signed Cricket Bat from PM's XI Team",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-20",
+     "unsure": false,
+     "page": 10
+    },
+    {
+     "t": "Fruits Aplenty Sculpture from Zhao Leji, Chairman of the Standing Committee of the National People's Congress of China – surrendered and to be donated to charity or non-profit organisation",
+     "who": "self",
+     "src": "added",
+     "date": "2026-02-04",
+     "unsure": false,
+     "page": 12
+    },
+    {
+     "t": "Model of Traditional Timorese House from His Excellency Kay Rala Xanana, Gusmão, Prime Minister of Timor-Leste – surrendered",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-12",
+     "unsure": false,
+     "page": 13
+    },
+    {
+     "t": "Decorative Box containing various Timorese Cultural Items from His Excellency Dr José Ramos-Horta, President of Timor-Leste – surrendered",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-12",
+     "unsure": false,
+     "page": 13
+    },
+    {
+     "t": "Rex Aircraft Model from Rex Airlines",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-12",
+     "unsure": false,
+     "page": 13
+    },
+    {
+     "t": "Spouse gift - Mother-of-Pearl Gift Box from APEC Prep Office, Republic of Korea – surrendered",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-03-12",
+     "unsure": false,
+     "page": 13
+    },
+    {
+     "t": "Appreciation plaque from the Assyrian National Council – Australia Inc",
+     "who": "self",
+     "src": "added",
+     "date": "2026-04-08",
+     "unsure": false,
+     "page": 14
+    },
+    {
+     "t": "Art Vinyl Record Storage Cabinet from Her Excellency Ms Sanae Takaichi, Prime Minister of Japan",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-25",
+     "unsure": false,
+     "page": 15
+    },
+    {
+     "t": "Celapa 4-Segi in Silver from His Majesty Sultan Haji Hassanal Bolkiah Mu'izzaddin Waddaulah ibni Al-Marhum Sultan Haji Omar 'Ali, the Sultan of Brunei – surrendered (to be donated to charity or non-for profit organisation)",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-25",
+     "unsure": false,
+     "page": 15
+    },
+    {
+     "t": "Framed Moon Kite from YAB Dato' Seri Anwar Bin Ibrahim, Prime Minister of Malaysia Prime Minister of Malaysia – surrendered (to be donated to National Collections)",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-25",
+     "unsure": false,
+     "page": 15
+    },
+    {
+     "t": "Aero Dili Model Aircraft Airbus A320 from Aero Dili",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-09",
+     "unsure": false,
+     "page": 16
+    },
+    {
+     "t": "\"Jinani/Tiwi ancestor (2025)\" - Ironwood carving by Gordon John Pupangamirri",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-14",
+     "unsure": false,
+     "page": 17
+    },
+    {
+     "t": "\"Bird\" Ironwood carving by Cryril Kerinauia",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-14",
+     "unsure": false,
+     "page": 17
+    },
+    {
+     "t": "Bottle of News24 Launch Edition McLaren Vale Shiraz - Vintage 2020",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-14",
+     "unsure": false,
+     "page": 17
+    },
+    {
+     "t": "Tabua from The Honourable Sitiveni Rabuka CF OBE MSD, Prime Minister of the Republic of Fiji – surrendered (to be donated to National Collections)",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-14",
+     "unsure": false,
+     "page": 17
+    },
+    {
+     "t": "Woven Mats x 4 from The Honourable Sitiveni Rabuka CF OBE MSD, Prime Minister of the Republic of Fiji – surrendered (to be displayed in Commonwealth/Parliamentary Office)",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-14",
+     "unsure": false,
+     "page": 17
+    },
+    {
+     "t": "Nguzu Nguzu Tubi Wood Carving from 48th Solomon Islands Independence Anniversary Committee 2026 – surrendered (to be donated to National Collections)",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-14",
+     "unsure": false,
+     "page": 17
+    },
+    {
+     "t": "Nguzu Nguzu Tubi Wood Carving 2 from The Honourable Morris Toiraena, Minister of Health and Medical Services of Solomon Islands – surrendered (to be donated to National Collections)",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-14",
+     "unsure": false,
+     "page": 17
+    },
+    {
+     "t": "Framed Traditional Double Pig Tusks, Coffee and Independence Book from The Honourable James Marape, Prime Minister of Papua New Guinea – surrendered (to be displayed in Commonwealth/Parliamentary Office)",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-14",
+     "unsure": false,
+     "page": 17
+    },
+    {
+     "t": "Benjarong Coffee Set from His Excellency Mr Anutin Charnvirakul, Prime Minister of the Kingdom of Thailand – surrendered (to be donated to National Collections)",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-17",
+     "unsure": false,
+     "page": 18
+    },
+    {
+     "t": "Portrait from the Country Mayors Association of NSW",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-17",
+     "unsure": false,
+     "page": 18
+    },
+    {
+     "t": "NorthConnex momento from Transurban",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-17",
+     "unsure": false,
+     "page": 18
+    },
+    {
+     "t": "Commemorative 50c coin for the 70th Anniversary of Australia's First Television Broadcast from the Royal Australian Mint",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-17",
+     "unsure": false,
+     "page": 18
+    },
+    {
+     "t": "Hawthorn FC Guernsey from Superhero",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-17",
+     "unsure": false,
+     "page": 18
+    },
+    {
+     "t": "Handcrafted Wooden Axe from His Excellency Surangel Whipps, Jr., President of the Republic of Palau – surrendered (displayed in Commonwealth/Parliamentary office)",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-29",
+     "unsure": false,
+     "page": 19
+    },
+    {
+     "t": "Cricket bat from the Australian Chamber of Commerce and Industry",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-29",
+     "unsure": false,
+     "page": 19
+    },
+    {
+     "t": "Rugby League Jersey from the Hellenic Club Sydney",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-29",
+     "unsure": false,
+     "page": 19
+    },
+    {
+     "t": "Arabic Calligraphy Sculpture from His Majesty King Abdullah II Ibn Al Hussein, King of the Hashemite Kingdom of Jordan – surrendered (to be donated to National Collections)",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-10",
+     "unsure": false,
+     "page": 20
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 16,
+   "others": [],
+   "entries": [
+    {
+     "t": "Tickets to State of Origin Game 1 – Brisbane 28 May from the NRL",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-12",
+     "unsure": false,
+     "page": 6
+    },
+    {
+     "t": "Tickets to State of Origin Game 3 – Sydney 9 July from the NRL",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-12",
+     "unsure": false,
+     "page": 6
+    },
+    {
+     "t": "Tickets to GWS v Hawthorn Game – Sydney 6 September from the AFL",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-08",
+     "unsure": false,
+     "page": 7
+    },
+    {
+     "t": "Tickets to Rabbitohs v Roosters Game – Sydney 5 September from South Sydney Rabbitohs",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-08",
+     "unsure": false,
+     "page": 7
+    },
+    {
+     "t": "Tickets to AFL Preliminary Final Hawthorn v Geelong – Melbourne 19 September from the AFL",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-09",
+     "unsure": false,
+     "page": 8
+    },
+    {
+     "t": "Tickets to NRL Grand Final Broncos v Storm – Sydney 5 October from the NRL",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-09",
+     "unsure": false,
+     "page": 8
+    },
+    {
+     "t": "Tickets to Oasis – Sydney 7 November from Venues NSW",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-11",
+     "unsure": false,
+     "page": 9
+    },
+    {
+     "t": "Tickets to Australian Open Men's Semi Final – Melbourne 30 January from Tennis Australia",
+     "who": "self",
+     "src": "added",
+     "date": "2026-02-04",
+     "unsure": false,
+     "page": 12
+    },
+    {
+     "t": "Tickets to Adelaide v Western Bulldogs – Adelaide 20 March from the Adelaide Football Club",
+     "who": "self",
+     "src": "added",
+     "date": "2026-04-08",
+     "unsure": false,
+     "page": 14
+    },
+    {
+     "t": "Tickets to Mumford & Sons, Sydney 29 April from Live Nation",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-25",
+     "unsure": false,
+     "page": 15
+    },
+    {
+     "t": "Tickets to Phantom of the Opera on Sydney Harbour, 2 May from Opera Australia",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-25",
+     "unsure": false,
+     "page": 15
+    },
+    {
+     "t": "Tickets to State of Origin Game 2 – Melbourne 17 June from the NRL",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-09",
+     "unsure": false,
+     "page": 16
+    },
+    {
+     "t": "Tickets to State of Origin Game 3 – Brisbane 8 July from the NRL",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-09",
+     "unsure": false,
+     "page": 16
+    },
+    {
+     "t": "Tickets to Rabbitohs v Raiders – Canberra 18 July from the Canberra Raiders",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-14",
+     "unsure": false,
+     "page": 17
+    },
+    {
+     "t": "Guest of South Sydney Rabbitohs Football Club at various games during 2026 season",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-17",
+     "unsure": false,
+     "page": 18
+    },
+    {
+     "t": "Tickets to NRL Grand Final Roosters v Knights – Sydney 4 October from the NRL",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-29",
+     "unsure": false,
+     "page": 19
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 15,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Chair of the Australian Parliament Sports Club",
+     "who": "self",
+     "asWritten": false,
+     "page": 5,
+     "src": "statement"
+    },
+    {
+     "t": "National Patron of the Alannah and Madeline Foundation",
+     "who": "self",
+     "asWritten": false,
+     "page": 5,
+     "src": "statement"
+    },
+    {
+     "t": "Patron of Commonwealth Games Australia",
+     "who": "self",
+     "asWritten": false,
+     "page": 5,
+     "src": "statement"
+    },
+    {
+     "t": "Patron of Advance Global Australians",
+     "who": "self",
+     "asWritten": false,
+     "page": 5,
+     "src": "statement"
+    },
+    {
+     "t": "Honorary Co-Chair of the Australian-American Fulbright Commission",
+     "who": "self",
+     "asWritten": false,
+     "page": 5,
+     "src": "statement"
+    },
+    {
+     "t": "Patron of the Australian Olympic Committee",
+     "who": "self",
+     "asWritten": false,
+     "page": 5,
+     "src": "statement"
+    },
+    {
+     "t": "Patron of Paralympics Australia",
+     "who": "self",
+     "asWritten": false,
+     "page": 5,
+     "src": "statement"
+    },
+    {
+     "t": "Life Member – South Sydney RLFC",
+     "who": "self",
+     "asWritten": false,
+     "page": 5,
+     "src": "statement"
+    },
+    {
+     "t": "Qantas Chairmans Lounge",
+     "who": "self",
+     "asWritten": false,
+     "page": 5,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Club Lounge",
+     "who": "self",
+     "asWritten": false,
+     "page": 5,
+     "src": "statement"
+    },
+    {
+     "t": "Wests Leagues Club",
+     "who": "self",
+     "asWritten": false,
+     "page": 5,
+     "src": "statement"
+    },
+    {
+     "t": "Marrickville Lawn Tennis Club",
+     "who": "self",
+     "asWritten": false,
+     "page": 5,
+     "src": "statement"
+    },
+    {
+     "t": "Western Suburbs Lawn Tennis Association (Honorary)",
+     "who": "self",
+     "asWritten": false,
+     "page": 5,
+     "src": "statement"
+    },
+    {
+     "t": "Canterbury Leagues Club (Honorary Member)",
+     "who": "self",
+     "asWritten": false,
+     "page": 5,
+     "src": "statement"
+    },
+    {
+     "t": "Honorary Membership of the Royal Sydney Golf Club",
+     "who": "self",
+     "asWritten": false,
+     "page": 5,
+     "src": "statement"
+    },
+    {
+     "t": "Chief Patron of the National Portrait Gallery of Australia",
+     "who": "partner",
+     "asWritten": false,
+     "page": 5,
+     "src": "statement"
+    },
+    {
+     "t": "Ambassador of Redkite",
+     "who": "partner",
+     "asWritten": false,
+     "page": 5,
+     "src": "statement"
+    },
+    {
+     "t": "Qantas Chairmans Lounge",
+     "who": "partner",
+     "asWritten": false,
+     "page": 5,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Foxtel subscription (Electorate Office)",
+     "who": "self",
+     "asWritten": false,
+     "page": 5,
+     "src": "statement"
+    }
+   ]
+  }
+ ],
+ "transcription": {
+  "copied": "2026-12-06",
+  "pages": 20,
+  "how": "Typed forms, printed, signed and scanned (no text layer). Copied word for word from the page images, including the member's own spelling.",
+  "checked": "Each page read at 200 dpi in overlapping halves, then every typed word checked against a separate machine reading (Tesseract OCR) of the same page. Handwritten dates checked by eye at high zoom.",
+  "notes": [
+   "Page 1 is the cover. Pages 2-5 are the statement. Pages 6-20 are 14 change notices, each with a handwritten date; the date shown for each change is that date.",
+   "Page 11 is blank.",
+   "Items 1, 2, 4, 5, 7 say 'Not Applicable'. Items 11 (gifts) and 12 (travel/hospitality) are left empty on the statement itself; every gift and ticket comes from the change notices.",
+   "Two gifts are written as the spouse's ('Spouse - …', 'Spouse gift - …') and are shown under the partner.",
+   "Page 15: a speck over the 'e' in 'Majesty' is a mark on the scan, not a letter."
+  ],
+  "copiedFrom": "https://static.aph.gov.au/-/media/03_Senators_and_Members/32_Members/Register/48p/AB/Albanese_48P.pdf?rev=f95620e9c92f43628f0c1567e447af8a",
+  "formChanged": false,
+  "copyFile": "config/transcriptions/albanese.json"
+ },
+ "warnings": []
+}

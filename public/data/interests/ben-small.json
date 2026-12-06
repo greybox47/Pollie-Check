@@ -1,0 +1,568 @@
+{
+ "name": "Ben Small",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/291406/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Henty, WA — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Kingston, ACT — Parliamentary Second Residence",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Applecross, WA — Residential",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Anketell, WA — Investment",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Scarborough, WA — Investment",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Scarborough, WA — Investment",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Scarborough, WA — Investment",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 7,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Strike Energy Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "BJS Investment Holdings Pty Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "BJS Petra Holdings Pty Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "BJS SMSF Investments Pty Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Ascension Property Investments Pty Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Warida Capital Pty Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Agwest Investments Pty Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Wesfarmers Ltd",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Coles Group Ltd",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Balmain Investments (WA) Pty Ltd",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Azalea Investment Group Pty Ltd",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Ardross Street Pty Ltd",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Wattleup Pty Ltd",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Wickham Street Pty Ltd",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Holmes Road Pty Ltd",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Cell 6 Land Company Pty Ltd",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "trusts",
+   "label": "Trusts",
+   "one": "trust",
+   "many": "trusts",
+   "count": 4,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Kilimanjaro Property Investment Trust — Property Investment — Beneficiary",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Oaks DF Unit Trust — Private Credit Investment — Unit Holder",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "BJS Investment Trust — Investment — Beneficiary",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Balmain Investments Trust — Investment — Beneficiary",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "BMC Trust — Investment — Beneficiary",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Jacaranda Trust #1 — Investment — Beneficiary",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Wickham Street Trust #1 — Investment — Beneficiary",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Wickham Street Trust #2 — Investment — Beneficiary",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Wickham Street Trust #3 — Investment — Beneficiary",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Holmes Road Trust — Investment — Beneficiary",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Axon Chiro Trust",
+     "who": "self",
+     "src": "added",
+     "date": "2026-02-06",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "registeredDirectorshipsOfCompanies",
+   "label": "Company directorships",
+   "one": "directorship",
+   "many": "directorships",
+   "count": 5,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "BJS Investment Holdings Pty Ltd — Trustee",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "BJS SMSF Investments Pty Ltd — Trustee",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "BJS Petra Holdings Pty Ltd — Trustee",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Agwest Investments Pty Ltd — Trustee",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Warida Capital Pty Ltd — Investment",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Ascension Property Investments Pty Ltd — Trustee",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-02-06"
+    },
+    {
+     "t": "Balmain Investments (WA) Pty Ltd — Trustee",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Azalea Investment Group Pty Ltd — Trustee",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Ardross Street Pty Ltd — Trustee",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Wattleup Pty Ltd — Trustee",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Wickham Street Pty Ltd — Trustee",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Holmes Road Pty Ltd — Trustee",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Cell 6 Land Co Pty Ltd — Trustee",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Pique Capital Pty Ltd",
+     "who": "self",
+     "src": "removal",
+     "removed": "2025-09-16",
+     "unsure": false
+    },
+    {
+     "t": "Axon Chiro Pty Ltd (Trustee)",
+     "who": "self",
+     "src": "added",
+     "date": "2026-02-06",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mortgage on Residential Property — Westpac",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on Parliamentary Second Residence — Westpac",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on Residential Property — Commonwealth Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on Investment Property — Commonwealth Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on Investment Property — Commonwealth Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on Investment Property — Commonwealth Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on Investment Property — Commonwealth Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings & Cash Management — Macquarie",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — Macquarie",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — NAB",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "SMSF",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Interest in SMSF previously declared in line with the Explanatory Notes. For the avoidance of any doubt, the SMSF holds no direct equity interest in any listed or unlisted shares, is advised by Ord Minnett and holds the following; Ord Minnett Multi-Asset High Growth Portfolio, KKR Private Equity K PRIME Fund AUD - A Class, Hyperion Small Growth Companies Fund, Fairlight Global Small and Mid Cap (SMID) Fund - A Class, Vaneck Subordinated Bonds and Australian Dollar denominated cash.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-08",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Investments",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Investments",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 8,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Qantas Chairman's Lounge Membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Beyond Membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Beyond Membership",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Denmark Offshore Wind Delegation: In-country costs sponsored by the Royal Danish Consulate and Danish Ministry of Foreign Affairs. International flights paid for personally.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-16",
+     "unsure": false
+    },
+    {
+     "t": "Invited and attended Day 2 of the NRMA Insurance Men's Ashes West Perth, Aust v Eng\nSaturday 22Nov25 | Perth Stadium",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-10",
+     "unsure": false
+    },
+    {
+     "t": "Return flight and accommodation for one night in Port Hedland to attend the opening of the NW Operations Base of a local (Forrest Electorate) family business. Paid in full by MGM Bulks.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-10",
+     "unsure": false
+    },
+    {
+     "t": "Australian Regional Leadership Initiative sponsored my attendance at a cross-parliamentary delegation to Timor L'Este 26 July to 2 August 2026, inclusive of economy class flights, accommodation and meals. Purpose was to witness Australia's foreign aid expenditure in Timor L'Este through a variety of health, education and infrastructure programmes and consider the efficacy and impact of that.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-03",
+     "unsure": false
+    },
+    {
+     "t": "Qantas provided a complimentary upgrade to my economy fare to business class for a flight from Darwin to Dili on 26 July 2026.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-03",
+     "unsure": false
+    },
+    {
+     "t": "Return flights, accommodation, meals and ancillary ground expenses associated with the Taiwan-Australia Cross-Party Parliamentary Delegation 22-26 September 2026, sponsored by the Taipei Economic and Cultural Office.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-08",
+     "unsure": false
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

@@ -1,0 +1,698 @@
+{
+ "name": "Jerome Laxale",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/299174/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Canberra ACT — Investment",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "North Ryde, NSW — Residential",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Canberra Unit",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-15",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 16,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Laxale's Hair and Beauty Supplies Pty Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2025-09-03"
+    },
+    {
+     "t": "GFTH PTY LTD",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Alphinity Sustainable Share Fund",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-24",
+     "unsure": false
+    },
+    {
+     "t": "Australian Ethical Australian Shares Fund",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-24",
+     "unsure": false
+    },
+    {
+     "t": "ClearBridge Global Infrastructure Income Fund",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-24",
+     "unsure": false
+    },
+    {
+     "t": "Franklin Global Responsible Investment Fund",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-24",
+     "unsure": false
+    },
+    {
+     "t": "Gresham GT Feeder Fund",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-24",
+     "unsure": false
+    },
+    {
+     "t": "Ironbark HarbourVest Diversified Private Equity Fund",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-24",
+     "unsure": false
+    },
+    {
+     "t": "KKR Private Equity Fund",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-24",
+     "unsure": false
+    },
+    {
+     "t": "Life Cycle Concentrated Global Share Fund",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-24",
+     "unsure": false
+    },
+    {
+     "t": "Macquarie Energy Transition Infrastructure Fund",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-24",
+     "unsure": false
+    },
+    {
+     "t": "Nanuk New World Fund Active ETF",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-24",
+     "unsure": false
+    },
+    {
+     "t": "Pantheon Global Evergreen Mid- Market Secondaries Fund",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-24",
+     "unsure": false
+    },
+    {
+     "t": "Schroder Specialist Private Equity Fund",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-24",
+     "unsure": false
+    },
+    {
+     "t": "West Street European Prvt Crdt (AUD) E CHN8719AU ...",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-24",
+     "unsure": false
+    },
+    {
+     "t": "Pengana WHEB Sustainable Impact Fund",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-24",
+     "unsure": false
+    },
+    {
+     "t": "BetaShares Australian Sustainability Leaders ETF",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-19",
+     "unsure": false
+    },
+    {
+     "t": "BetaShares Global Sustainability Leaders ETF",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-19",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "trusts",
+   "label": "Trusts",
+   "one": "trust",
+   "many": "trusts",
+   "count": 0,
+   "others": [],
+   "entries": [
+    {
+     "t": "No longer an interest in Koorooba Trust as it has been closed",
+     "who": "partner",
+     "src": "removal",
+     "removed": "2025-08-15",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "registeredDirectorshipsOfCompanies",
+   "label": "Company directorships",
+   "one": "directorship",
+   "many": "directorships",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "GFTH PTY LTD — Consultancy",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Resigned as Member of Statecover Mutual\nResigned as Associate Director of Local Government Procurement\nResigned as Director, Local Government NSW",
+     "who": "self",
+     "src": "removal",
+     "removed": "2025-08-15",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "investments",
+   "label": "Investments",
+   "one": "investment",
+   "many": "investments",
+   "count": 0,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings — Macquarie Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Managed Fund — Colonial First State",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Managed Fund — Australian Ethical",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "ClearBridge Global Infras Inc Fd Hedged\nAlphinity Sustainable Share Fund\nLife Cycle Concentrated Global Share",
+     "who": "self",
+     "src": "removal",
+     "removed": "2026-06-30",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 3,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mortgage on Canberra Property — Resimac",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Home Improvements Loan — Humm",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on residential property — First Mac",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Home Improvement Loan — Humm",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgagee Canberra property - Resimac\nHome Improvement Loan - HUMM",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-15",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 2,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings — ING",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — Macquarie Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — ING",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — ING",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Superannuation",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 3,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Interest from Savings",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Shareholding Dividend",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rent from investment property",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Employment",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Income from Savings",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Shareholding Dividend",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Income from Savings",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Income from Managed Funds",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rent from investment property",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-15",
+     "unsure": false
+    },
+    {
+     "t": "Resigned as Councillor City of Ryde\nResigned as Director of Statecover Mutual\nResigned Associate Director of Local Government Procurement\nResigned as Director of Local Goverb=nment NSW",
+     "who": "self",
+     "src": "removal",
+     "removed": "2025-08-15",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Foxtel installation and subscription at electorate office",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Foxtel installation and subscription at electorate office",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-15",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 19,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Membership QANTAS Chairman's Lounge",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Membership of Virgin Beyond Lounge",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Membership of Virgin Beyond Lounge",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Tickets to Wests Tigers vs Parramatta provided by Venues NSW\nTickets to NSW Swifts vs West Coast Fever provided by Netball NSW\nTickets to State of Origin Game 3 provided by AmpCharge\nTickets to NSW Swifts vs Melbourne Vixens provided by Netball NSW",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-14",
+     "unsure": false
+    },
+    {
+     "t": "Use of vehicles from time to time from Hyundai",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-15",
+     "unsure": false
+    },
+    {
+     "t": "Tickets for Midwinter ball provided by Foxtel",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-28",
+     "unsure": false
+    },
+    {
+     "t": "Ticket to Australia vs India T20 provided by Future Group",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-05",
+     "unsure": false
+    },
+    {
+     "t": "Tickets to AFC Women's Asia Cup\nAustralia vs Korea 8/3/26 - Sydney provided by Football Australia",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-09",
+     "unsure": false
+    },
+    {
+     "t": "Tickets to the Women's Asian Cup Final provided by Football Federation Australia",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-24",
+     "unsure": false
+    },
+    {
+     "t": "Tickets to Sydney Kings vs Adelaide 36ers provided by Hoops Capital",
+     "who": "self",
+     "src": "added",
+     "date": "2026-04-12",
+     "unsure": false
+    },
+    {
+     "t": "Ticket to Parramatta Eels vs Wests Tigers provided by the Parramatta Eels",
+     "who": "self",
+     "src": "added",
+     "date": "2026-04-29",
+     "unsure": false
+    },
+    {
+     "t": "Tickets to NSW Swifts vs GWS Giants Netball provided by Netball NSW",
+     "who": "self",
+     "src": "added",
+     "date": "2026-04-29",
+     "unsure": false
+    },
+    {
+     "t": "Tickets to Sydney FC vs Newcastle Jets provided by the A-Leagues",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-22",
+     "unsure": false
+    },
+    {
+     "t": "Tickets to Australia vs Mexico Game at Parramatta Stadium provided by Football Federation Australia",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-10",
+     "unsure": false
+    },
+    {
+     "t": "Accomodation in Vancouver and Seattle and bus transfer from Vancouver to Seattle provided by Football Federation Australia",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-10",
+     "unsure": false
+    },
+    {
+     "t": "Tickets to Australia vs Türkiye provided by FIFA",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-10",
+     "unsure": false
+    },
+    {
+     "t": "Ticket to Seattle Mariners vs Baltimore Orioles provided by the Seattle Mariners",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-10",
+     "unsure": false
+    },
+    {
+     "t": "Ticket to Australia vs USA provided by FIFA",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-10",
+     "unsure": false
+    },
+    {
+     "t": "Tickets to Sydney FC vs Tottenham Hotspur 29/7/26\nGuest of Sydney FC",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-05",
+     "unsure": false
+    },
+    {
+     "t": "Tickets to Constellation Cup 25 October 2026 - Netball Australia, Australia vs New Zealand",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-26",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 4,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Honorary Patron of the Australian Asian Association of Bennelong",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Honorary Patron - Hunters Hill Rugby Club",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-14",
+     "unsure": false
+    },
+    {
+     "t": "QANTAS Chairman's Lounge\nMembership of Virgin Beyond Lounge",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-15",
+     "unsure": false
+    },
+    {
+     "t": "Membership of Virgin Beyond Lounge\nHonorary Patron - Hunters Hill Rugby Club\nHonorary Patron - Australian Asian Association of Bennelong",
+     "who": "partner",
+     "src": "added",
+     "date": "2025-08-15",
+     "unsure": false
+    },
+    {
+     "t": "Patron of Ryde Hunters Hill and Canada Bay Life Education",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-19",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 5,
+   "others": [],
+   "entries": [
+    {
+     "t": "Provision of venue and catering for constituent events from time to time from Moko Operations Pty Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Provision of venue and catering for constituent events from time to time from The Ranch, Marsfield Provision of venue and catering for constituent events from time to time from memento Hospitality Provision of vehicle from time to time from Hyundai Australia",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Provision of venue and catering from time to time from Gallagher Hotels",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Patron Ryde Hunters Hill & Canada Bay Life Education",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-05",
+     "unsure": false
+    },
+    {
+     "t": "Patron\nKoreaTown Australia Eastwood",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-02",
+     "unsure": false
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

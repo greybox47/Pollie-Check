@@ -1,0 +1,151 @@
+{
+ "name": "Larissa Waters",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/192970",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Pullenvale, Queensland — Residential",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Family Member — Personal loan",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Bank Australia — Savings account",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Bank Australia — Daughter's savings account",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Superannuation - Ethical Super",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Motor Vehicle (1)",
+     "who": null,
+     "src": "added",
+     "date": "2026-01-19",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Complimentary ticket to Garma Festival 2025 by organisers Yothu Yindi Foundation",
+     "who": null,
+     "src": "added",
+     "date": "2025-08-25",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Complementary membership of Qantas and Virgin clubs",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "officeHolderDonating",
+   "label": "Groups they hold office in or donate to",
+   "one": "group",
+   "many": "groups",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "Australian Greens\nQueensland Greens\nGlobal Greens",
+     "who": null,
+     "src": "added",
+     "date": "2025-08-13",
+     "unsure": false
+    },
+    {
+     "t": "Donation to Yothu Yindi Foundation for Garma festival",
+     "who": null,
+     "src": "added",
+     "date": "2025-09-10",
+     "unsure": false
+    },
+    {
+     "t": "Donation to Queensland Azerbaijani Culture House",
+     "who": null,
+     "src": "added",
+     "date": "2025-12-01",
+     "unsure": false
+    },
+    {
+     "t": "Donation to Brisbane Pride's Queen Ball",
+     "who": null,
+     "src": "added",
+     "date": "2026-06-19",
+     "unsure": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+{
+ "name": "Milton Dick",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/53517/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "Durack, Qld — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Griffith, ACT — Secondary residence",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Clayfield, Qld — Investment Property",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Sunrise Beach, Qld — Investment Property",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "Mortgage — Commonwealth Bank of Australia",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage — Commonwealth Bank of Australia",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage — Commonwealth Bank of Australia",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage — Bankwest",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Savings Account — Commonwealth Bank of Australia",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Account — Commonwealth Bank of Australia",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 5,
+   "others": [],
+   "entries": [
+    {
+     "t": "Cable TV subscription for the Electorate Office from Foxtel Cable Television Pty Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Chairman's Lounge Membership from Qantas Airways Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Exclusive Club Membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Parliamentary membership of National Press Club of Australia",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Tie from Sarina Russo - received on 11 May 2026 - valued at $485",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-19",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "2 nights (12 and 13 January 2026) at Sheraton Grand Doha Resort & Convention Hotel, including meals, hospitality and ground transport. Paid by: The Permanent Committee for Organising Conferences (Qatar Ministry of Foreign Affairs)",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-21",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Australian Workers Union of Employees, Qld",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Labor Party",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

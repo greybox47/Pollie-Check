@@ -1,0 +1,445 @@
+{
+ "name": "Jo Briskey",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/263427/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Yarraville, Victoria, Australia — Residential (jointly owned with spouse)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Yarraville, Victoria, Australia — Residential (jointly owned with spouse)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Suncorp Australia",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Santos",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-09-28"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mortgage on residential property (joint with spouse) — ANZ",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Credit Card — ANZ",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on residential property (joint with spouse) — ANZ",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Novated Lease — SGfleet",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings (joint with spouse) — ANZ",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Investment — Raiz",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings (joint with spouse) — ANZ",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — NAB",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — RACQ",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Superannuation",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Life Insurance",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Income from investments set out above",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Income from employment",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 13,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "1x ticket to AFL Dream Time Game from Essendon Football Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "2x tickets to AFL ANZAC Day Game from Essendon Football Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "1x ticket to Suncorp Super Netball Grand Final from Netball Victoria",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "2x tickets to Netball Victoria Grand Final Function",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "1x ticket to AFL Dream Time Game from Essendon Football Club",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "1x ticket to Suncorp Super Netball Grand Final from Netball Victoria",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "2x tickets to the Ladbrokes Cox Plate Day from Moonee Valley Racing Club",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-15",
+     "unsure": false
+    },
+    {
+     "t": "2x tickets to Turnbull Stakes Race Day from Victoria Racing Club",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-15",
+     "unsure": false
+    },
+    {
+     "t": "4x tickets to the AFLW Round 4 Essendon vs Geelong game & club function from Essendon Football Club",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-15",
+     "unsure": false
+    },
+    {
+     "t": "2x corporate tickets to the AFL Preliminary Final Collingwood vs Brisbane from ANACTA",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-15",
+     "unsure": false
+    },
+    {
+     "t": "Essendon vs Collingwood Anzac Day Game: Hospitality (lunch & drinks) & ticket to match on 25/04/26 provided by Essendon Football Club",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-24",
+     "unsure": false
+    },
+    {
+     "t": "Geelong vs Hawthorn AFL Game: 4 tickets provided by Telstra on 06/04/26",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-24",
+     "unsure": false
+    },
+    {
+     "t": "Essendon vs Collingwood Anzac Day Game: Hospitality (lunch & drinks) & ticket to match on 25/04/26 provided by Essendon Football Club",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-08-24",
+     "unsure": false
+    },
+    {
+     "t": "AFL Grand Final: Hospitality & ticket to match on 26/09/26 provided by Endeavour Group",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-28",
+     "unsure": false
+    },
+    {
+     "t": "Rams vs 49ers NFL Game: Hospitality & ticket to match on 09/11/26 provided by NFL",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-28",
+     "unsure": false
+    },
+    {
+     "t": "Tickets & hospitality to Melbourne Fringe Festival Program Launch on 7/08/26 provided by Melbourne Fringe Festival",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-28",
+     "unsure": false
+    },
+    {
+     "t": "AFL Grand Final: Hospitality & ticket to match on 26/09/26 provided by Endeavour Group",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-09-28",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Refreshments from ANACTA for First Speech function on 23/08/2025",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Hospitality paid for by Banksia Strategic Partners for an event held on 23/04/26",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-24",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 10,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Australian Labor Party",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "United Workers Union",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Electrical Trades Union Victoria",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Manufacturing Workers Union",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Community and Public Sector Union",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Western Bulldogs Football Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "EMILYs List",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Lounge Membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Qantas Lounge Membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Labor Party",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "United Workers Union",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Western Bulldogs Football Club",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Lounge Membership",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Western Bulldogs Football Club",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Honorary Membership: Melbourne Royal 2026/27",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-28",
+     "unsure": false
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

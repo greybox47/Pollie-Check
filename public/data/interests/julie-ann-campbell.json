@@ -1,0 +1,346 @@
+{
+ "name": "Julie-Ann Campbell",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/312823/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Corinda QLD — Residential (with partner)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Newmarket QLD — Investment",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Corinda QLD — Residential (with partner)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mortgages — Westpac",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage — Westpac",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 2,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings accounts — Westpac",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Investment account — Westpac",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings account — Commonwealth Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Investment account — Commonwealth Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings account — Westpac",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings account — Commonwealth Bank",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Superannuation - Australian Super",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Life policy - TAL",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation - Australian Retirement Trust",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Rent",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Salary - Australian Retirement Trust",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Qantas Chairman's Lounge",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Beyond Membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 9,
+   "others": [],
+   "entries": [
+    {
+     "t": "1 x ticket to Wallaroos Rugby game 23/05/25 - hosted by Rugby Australia",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Unrequested flight upgrade from Qantas on 21/07/25",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Event hosted by Anacta - 24/07/25",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "4 x tickets to Brisbane Blaze gifted by Hockey QLD. 2 of those tickets were then donated to a local hockey club.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-12",
+     "unsure": false
+    },
+    {
+     "t": "Gift from Suncorp of 8 x tickets to Super Rugby game Reds vs Highlanders on 27/02/26; all tickets donated to local rugby clubs",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-16",
+     "unsure": false
+    },
+    {
+     "t": "4 x tickets to QLD Firebirds vs Sunshine Coast Lightning Netball. Shared w/2 x local players and their guardian. Gift from Netball Queensland",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-04",
+     "unsure": false
+    },
+    {
+     "t": "Unrequested flight upgrade from Qantas on 25/06/26",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-29",
+     "unsure": false
+    },
+    {
+     "t": "Unrequested flight upgrade from Qantas on 06/09/26",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-21",
+     "unsure": false
+    },
+    {
+     "t": "Ticket to and hospitality at Davis Cup Australia vs Poland - 19/09/26 held in Moreton electorate. Gift of Tennis Australia",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-21",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 9,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "ALP (QLD branch)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "AMWU",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Souths Sports Club Acacia Ridge",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Sunnybank Community & Sports Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "EMILY's List Australia",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Patron of Graceville Croquet Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Benarrawa Community Organisation",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "ALP (QLD branch)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "AWU",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "RACQ",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Friend of St David's Neighbourhood Centre\nPatron of Sunnybank and District Brass Band",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-21",
+     "unsure": false
+    },
+    {
+     "t": "Honorary patron of St George Chinese Community Memorial Committee",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-21",
+     "unsure": false
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

@@ -1,0 +1,233 @@
+{
+ "name": "Monique Ryan",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/297660/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Kooyong, Victoria — Residence",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "registeredDirectorshipsOfCompanies",
+   "label": "Company directorships",
+   "one": "directorship",
+   "many": "directorships",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Kooyong Independent Limited — Sole trader",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Kooyong Independent Limited — Sole trader",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 1,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings\nMortgage — CBA\nNAB\nCBA",
+     "who": "self",
+     "asWritten": true,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — NAB",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage — CBA",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — CBA",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Car - Volvo XC40 EV",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation & Life Insurance - UniSuper",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation & Life Insurance - Australian Super",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 6,
+   "others": [],
+   "entries": [
+    {
+     "t": "Gift: box of cards, wrapping paper, and a paperweight from Endeavour Foundation, estimated value ~$50",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-08",
+     "unsure": false,
+     "removed": "2025-12-08"
+    },
+    {
+     "t": "Tickets to President's Brunch and Kooyong Classic Tennis Tournament 15 Jan 2026 x3 from Kooyong Lawn Tennis Club. Est value $450.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-02-06",
+     "unsure": false
+    },
+    {
+     "t": "Nine bottles of wine from Andrew Simpson. Est value. Est value $345.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-02-06",
+     "unsure": false
+    },
+    {
+     "t": "Two bags of coffee bean from Industry Beans. Est value $136.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-02-06",
+     "unsure": false
+    },
+    {
+     "t": "Complimentary subscription to Rampart",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-16",
+     "unsure": false
+    },
+    {
+     "t": "Two tickets to the Federal Parliamentary Press Gallery Midwinter Ball on 1 July 2026 from the Australian Financial Review",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-28",
+     "unsure": false
+    },
+    {
+     "t": "2 tickets to performance of The Spare Room from The Board of Victorian Opera",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-12",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "15.11.25: Guest of AFLW at Hawthorn v. Carlton AFLW game at Ikon Park. Estimated value of hospitality ~$50.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-08",
+     "unsure": false
+    },
+    {
+     "t": "Guest of the Australasian Global Health Alliance to their Intergenerational Global Health Masterclass event held in Sydney",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-27",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Fellowship, Royal Australasian College of Physicians",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Annual Membership - Carlton AFL and AFLW teams",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rotary Club of Balwyn (paid membership)",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-16",
+     "unsure": false
+    }
+   ]
+  }
+ ],
+ "warnings": [
+  "section 8 (self): columns have different numbers of entries; kept as one combined entry"
+ ]
+}

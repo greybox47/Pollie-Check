@@ -1,0 +1,485 @@
+{
+ "name": "Colin Boyce",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/299498/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 5,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Taroom, QLD — Cattle grazing (joint tenants)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Taroom, QLD — Cattle grazing (tenants in common)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Taroom, QLD — Cattle grazing (joint tenants)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Taroom, QLD — Cattle grazing (leasehold)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Wandoan, QLD — Cattle grazing (leasehold)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Taroom, QLD — Cattle grazing (joint tenants)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Taroom, QLD — Cattle grazing (tenants in common)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Taroom, QLD — Cattle grazing (joint tenants)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Taroom, QLD — Cattle grazing (leasehold)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Wandoan, QLD — Cattle grazing (leasehold)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 4,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Everest Earthmoving Pty Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Far Ltd FPO",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "CE & TS Boyce Family Trust",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "CE & TS Boyce",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Everest Earthmoving Pty Ltd",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Far Ltd FPO",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "CE & TS Boyce Family Trust",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "CE & TS Boyce",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "trusts",
+   "label": "Trusts",
+   "one": "trust",
+   "many": "trusts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "CE & TS Boyce Family Trust — Cattle grazing — Director, Beneficiary",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Everest Earthmoving Pty Ltd — Trustee of Family trust — Director, Beneficiary",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "CE & TS Boyce Family Trust — Cattle grazing — Director, Beneficiary",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Everest Earthmoving Pty Ltd — Trustee of Family trust — Beneficiary",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "registeredDirectorshipsOfCompanies",
+   "label": "Company directorships",
+   "one": "directorship",
+   "many": "directorships",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "CE & TS Boyce Family Trust — Owns stock, plant and equipment associated with cattle grazing",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Everest Earthmoving Pty Ltd — Earthmoving operations",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "CE & TS Boyce Family Trust — Owns stock, plant and equipment associated with cattle grazing",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Everest Earthmoving Pty Ltd — Earthmoving operations",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "partnerships",
+   "label": "Partnerships",
+   "one": "partnership",
+   "many": "partnerships",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "CE & TS Boyce — Partner — Cattle grazing",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "CE & TS Boyce — Partner — Cattle grazing",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mortgage — Rabobank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage — QRAA",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage — Rabobank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage — QRAA",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings — Commonwealth Bank of Australia",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — Commonwealth Bank of Australia",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — Commonwealth Bank of Australia",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — Commonwealth Bank of Australia",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Plant & Equipment to operate cattle grazing and earthmoving interests, including shed equipment and machinery",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Plant & Equipment to operate cattle grazing and earthmoving interests, including shed equipment and machinery",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Santos Radio Tower",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Santos Radio Tower",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Councillor, Banana Shire Council Division 6",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Foxtel Subscription",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "2 Return Flights to Carmichael Mine from Rockhampton - Bravus Mining (24 Oct 2023)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Fully funded return International airfares (Gladstone - London), accommodation and hospitality (4 nights) and conference passes - provided by Alliance for Responsible Citizenship Conference 2026.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-28",
+     "unsure": false
+    },
+    {
+     "t": "Fully funded return International airfares (Gladstone - London), accommodation and hospitality (4 nights) and conference passes - provided by Alliance for Responsible Citizenship Conference 2026.",
+     "who": "partner",
+     "src": "removal",
+     "removed": "2026-07-28",
+     "unsure": false
+    },
+    {
+     "t": "Fully funded return International airfares (Gladstone - London), accommodation and hospitality (4 nights) and conference passes - provided by Alliance for Responsible Citizenship conference 2026.",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-07-28",
+     "unsure": false
+    },
+    {
+     "t": "Tickets to Ports Australia Biennial Conference function, attended 22 & 23 September 2026. (Tickets supplied by Ports Australia).",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-15",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "QANTAS Chairmans Lounge Membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Beyond Membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "LNP Membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "LNP Membership",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-11-20"
+    },
+    {
+     "t": "Vice Patron of Wide Bay Capricorn Surf Lifesaving Branch",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-15",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Deputy Mayor of Banana Shire Council",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

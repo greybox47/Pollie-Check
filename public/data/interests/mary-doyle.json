@@ -1,0 +1,162 @@
+{
+ "name": "Mary Doyle",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/299962/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Outer Eastern Suburbs, Victoria — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2025-11-21"
+    },
+    {
+     "t": "Bayswater, Residential",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-21",
+     "unsure": false
+    },
+    {
+     "t": "Outer Eastern Suburbs Victoria, Family Residence",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-21",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Mortgage — Macquarie Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 5,
+   "others": [],
+   "entries": [
+    {
+     "t": "Savings Account — Macquarie Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Offset Account — Macquarie Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Everyday Account — ME Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation — UniSuper",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation — AustralianSuper",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Qantas Chairman's Lounge membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Fabrics of unknown value, gifted during overseas delegation, 20th - 25th April 2026.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-05",
+     "unsure": false
+    },
+    {
+     "t": "Registration for \"Women Deliver 2026\" Conference from Australian Parliamentary Friends of Population and Development (APGPD) Family Planning Australia, value $950 USD. 27 April 2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-05",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "Australian Services Union - Private Sector Branch",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Media Entertainment Arts Alliance",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Victorian ALP Membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Qantas Chairman's Lounge Membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

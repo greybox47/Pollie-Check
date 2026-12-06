@@ -1,0 +1,544 @@
+{
+ "name": "Andrew Wallace",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/265967/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mooloolah Valley — Principal Place of Residence",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Kelowna, British Columbia, Canada — Investment/Holiday house",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 6,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Wallco Property Group Pty Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "QHF Properties Pty Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Telstra Corporation",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "A2Milk",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Vanguard Investment Unit Holdings by Self-Managed Super Fund",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Vanguard Investments Unit Holdings",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Telstra Corporation",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "A2 Milk",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Vanguard Investment Unit Holdings",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "trusts",
+   "label": "Trusts",
+   "one": "trust",
+   "many": "trusts",
+   "count": 2,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Wallace Family Trust\nAB & LJ Wallace\nSuperannuation Fund\nQHF Properties Pty Ltd\nUnit Trust — Property Holdings:\nRes Investment Property\nKingston ACT with liabilities to the CBA\nSelf Managed Superannuation Fund\nProperty\nProperty Holdings:\nNo current properties held — Discretionary\nMember Balance\nDiscretionary",
+     "who": "self",
+     "asWritten": true,
+     "src": "statement"
+    },
+    {
+     "t": "Wallace Family Trust\nAB & LJ Wallace\nSuperannuation Fund — Property Holdings\nSelf Managed Superannuation Fund — Discretionary\nMember Balance",
+     "who": "partner",
+     "asWritten": true,
+     "src": "statement"
+    },
+    {
+     "t": "Wallace Family Trust — Property Holdings — Discretionary",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "AB & LJ Wallace\nSuperannuation Fund — Self Managed Superannuation Fund — Member Balance (as trustee)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "AB & LJ Wallace Superannuation Fund — Self Managed Superannuation Fund — Member Balance (as trustee)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "registeredDirectorshipsOfCompanies",
+   "label": "Company directorships",
+   "one": "directorship",
+   "many": "directorships",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Wallco Property Group Pty Ltd\nQHF Properties Pty Ltd — Property Holdings\nResidential Investment Property:\n- Currently none held\nVanguard Investment Holdings\nProperty Holdings\nResidential Investment Property:\n- Currently none held",
+     "who": "self",
+     "asWritten": true,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Credit Cards x2 — Commonwealth Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Credit Cards x2 — Commonwealth Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 2,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings and Investment Accounts — Commonwealth Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Accounts — TD Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings and Investment Accounts — Commonwealth Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Accounts — TD Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings and Investment Accounts — Commonwealth Bank",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 4,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Motor Vehicle",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Motorcycle",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Holiday Time Share",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Tools of Trade",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Holiday Time Share",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Motor Vehicle",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Motor Vehicle",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Distribution from Wallace Family Trust",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Distribution from Wallace Family Trust",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Income from micro business",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Income from rental of holiday home",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Distribution from Wallace Family Trust",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Income from part-time employment",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 4,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Cricket Australia 2nd Test match - Complimentary Day 3 ticket x 1",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-08",
+     "unsure": false
+    },
+    {
+     "t": "Steve Irwin Gala- complimentary tickets x 2",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-08",
+     "unsure": false
+    },
+    {
+     "t": "Garden Mulch supplied by Bassett Barks valued at $1200",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-12",
+     "unsure": false
+    },
+    {
+     "t": "Financial Planning Advice from Profile Financial Services valued at $6,380",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-16",
+     "unsure": false
+    },
+    {
+     "t": "Financial Planning Advice from Profile Financial Services valued at $6,380",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-07-16",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 4,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Qantas Chairman's Lounge Membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Australia VIP Membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Save the Children Trip to Laos 2025",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Any and all other sponsored travel has been declared in previous Terms of Parliament",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Qantas Chairman's Lounge Membership",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Australia VIP Membership",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 6,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Alexandra Headland Surf Life Saving Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mooloolaba Surf Life Saving Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Liberal National Party of Queensland",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Kawana Bowls Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Sunshine Coast Lightning",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Bar Association of Queensland",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Liberal National Party of Queensland",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Sunshine Coast Lightning",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Sporting Wheelies and Disabled Association",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Wide Bay Region Swimming Club",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Swimming Qld",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Sunshine Coast Lightning",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Sports Inclusion",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "McKinnon Institute for Political Leadership Scholarship: Advanced Political Leadership - cost $24,000 (plus GST).",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Foxtel Subscription valued at $1,980",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  }
+ ],
+ "warnings": [
+  "section 2i (self): columns have different numbers of entries; kept as one combined entry",
+  "section 2i (partner): columns have different numbers of entries; kept as one combined entry",
+  "section 4 (self): columns have different numbers of entries; kept as one combined entry"
+ ]
+}

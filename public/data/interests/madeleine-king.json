@@ -1,0 +1,705 @@
+{
+ "name": "Madeleine King",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/102376/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 4,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Shoalwater Bay, WA — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Beaconsfield, WA — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Osmington, WA — Investment",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Barton, ACT — Canberra Residence",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Shoalwater Bay, WA — Residential",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Beaconsfield, WA — Residential",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Osmington, WA — Investment",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Australian Distilling Pty Ltd",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "registeredDirectorshipsOfCompanies",
+   "label": "Company directorships",
+   "one": "directorship",
+   "many": "directorships",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Renaissance Man Services — Property Services",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mortgages on all properties listed (joint and several liabilities with spouse) — Commonwealth Bank, Westpac, St George",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgages on all properties listed (joint and several liabilities with spouse) — Commonwealth Bank, Westpac, St George",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "VW Multi van",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Uni Super Account - Growth, Balanced",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Uni Super Account - Growth, Balanced",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 22,
+   "others": [],
+   "entries": [
+    {
+     "t": "Gifts from Pharmacy Guild Australia:\n2 x lip balms\n1 x diary\n1 x first aid kit\n1 x insulated cup\n1 x tissue box\n1 x hand sanitiser\n3 x pens\n1 x bag of jelly beans\n1 x map\nTotal amount $114\nDate of receipt: 16/07/2025",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-13",
+     "unsure": false
+    },
+    {
+     "t": "Gifts Embassy of Israel Ambassador Amir Maimon:\n4 x tea bags\n1 x mug\nTotal: $18\nDate of receipt: 16/07/2025",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-13",
+     "unsure": false
+    },
+    {
+     "t": "Embassy of the State of Qatar in Canberra\nWind Tower\nTotal: $200\nDate of receipt: 30/07/2025",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-13",
+     "unsure": false
+    },
+    {
+     "t": "Gift from the Head of the Taiwan Mission\nGold plated artwork\nValue: $200\nDate of receipt: 27/08/2025",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-13",
+     "unsure": false
+    },
+    {
+     "t": "Gift from Chinese Ambassador He Xiao Qian\nSilk scarf\nAmount: $100\nDate of receipt: 03/09/2025",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-13",
+     "unsure": false
+    },
+    {
+     "t": "Gifted by Consul General of Japan\nPhoto frame\nValue: $150\nDate of receipt: 18/09/2025",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-13",
+     "unsure": false
+    },
+    {
+     "t": "Gifted by Amazon Store\nPen, Jerky and Pouch\nAmount: $37.50\nDate of receipt: 22/10/2025",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-13",
+     "unsure": false
+    },
+    {
+     "t": "Provided by: AJBCC Annual Conference\nGift: Kawasaki model motorbike and book\nValue: $70\nReceipt date: 06/10/2025",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-01",
+     "unsure": false
+    },
+    {
+     "t": "Provided by: Ambassador of Philippines\nGift: Wooden decorative box and beaded pouch\nValue: $70\nDate of Receipt: 27/11/2025",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-01",
+     "unsure": false
+    },
+    {
+     "t": "1 wooden model of a \"junk\" boat.\n1 map of the Marshall Islands made from wood and shells\nGifted by: the Hon Kalani Kaneko, Minister for Foreign Affairs and Trade for the Republic of the Marshall Islands\nValue: Unknown\nReceived: 29/01/2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-04-07",
+     "unsure": false
+    },
+    {
+     "t": "1 x personalised Matilda's soccer jersey.\nGifted by: Football Australia.\nValue: $125\nReceived: 02/2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-04-07",
+     "unsure": false
+    },
+    {
+     "t": "Gift bag including, bottle of Riddoch Coonawarra Elgin's Crossing CS 2022, bottle of Goora Madda classic extra virgin olive oil, jar of le Saucier rosemary jus, a beef industry scarf, beef industry baseball cap.\nGifted by: Beef Australia\nValue: Unknown\nReceived: 04/03/2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-04-07",
+     "unsure": false
+    },
+    {
+     "t": "Date: 01/07/2026\nGift: Whiskey\nProvided by The Barrel from Asahi Beverages\nValue: $100",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-07",
+     "unsure": false
+    },
+    {
+     "t": "Date: 14/07/2026\nBox of mangoes\nProvided by the Prime Minister of Republic of Pakistan\nValue: Unknown",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-07",
+     "unsure": false
+    },
+    {
+     "t": "Date: 09/06/2026\nAn orb made of Fluorite\nGifted by Tivan Limited\nValue: Unknown",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-07",
+     "unsure": false
+    },
+    {
+     "t": "Date: 13/05/2026\nPersonalised Socceroos jersey\nGifted by Football Australia\nValue: $130.00",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-07",
+     "unsure": false
+    },
+    {
+     "t": "Gift: Enamelled box containing a silk scarf\nProvided by: His excellency Mr Le M.nh Hung, Vietnamese Minister for Industry and Trade.\nValue: Unknown\nDate provided: 11/08/26",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-15",
+     "unsure": false
+    },
+    {
+     "t": "1 x painted plate and 2x painted clap sticks\nProvided by: NT Traditional Owners of the Land, the Ammatyerr People\nValue: Unknown\nReceived: 08/10/2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-12-03",
+     "unsure": false
+    },
+    {
+     "t": "3 x coffee mugs\nProvided by: Communications and Engagement Agency, Fifty Acres\nValue: Unknown\nReceived: 12/10/2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-12-03",
+     "unsure": false
+    },
+    {
+     "t": "1 x double thickness tea cup and presentation box of tea\nProvided by: AJBCWA\nValue: Unknown\nReceived: 17/11/2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-12-03",
+     "unsure": false
+    },
+    {
+     "t": "2 x crystal whiskey glasses and 1 x framed commemoration certificate\nProvided by: INPEX\nValue: Unknown\nReceived: 17/11/2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-12-03",
+     "unsure": false
+    },
+    {
+     "t": "1 x bottle olive oil, dreidels and memorial candle for 1st Anniversary of Bondi\nProvided: Embassy of Israel in Australia\nValue: Unknown\nReceived: 24/11/2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-12-03",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 45,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Qantas: Chairman's Lounge membership- ongoing",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Australia: The Club membership - ongoing",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Perth Airport: complimentary short term parking",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Australia: The Club membership - ongoing",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Qantas: Chairman's Lounge membership- ongoing",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "1 seat at Seven West Media table for the leadership matters breakfast.\nDate of receipt: 24/04/25\nValue: Unknown",
+     "who": "self",
+     "src": "added",
+     "date": "2025-07-22",
+     "unsure": false
+    },
+    {
+     "t": "Dinner with James Chessell, Editor- IChief, Australian Financial Review\nClive Bingwa, Managing Director, Channel 9 also in attendance\nDate of Receipt: 20/05/25\nValue: Unknown",
+     "who": "self",
+     "src": "added",
+     "date": "2025-07-22",
+     "unsure": false
+    },
+    {
+     "t": "Attend with husband 2025 WA of the year awards as guest of Chamber of Minerals & Energy WA\nDate of Receipt: 29/05/25\nValue: Unknown",
+     "who": "self",
+     "src": "added",
+     "date": "2025-07-22",
+     "unsure": false
+    },
+    {
+     "t": "Attend with husband FIFA World Cup 2026 Qualifier - Australia v Japan as guest of JERA Australia\nDate Received: 05/06/25\nValue: Unknown",
+     "who": "self",
+     "src": "added",
+     "date": "2025-07-22",
+     "unsure": false
+    },
+    {
+     "t": "Attend with husband corporate box of Football Australia FIFA World Cup 2026 Qualifier - Australia v Japan\nDate Received: 05/06/25\nValue: Unknown",
+     "who": "self",
+     "src": "added",
+     "date": "2025-07-22",
+     "unsure": false
+    },
+    {
+     "t": "Charter flights from Perth to Paraburdoo and return for the opening of Western Range courtesy of Rio Tinto\nDate Received: 06/06/2025\nValue: Unknown",
+     "who": "self",
+     "src": "added",
+     "date": "2025-07-22",
+     "unsure": false
+    },
+    {
+     "t": "Attend with husband AFL game Fremantle v North Melbourne as guests of Seven West Media\nDate Received: 14/06/25\nValue: Unknown",
+     "who": "self",
+     "src": "added",
+     "date": "2025-07-22",
+     "unsure": false
+    },
+    {
+     "t": "Attend with husband RAC Derby Fremantle v West Coast as a guest of Fremantle Dockers President\nDate of receipt: 26/07/2025",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-13",
+     "unsure": false
+    },
+    {
+     "t": "Attend RTS private dinner hosted by Kerry Stokes AC at Crown Towers\nValue : Unknown\nDate of receipt: 18/08/2025",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-13",
+     "unsure": false
+    },
+    {
+     "t": "Attend with husband 2025 AFL Elimination Final Fremantle v Gold Coast. Hosted by the AFL. Value: Unknown\nDate of receipt: 06/09/2025",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-13",
+     "unsure": false
+    },
+    {
+     "t": "Charter flights, hospitality and accommodation to facilitate a briefing, tour and announcement at Olympic Dam. Provided by BHP.\nValue: Unknown\nDate of receipt: 01/10/2025",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-13",
+     "unsure": false
+    },
+    {
+     "t": "Attend Bledisloe cup pre-match event hosted by CIMIC Group\nValue: Unknown\nDate of receipt: 04/10/2025",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-13",
+     "unsure": false
+    },
+    {
+     "t": "Attend with husband Telethon Weekend welcome drinks hosted by Seven West Media.\nValue: Unknown\nDate of receipt: 17/10/2025",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-13",
+     "unsure": false
+    },
+    {
+     "t": "Evening with 7sport commentary team & cricket legends on eve of the Ashes Day 1.\nProvided by: 7 West media\nValue: Unknown\nReceipt date: 20/11/2025",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-01",
+     "unsure": false
+    },
+    {
+     "t": "Attend day 1 of the Ashes West Test.\nProvided by: 7 West Media.\nValue: Unknown\nReceipt date: 21/11/2025",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-01",
+     "unsure": false
+    },
+    {
+     "t": "2 tickets to Tim Minchin Concert.\nProvided by: Tim Minchin\nValue: Unknown\nReceipt date: 22/11/2025",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-01",
+     "unsure": false
+    },
+    {
+     "t": "Dinner with Khao Dao CCO ConocoPhillips and others\nHosted by Hawker Britten\nValue: Unknown\nReceipt date: 05/11/2025",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-01",
+     "unsure": false
+    },
+    {
+     "t": "Evening with 7sport commentary team & cricket legends on eve of the Ashes Day 1.\nProvided by: 7 West media\nValue: Unknown\nReceipt date: 20/11/2025",
+     "who": "partner",
+     "src": "added",
+     "date": "2025-12-01",
+     "unsure": false
+    },
+    {
+     "t": "Attend day 1 of the Ashes West Test.\nProvided by: 7 West Media.\nValue: Unknown\nReceipt date: 21/11/2025",
+     "who": "partner",
+     "src": "added",
+     "date": "2025-12-01",
+     "unsure": false
+    },
+    {
+     "t": "Travel on WA State Government jet with the Hon David Michael MLA, Minister for Mines & Petroleum Perth to Airstrip Leinster to Perth\nValue: Unknown\nDate of Receipt : 10/07/2025",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-01",
+     "unsure": false
+    },
+    {
+     "t": "2 tickets to Fremantle v Hawthorn plus hospitality in corporate box\nProvided by: Seven west media\nValue: Unknown\nReceipt date: 12/07/2025",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-01",
+     "unsure": false
+    },
+    {
+     "t": "2 tickets to BBL Final: Perth Scorchers v Sydney Sixers at Optus Stadium\\\nProvided by: WA Cricket\nReceived: 25/01/2026\nValue: Unknown",
+     "who": "self",
+     "src": "added",
+     "date": "2026-02-26",
+     "unsure": false
+    },
+    {
+     "t": "2 tickets to AAMI Origin function and game - WA v Vic\nGifted by: AFL Chairperson Richard Goyder AO\nValue: Unknown\nReceived: 14/02/2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-04-07",
+     "unsure": false
+    },
+    {
+     "t": "Date: 29/04/2026\nAttend Prime Minister Industry breakfeast at The Westin\nProvided by: Woodside\nValue: Unknown",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-07",
+     "unsure": false
+    },
+    {
+     "t": "Date: 01/072026\nAttend Midwinter Ball with husband\nProvided by LION\nValue: Unknown",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-07",
+     "unsure": false
+    },
+    {
+     "t": "Date: 04/07/2026\nAttend Manuka Oval for the Fremantle Football Club's Captain's Run\nHosted by Simon Garlick CEO\nValue: Unknown",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-07",
+     "unsure": false
+    },
+    {
+     "t": "Date: 14/07/2026\n4 tickets to Fremantle v GWS AFL game\nHosted by Woodside\nValue: Unknown",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-07",
+     "unsure": false
+    },
+    {
+     "t": "Date: 28/07/2026\nTravel from Karratha to Perth as guest of the Hon Roger Cook, MLA Premier of WA\nValue: Unknown",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-07",
+     "unsure": false
+    },
+    {
+     "t": "Date: 06/06/2026\n2 tickets to AFL Game North Melbourne v Fremantle and hospitality courtesy of the North Melbourne Football Club\nValue: Unknown",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-07",
+     "unsure": false
+    },
+    {
+     "t": "Date: 08/06/26\nAir transport to various sites across remote east Kimberley and Wyndham for Minister King and traveling party.\nValue: Unknown",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-07",
+     "unsure": false
+    },
+    {
+     "t": "Date: 09/06/2026\nBoat Tour of Lake Argyle hosted by Pacific Blue\nValue: Unknown",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-07",
+     "unsure": false
+    },
+    {
+     "t": "Date: 18/06/2026\nPresident's suite match day function hosted by Fremantle Football Club\nValue: Unknown",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-07",
+     "unsure": false
+    },
+    {
+     "t": "Date: 18/06/2026\n2 tickets to the AFL Fremantle v Geelong with hospitality\nProvided by Telethon Trust\nValue: Unknown",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-07",
+     "unsure": false
+    },
+    {
+     "t": "Date: 21/06/2026\nDinner with Premier Roger Cook MLA at Ostani's Hotel Realm\nValue: Unknown",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-07",
+     "unsure": false
+    },
+    {
+     "t": "Date: 06/05/2026\nLunch at the National Press Club as a guest speaker\nAmanda Lacaze, Rare Earths Ltd\nValue: Unknown",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-07",
+     "unsure": false
+    },
+    {
+     "t": "Date:13/05/2026\nLunch at the Treasurer's National Press Club Speech\nAs a guest of SEC NEWGATE\nValue: Unknown",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-07",
+     "unsure": false
+    },
+    {
+     "t": "2 x tickets and hospitality at the Fremantle v Adelaide AFL Game courtesy of 7 West media.\nValue: Unknown\nDate provided: 14/08/26",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-15",
+     "unsure": false
+    },
+    {
+     "t": "Correction to a 7th of August Date alteration:\n14/07/2026 - 4 tickets to Fremantle v GWS AFL game\nHosted by Woodside\nValue: Unknown\nThis was on the 04/07/26",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-15",
+     "unsure": false
+    },
+    {
+     "t": "Transport (bus and chartered flight) from Darwin Daly Waters (Beetaloo site) and return for Minister and 2 staff.\nValue: Unknown\nReceived: 01/09/2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-12-03",
+     "unsure": false
+    },
+    {
+     "t": "2 tickets to Fremantle v Hawthorn AFL Qualifying Final\nProvided by: Gage Roads Brewery\nValue: Unknown\nReceived: 03/09/2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-12-03",
+     "unsure": false
+    },
+    {
+     "t": "2 tickets to Fremantle v Hawthorn AFL Qualifying Final\nProvided by: AFL\nValue: Unknown\nReceived: 03/09/2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-12-03",
+     "unsure": false
+    },
+    {
+     "t": "2 tickets to Fremantle v Geelong 1st Semi Final\nProvided by: AFL\nValue: Unknown\nReceived: 11/09/2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-12-03",
+     "unsure": false
+    },
+    {
+     "t": "2 tickets to Sydney Swans v Fremantle Dockers Preliminary Final at SCG\nProvided by; AFL\nValue: Unknown\nReceived: 18/09/2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-12-03",
+     "unsure": false
+    },
+    {
+     "t": "2 tickets to Fremantle v Brisbane AFL Grand Final\nProvided by: Endeavour Group\nValue: Unknown\nReceived: 26/09/2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-12-03",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 3,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "University of West Australia Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Fremantle Football Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Labor Party",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Labor Party",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

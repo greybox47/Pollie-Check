@@ -1,0 +1,455 @@
+{
+ "name": "Anne Webster",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/281688/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Cabarita, Victoria — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Griffith, ACT — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Cabarita, Victoria — Residential",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Griffith, ACT — Residential",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 12,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "EFTS Battery Tech & Lithium",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2025-09-12"
+    },
+    {
+     "t": "Westpac Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Brambles Industries",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Telstra",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Uranium",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Piedmont Lithium",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Vicinity Centres",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "West Wits Mining",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Liontown Resources",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Empire Resources",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Arizona Lithium",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Coles Groups",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Scentre Group",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Global X Battery Tech & Lithium ETF\nWestpac Bank\nBrambles Industries\nTelstra\nPiedmont Lithium\nVicinity Centres\nWest Wits Mining\nLiontown Resources\nEmpire Resources\nArizona Lithium\nColes Group\nScentre Group\nDeep Yellow Ltd",
+     "who": "partner",
+     "src": "added",
+     "date": "2025-09-12",
+     "unsure": false
+    },
+    {
+     "t": "Bubs Australia Limited Share",
+     "who": "partner",
+     "src": "added",
+     "date": "2025-11-25",
+     "unsure": false
+    },
+    {
+     "t": "purchase of Prairie Lithium Limited",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-01-16",
+     "unsure": false
+    },
+    {
+     "t": "Vanguard Australian Shares - ASX",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-07-08",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "trusts",
+   "label": "Trusts",
+   "one": "trust",
+   "many": "trusts",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Webster Family Trust — Investment Trust — General Beneficiary",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Webster Family Trust — Investment Trust — General Beneficiary",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Ontario Medical Clinic — Unit Trust — General Beneficiary",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "registeredDirectorshipsOfCompanies",
+   "label": "Company directorships",
+   "one": "directorship",
+   "many": "directorships",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Zoe Support Australia — NFP Charity",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "investments",
+   "label": "Investments",
+   "one": "investment",
+   "many": "investments",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Managed Super Fund — MLC",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Managed Super Fund — MLC",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mortgage — National Australia Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage — National Australia Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Investment Account — National Australia Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Investment Account — National Australia Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mercedes Benz 350 E (2006)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Porsche Macan S (2018)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Self employed Medical Practice",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Spouse- Medical Advisor for Murray PHN",
+     "who": "partner",
+     "src": "added",
+     "date": "2025-09-12",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 10,
+   "others": [],
+   "entries": [
+    {
+     "t": "Foxtel Subscription for the Mildura Office",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Qantas Chairman's lounge Membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Australia Beyond Lounge - Melbourne, Sydney & Brisbane",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Gifted two tickets to attend AFL Grand Final 2025 - Brisbane Lions vs Geelong Cats on the 27th September 2025. Tickets are a gift from the Brisbane Lions.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-24",
+     "unsure": false
+    },
+    {
+     "t": "Gifted 2 tickets to attend Day 2 of the NRMA Insurance Ashes Boxing Day Test between Australia and England on 27.12.25",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-16",
+     "unsure": false
+    },
+    {
+     "t": "Tickets for Geelong Cats v Fremantle Dockers match at GMHBA Stadium (VIC)",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-13",
+     "unsure": false
+    },
+    {
+     "t": "Free TV - 1 ticket for the Mid-winter Ball Canberra",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-24",
+     "unsure": false
+    },
+    {
+     "t": "2 tickets between the Asahi Marquee and TAB Marquee at Melbourne Cup Day",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-04",
+     "unsure": false
+    },
+    {
+     "t": "2 tickets to the Nine Marquee at Lexus Melbourne Cup Day",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-04",
+     "unsure": false
+    },
+    {
+     "t": "2 tickets to the AHA National Board Luncheon at South Yarra",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-04",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Spouse - Medical Advisor for Murray PHN",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Dr Philip Webster is on the Board of Directors for Zoe Support Mildura.",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Dr Anne Webster was the founding director until 2018",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Daughter Bethany Scholar is also a Director but is not a dependent of Dr Anne Webster",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Spouse - Board Member on the Board of the Murray PHN",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-01-16",
+     "unsure": false
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

@@ -1,0 +1,213 @@
+{
+ "name": "Mary Aldred",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/11788/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Warragul — Residential home.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Port Melbourne — Investment property.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "Mortgage on residential home. — Commonwealth Bank.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on investment property. — Commonwealth Bank.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "MasterCard credit card. — Commonwealth Bank.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Amex credit card. — American Express.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Savings Account — Commonwealth Bank.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Offset Account — Commonwealth Bank.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Car.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-01-12"
+    },
+    {
+     "t": "Please add: Industry superannuation fund.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-12",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 5,
+   "others": [],
+   "entries": [
+    {
+     "t": "Qantas Chairman's Lounge.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Beyond Lounge.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Tickets x2 to Australian Open men’s semi final tennis from Sportsbet.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-02-12",
+     "unsure": false
+    },
+    {
+     "t": "12 month complimentary membership of the National Press Club of Australia following speech on 22 July, 2026.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-14",
+     "unsure": false
+    },
+    {
+     "t": "Complimentary 12 month subscription to Communications Day.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-12",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Tickets x2 to Australian Open men’s semi final tennis from Sportsbet.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-02-12",
+     "unsure": false
+    },
+    {
+     "t": "Member of a bipartisan Australian Parliamentary delegation to Taiwan between 20 September - 27 September 2026 including sponsored international travel, accommodation and meals organised by the Taipei Economic and Cultural Office in Australia.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-12",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Hawthorn Football Club.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Attendance at the McKinnon Institute for Political Leadership's 2026 Advanced Political Leadership Program.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-12",
+     "unsure": false
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

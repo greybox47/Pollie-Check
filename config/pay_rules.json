@@ -1,0 +1,378 @@
+{
+ "_about": "Pay rules, copied from the official documents linked below. The builder applies these to each person's roles as Parliament lists them. A role that does not match a rule is shown as 'extra pay not confirmed' and left out of the total, so totals are never overstated.",
+ "sources": {
+  "determination": {
+   "label": "Remuneration Tribunal (Members of Parliament) Determination 2026 (in force from 30 August 2026)",
+   "url": "https://www.legislation.gov.au/F2026L01115/asmade/text",
+   "pdf": "https://www.remtribunal.gov.au/sites/default/files/2026-08/RT%20Members%20of%20Parliament%20determination%202026.PDF"
+  },
+  "ministerial": {
+   "label": "Remuneration Tribunal 2026 Report on Ministerial Salaries",
+   "url": "https://www.remtribunal.gov.au/sites/default/files/2026-08/2026%20Report%20on%20Ministerial%20Salaries.pdf"
+  },
+  "minority_party": {
+   "label": "Parliamentary Library: a minority party is not in Government or Opposition and has at least 5 members in Parliament (Parliamentary Business Resources Regulations 2017, reg 4)",
+   "url": "https://aph.gov.au/About_Parliament/Parliamentary_departments/Parliamentary_Library/FlagPost/2023/July/Parliamentary_party_status"
+  }
+ },
+ "base_salary": {
+  "amount": 239270,
+  "clause": "s 7"
+ },
+ "electorate_allowance": {
+  "clause": "s 8",
+  "senator": 39700,
+  "house_bands": [
+   {
+    "max_km2_exclusive": 2000,
+    "amount": 39700,
+    "label": "under 2,000 km²"
+   },
+   {
+    "max_km2_exclusive": 5000,
+    "amount": 47200,
+    "label": "2,000 to 5,000 km²"
+   },
+   {
+    "max_km2_exclusive": null,
+    "amount": 57100,
+    "label": "5,000 km² or more"
+   }
+  ]
+ },
+ "office_holder": {
+  "clause_sum": "s 9(2): the sum of the percentages for every office held",
+  "clause_shadow": "s 9(3): a Shadow Cabinet Minister named in the Opposition Leader's notice gets 25%; another named Shadow Minister gets 20% (instead of the sum)",
+  "clause_round": "s 9(6): rounded up to the next $10",
+  "shadow_cabinet_pct": 25,
+  "shadow_minister_pct": 20,
+  "items": {
+   "1": [
+    "Leader of the Opposition",
+    85
+   ],
+   "2": [
+    "President of the Senate",
+    75
+   ],
+   "3": [
+    "Speaker of the House of Representatives",
+    75
+   ],
+   "4": [
+    "Deputy Leader of the Opposition",
+    57.5
+   ],
+   "5": [
+    "Leader of the Opposition in the Senate",
+    57.5
+   ],
+   "6": [
+    "Leader of the third largest party in the House of Representatives",
+    45
+   ],
+   "7": [
+    "Leader of a minority party with more than 10 members in the Parliament",
+    45
+   ],
+   "8": [
+    "Leader of a minority party with up to 10 members in the Parliament",
+    42.5
+   ],
+   "9": [
+    "Manager of Opposition Business in the House of Representatives",
+    27.5
+   ],
+   "10": [
+    "Chief Government Whip in the House of Representatives",
+    26
+   ],
+   "11": [
+    "Manager of Opposition Business in the Senate",
+    25
+   ],
+   "12": [
+    "Chief Opposition Whip in the House of Representatives",
+    23
+   ],
+   "13": [
+    "Deputy President and Chair of Committees in the Senate",
+    20
+   ],
+   "14": [
+    "Deputy Speaker in the House of Representatives",
+    20
+   ],
+   "15": [
+    "Deputy Leader of the Opposition in the Senate",
+    20
+   ],
+   "16": [
+    "Chief Government Whip in the Senate",
+    20
+   ],
+   "17": [
+    "Chief Opposition Whip in the Senate",
+    18
+   ],
+   "18": [
+    "Second Deputy Speaker in the House of Representatives",
+    13
+   ],
+   "19": [
+    "Whip in the House of a Government party with more than 10 members in the House",
+    13
+   ],
+   "20": [
+    "Whip in the House of an Opposition party with more than 10 members in the House",
+    12
+   ],
+   "21": [
+    "Manager of minority party Business in the Senate (party has at least 10 senators)",
+    12
+   ],
+   "22": [
+    "Whip in the House of a minority party with at least 5 members in the House",
+    9
+   ],
+   "23": [
+    "Whip in the Senate of a minority party with at least 5 senators",
+    9
+   ],
+   "24": [
+    "Government Deputy Whip in the Senate",
+    5
+   ],
+   "25": [
+    "Opposition Deputy Whip in the Senate",
+    5
+   ],
+   "26": [
+    "Deputy Whip in the House of a Government party with more than 10 members",
+    3
+   ],
+   "27": [
+    "Deputy Whip in the House of an Opposition party with more than 10 members",
+    3
+   ],
+   "28": [
+    "Member of the Speaker's Panel",
+    3
+   ],
+   "29": [
+    "Temporary Chair of Committees in the Senate",
+    3
+   ],
+   "31": [
+    "Chair, Joint Committee of Public Accounts and Audit",
+    16
+   ],
+   "32": [
+    "Chair, Joint Committee on Public Works",
+    16
+   ],
+   "33": [
+    "Chair, Joint Standing Committee on Foreign Affairs and Trade",
+    16
+   ],
+   "34": [
+    "Chair, Joint Standing Committee on Treaties",
+    16
+   ],
+   "35": [
+    "Chair, Joint Standing Committee on Electoral Matters",
+    16
+   ],
+   "36": [
+    "Chair of another joint statutory or joint standing committee (not the Parliamentary Library)",
+    11
+   ],
+   "37": [
+    "Chair of a Senate legislation or references committee",
+    11
+   ],
+   "38": [
+    "Chair of a House general purpose standing committee",
+    11
+   ],
+   "39": [
+    "Chair of a select committee (joint, Senate or House)",
+    11
+   ],
+   "41": [
+    "Chair, Senate Committee of Privileges",
+    11
+   ],
+   "42": [
+    "Chair, House Committee of Privileges and Members' Interests",
+    11
+   ],
+   "43": [
+    "Chair, Senate Scrutiny of Delegated Legislation Committee",
+    11
+   ],
+   "44": [
+    "Chair, Senate Scrutiny of Bills Committee",
+    11
+   ],
+   "45": [
+    "Chair, House Procedure Committee",
+    11
+   ],
+   "46": [
+    "Deputy Chair, Joint Committee of Public Accounts and Audit",
+    8
+   ],
+   "47": [
+    "Deputy Chair, Joint Committee on Public Works",
+    8
+   ],
+   "48": [
+    "Deputy Chair, Joint Standing Committee on Foreign Affairs and Trade",
+    8
+   ],
+   "49": [
+    "Deputy Chair, Joint Standing Committee on Treaties",
+    8
+   ],
+   "50": [
+    "Deputy Chair, Joint Standing Committee on Electoral Matters",
+    8
+   ],
+   "51": [
+    "Deputy Chair of another joint statutory or joint standing committee",
+    5.5
+   ],
+   "52": [
+    "Deputy Chair of a House general purpose standing committee",
+    5.5
+   ],
+   "53": [
+    "Deputy Chair of a select committee (joint, Senate or House)",
+    5.5
+   ],
+   "55": [
+    "Deputy Chair, Senate Committee of Privileges",
+    5.5
+   ],
+   "56": [
+    "Deputy Chair, House Committee of Privileges and Members' Interests",
+    5.5
+   ],
+   "57": [
+    "Deputy Chair, Senate Scrutiny of Delegated Legislation Committee",
+    5.5
+   ],
+   "58": [
+    "Deputy Chair, Senate Scrutiny of Bills Committee",
+    5.5
+   ],
+   "59": [
+    "Deputy Chair, House Procedure Committee",
+    5.5
+   ],
+   "60": [
+    "Chair, Senate Committee of Senators' Interests",
+    3
+   ]
+  }
+ },
+ "ministerial": {
+  "pm": [
+   "Prime Minister",
+   160
+  ],
+  "dpm": [
+   "Deputy Prime Minister",
+   105
+  ],
+  "treasurer": [
+   "Treasurer",
+   87.5
+  ],
+  "senate_leader": [
+   "Leader of the Government in the Senate",
+   87.5
+  ],
+  "leader_house": [
+   "Leader of the House",
+   75
+  ],
+  "cabinet_mgbs": [
+   "Cabinet Minister who is also Manager of Government Business in the Senate",
+   75
+  ],
+  "cabinet": [
+   "Cabinet Minister",
+   72.5
+  ],
+  "minister_mgbs": [
+   "Minister who is also Manager of Government Business in the Senate",
+   67.5
+  ],
+  "minister": [
+   "Minister (outside Cabinet)",
+   57.5
+  ],
+  "ps_mgbs": [
+   "Assistant Minister who is also Manager of Government Business in the Senate",
+   35
+  ],
+  "ps": [
+   "Assistant Minister (Parliamentary Secretary)",
+   25
+  ]
+ },
+ "senate_lgp_subjects": [
+  "Community Affairs",
+  "Economics",
+  "Education and Employment",
+  "Environment and Communications",
+  "Finance and Public Administration",
+  "Foreign Affairs, Defence and Trade",
+  "Legal and Constitutional Affairs",
+  "Rural and Regional Affairs and Transport"
+ ],
+ "no_extra_pay_roles": {
+  "_why": "These roles are not in the Tribunal's table, so they carry no extra salary of their own.",
+  "patterns": [
+   "^Deputy Leader of the Australian Greens",
+   "^Deputy Leader of the Nationals",
+   "^Leader of the Nationals in the Senate$",
+   "^Deputy Leader of the Nationals in the Senate$",
+   "^Deputy Leader of the Opposition in the House",
+   "^Deputy Manager of ",
+   "^Deputy Leader of the House$",
+   "^Deputy Leader of the Government in the Senate$",
+   "^Deputy Leader of the Federal Parliamentary",
+   "^Leader of the Federal Parliamentary",
+   "^Co-Chair of the Coalition",
+   "^Member of the Coalition",
+   "^Secretary of the ",
+   "^Chair of the Australian Labor Party",
+   "^Member of the Australian Labor Party",
+   "^Deputy Chair of the Australian Labor Party",
+   "^Australian Greens Spokesperson",
+   "^Australian Greens Party Room Chair",
+   "^Shadow Assistant ",
+   "^Deputy Chair of .*(Legislation|References) Committee$",
+   "^Chair of Joint Standing Committee on the Parliamentary Library$",
+   "^Deputy Chair of Joint Standing Committee on the Parliamentary Library$"
+  ]
+ },
+ "electorate_area_overrides": {
+  "_why": "Parliament's member page has no electorate area for these seats, so the area comes from the Australian Electoral Commission's profile of the division.",
+  "Bullwinkel": {
+   "km2": 9508,
+   "source": "https://www.aec.gov.au/profiles/wa/bullwinkel.htm"
+  },
+  "Hawke": {
+   "km2": 1986,
+   "source": "https://www.aec.gov.au/profiles/vic/hawke.htm"
+  },
+  "Cowper": {
+   "km2": 7271,
+   "source": "https://www.aec.gov.au/profiles/nsw/cowper.htm"
+  }
+ }
+}

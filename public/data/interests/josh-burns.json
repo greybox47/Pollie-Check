@@ -1,0 +1,69 @@
+{
+ "name": "Josh Burns",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/278522/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Kyneton — Partner's residential home",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "House in Kyneton",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-26",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Savings — Westpac",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Qantas Chairman's Lounge\nVirgin VIP Lounge",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-22",
+     "unsure": false
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

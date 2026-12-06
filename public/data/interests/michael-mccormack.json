@@ -1,0 +1,390 @@
+{
+ "name": "Michael McCormack",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/219646/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Wagga Wagga — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Melbourne — Investment",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Wagga Wagga — Residential",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Kingston — Investment",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Melbourne — Investment",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Myer",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mortgage on Investment Property — National Australia Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on Investment Property — National Australia Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings Account — National Australia Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Account — National Australia Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Superannuation",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "Annual renewal for Foxtel subscription from the Australian Subscription Television and Radio Association for the Wagga Wagga Electorate Office.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Received a signed cricket bat by 1970's International Test Cricket Players on 4 March 2019. Hawthorn Hawks 2023 team signed jersey unframed presented at the launch of Parliamentary Friends of the AFL on Tuesday, 8 Aug 2023.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Tickets and hospitality at National Rugby League Grand Final in Sydney, 6 October 2024 for two people provided by Bunnings.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Tickets to NRL Grand Final on Sunday, 4 October 2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-12-04",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 21,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Complimentary Membership of Qantas Chairman's Lounge.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Complimentary Membership of Virgin Club Lounge.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Partial reimbursement for accommodation, some food and partial reimbursement for air fares for World Hellenic Inter-Parliamentary trip to Greece - 14-24 July 2022.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Randwick Races ticket and hospitality - 2/11/2021",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "State of Origin 3 - 2 tickets 09/07/2025",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "MP Learning Tour with travel, accommodation and hospitality in PNG, provided by Save the Children - Australia (From 15 to 20 Jan 2023)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Parliamentary (MP) Learning Tour to Kenya, Africa (3 -10 Dec 2022) hosted by Save the Children Australia (Travel, hospitality and accommodation).",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Travel provided to and from the United State of America (USA) by the Bill and Melinda Gates Foundation. Some accommodation, land transport and meals were provided by the Bill and Melinda Gates Foundation.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Parliamentary (MP) Learning Tour to Greece (16-25 July 2023) hosted by the World Hellenic Inter- Parliamentary Association (Part payment of travel, hospitality and accommodation).",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Sponsored travel by UAE Government to Abu Dhabi/Dubai, 16-23 Sept 2023, as part of Parliamentary delegation.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Sponsored travel provided by Australian American Leadership Youth Dialogue to Hawaii, 24-29 Oct 2023 as part of Parliamentary Delegation.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mar 2024 - Return travel to Dharamsala, India.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Travel, Accommodation and meals were paid for by the Australia Tibet Council.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Travel to Vanuatu and Accommodation and Meals provided by Save the Children fund. 28 July to 3 August 2024.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Sponsored travel, meals and accommodation provided by the Embassy of Morocco to Morocco 26 Oct - 1 Nov 2024 as part of Parliamentary Delegation.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Sponsored travel by UAE Government to Abu Dhabi/Dubai, 16-23 Sept 2023, as part of Parliamentary delegation.",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mar 2024 - Return travel to Dharamsala, India",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Accommodation and meals were paid for by the Australia Tibet Council.",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Accommodation and meals provided by Save the Children Fund in Vanuatu - 28 July to 3 Aug 2024. Sponsored travel, meals and accommodation provided by the Embassy of Morocco to Morocco 26 Oct - 1 Nov 2024 as part of a Parliamentary Delegation.",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Two tickets to State of Origin 3 - 9 July 2025. Sydney",
+     "who": "self",
+     "src": "added",
+     "date": "2025-07-31",
+     "unsure": false
+    },
+    {
+     "t": "Complimentary Membership of QANTAS Chairman's Lounge.\nComplimentary Membership of Virgin Club Lounge.",
+     "who": "partner",
+     "src": "added",
+     "date": "2025-08-08",
+     "unsure": false
+    },
+    {
+     "t": "A one-way flight on the Prime Minister's plane from Canberra to Wagga Wagga to attend the Bush Summit in Wagga Wagga on Wednesday, 27 August 2025.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-09",
+     "unsure": false
+    },
+    {
+     "t": "2 x tickets and hospitality to 1st day of 5th Ashes Test at Sydney Cricket Ground, Sunday, 4 January 2026, courtesy of Australian Cricket Board.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-10",
+     "unsure": false
+    },
+    {
+     "t": "Hospitality to 1st day of 5th Ashes Test at Sydney Cricket Ground, Sunday, 4 January 2026, courtesy of Australian Cricket Board.",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-03-10",
+     "unsure": false
+    },
+    {
+     "t": "2 x tickets and hospitality to the Midwinter Ball at Parliament House on 1 July 2026, provided by the CEO of Sky News",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-09",
+     "unsure": false
+    },
+    {
+     "t": "Hospitality at the Midwinter Ball at Parliament House on 1 July 2026, provided by the CEO of Sky News",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-07-09",
+     "unsure": false
+    },
+    {
+     "t": "Travel to Greece, accommodation and hospitality provided by the World Hellenic Inter-Parliamentary Association. 17-28 July 2026.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-11",
+     "unsure": false
+    },
+    {
+     "t": "Accommodation and hospitality provided by the World Hellenic Inter- Parliamentary Association. 17-28 July 2026.",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-09-11",
+     "unsure": false
+    },
+    {
+     "t": "Melbourne Cup Tickets and hospitality supplied by Tabcorp",
+     "who": "self",
+     "src": "added",
+     "date": "2026-12-04",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "I have been appointed co-chair (with Effie Triantafilopoulos of Canada) of the Communications Committee of the PADEE-WHIA (World Hellenic Inter-Parliamentary Association.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

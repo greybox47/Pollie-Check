@@ -1,0 +1,258 @@
+{
+ "name": "Cameron Caldwell",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/306489/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Hollywell, QLD — Principal place of residence",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Coombabah, QLD — Investment Property",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Hollywell, QLD — Principal place of residence",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Coombabah, QLD — Investment Property",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mortgage on Principal Place of Residence — Macquarie Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on Investment Property — Macquarie Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on Principal Place of Residence — Macquarie",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on Investment Property — Macquarie",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings Account — NAB",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Work expenses — NAB",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Account — CBA",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Car",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Car",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-30",
+     "unsure": false
+    },
+    {
+     "t": "Superannuation",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-10-30",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Investment Property Rental Income",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Investment Property Rental Income",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Salary from Employment",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 6,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Qantas Chairman's Lounge",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-04",
+     "unsure": false
+    },
+    {
+     "t": "2 x tickets to 2025 Boost Mobile Gold Coast 500 Supercars",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-30",
+     "unsure": false
+    },
+    {
+     "t": "4 x tickets to 2026 Gold Coast Air Show gifted by Experience Gold Coast.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-30",
+     "unsure": false
+    },
+    {
+     "t": "Virgin Beyond Membership",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-30",
+     "unsure": false
+    },
+    {
+     "t": "2 x tickets to 2026 International Champagne Day at Boost Mobile Gold Coast 500 Supercars",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-30",
+     "unsure": false
+    },
+    {
+     "t": "Ringers Western apparel",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-30",
+     "unsure": false
+    },
+    {
+     "t": "Virgin Beyond Membership",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-10-30",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Board Member, St Hildas School Foundation",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

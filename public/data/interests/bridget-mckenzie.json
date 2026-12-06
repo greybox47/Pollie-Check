@@ -1,0 +1,920 @@
+{
+ "name": "Bridget McKenzie",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/207825",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "Elwood, Victoria — Investment",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Middle Park, Victoria — Investment",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Wodonga, Victoria — Residential",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Griffith, Australian Capital Territory — Investment / Residential",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "ANZ — Mortgages on property",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Australian Super Fund",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Income from rental properties",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 91,
+   "others": [],
+   "entries": [
+    {
+     "t": "Foxtel Subscription - Foxtel",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Chairman's Club Membership - Qantas",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Beyond Membership - Virgin Australia",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Lapel Pin - Gifted by Rate Cancers",
+     "who": null,
+     "src": "added",
+     "date": "2025-08-13",
+     "unsure": false
+    },
+    {
+     "t": "Pen, Tea Bag, Container of Lollies - Gifted by Monash University DNA Screen",
+     "who": null,
+     "src": "added",
+     "date": "2025-08-13",
+     "unsure": false
+    },
+    {
+     "t": "Tissues, Hand Sanitiser, Diary, Pens, Lip Balm, Coffee Cup with Lid & Medical Kit - Gifted by Pharmacy Guild",
+     "who": null,
+     "src": "added",
+     "date": "2025-08-13",
+     "unsure": false
+    },
+    {
+     "t": "Coffee Cup and Tea Bag - Gifted by Embassy of Israel",
+     "who": null,
+     "src": "added",
+     "date": "2025-08-13",
+     "unsure": false
+    },
+    {
+     "t": "Biscuit - Gifted by Legacy",
+     "who": null,
+     "src": "added",
+     "date": "2025-08-13",
+     "unsure": false
+    },
+    {
+     "t": "Book Climate Change Truths by Dr Robert Ian Holmes & Brendan Godwin - Gifted by Climate Truths",
+     "who": null,
+     "src": "added",
+     "date": "2025-08-13",
+     "unsure": false
+    },
+    {
+     "t": "Map of 48th Parliament - Gifted by Pharmacy Guild Australia",
+     "who": null,
+     "src": "added",
+     "date": "2025-08-13",
+     "unsure": false
+    },
+    {
+     "t": "Brochure Holder, Brochures, Pens x 2, Stress Ball x 2, Bouncy Ball x 2 - Gifted by National Autism Helpline",
+     "who": null,
+     "src": "added",
+     "date": "2025-08-13",
+     "unsure": false
+    },
+    {
+     "t": "Book the Way to Happiness by Ron R Hubbard - Gifted by Harry Crawford",
+     "who": null,
+     "src": "added",
+     "date": "2025-08-13",
+     "unsure": false
+    },
+    {
+     "t": "Lapel Pin x 2 - Gifted by Track Safe Foundation Australia",
+     "who": null,
+     "src": "added",
+     "date": "2025-08-13",
+     "unsure": false
+    },
+    {
+     "t": "Lapel Pin x 2 - Gifted by Bullying No Way - Department of Education",
+     "who": null,
+     "src": "added",
+     "date": "2025-08-13",
+     "unsure": false
+    },
+    {
+     "t": "Lapel Pin x 1 - Gifted by Women for Election",
+     "who": null,
+     "src": "added",
+     "date": "2025-08-13",
+     "unsure": false
+    },
+    {
+     "t": "Teddy Bear - Gifted by End Child Poverty",
+     "who": null,
+     "src": "added",
+     "date": "2025-08-13",
+     "unsure": false
+    },
+    {
+     "t": "Book the Dementia Guide & Lapel Pin - Gifted by Dementia Australia",
+     "who": null,
+     "src": "added",
+     "date": "2025-08-28",
+     "unsure": false
+    },
+    {
+     "t": "Recipe Book, Bookmark, Car Deodorant and  Swing Tag - Gifted by Heart Foundation",
+     "who": null,
+     "src": "added",
+     "date": "2025-08-28",
+     "unsure": false
+    },
+    {
+     "t": "Tennis Australia Magazine & Bottle of Piper-Heidsiek Bubbles - Gifted by Tennis Australia",
+     "who": null,
+     "src": "added",
+     "date": "2025-08-28",
+     "unsure": false
+    },
+    {
+     "t": "Catenary of CWA Tea Towel - Gifted by CWA NSW",
+     "who": null,
+     "src": "added",
+     "date": "2025-08-28",
+     "unsure": false
+    },
+    {
+     "t": "Cap - Gifted by Winchester",
+     "who": null,
+     "src": "added",
+     "date": "2025-08-28",
+     "unsure": false
+    },
+    {
+     "t": "Personalised Bottle of VB Beer - Gifted by Australian Hotels Association (Victoria)",
+     "who": null,
+     "src": "added",
+     "date": "2025-08-28",
+     "unsure": false
+    },
+    {
+     "t": "Shortbread Biscuits, Jelly Beans & Gummy Bears - Gifted by Pharmacy Guild",
+     "who": null,
+     "src": "added",
+     "date": "2025-08-28",
+     "unsure": false
+    },
+    {
+     "t": "Bottle Salad Dressing, Pen, Water Tight Pouch and Pizza Jerky - Gifted by Amazon",
+     "who": null,
+     "src": "added",
+     "date": "2025-08-28",
+     "unsure": false
+    },
+    {
+     "t": "Notebook, Pen and Book Man-Made Wonders of the World - Gifted by Engineers Australia",
+     "who": null,
+     "src": "added",
+     "date": "2025-10-27",
+     "unsure": false
+    },
+    {
+     "t": "2 x Drink Bottles & 2 x Bottles of Lollies - Gifted by Drink Wise",
+     "who": null,
+     "src": "added",
+     "date": "2025-10-27",
+     "unsure": false
+    },
+    {
+     "t": "Notepad and Pen - Gifted by Australasian Railway Association",
+     "who": null,
+     "src": "added",
+     "date": "2025-10-27",
+     "unsure": false
+    },
+    {
+     "t": "Pen - Celebrating 70 years - Gifted by Bell Bay Aluminium (Rio Tinto)",
+     "who": null,
+     "src": "added",
+     "date": "2025-10-27",
+     "unsure": false
+    },
+    {
+     "t": "Lanyard, Badge & Copper Samples - Gifted by Bob Katter MP",
+     "who": null,
+     "src": "added",
+     "date": "2025-10-27",
+     "unsure": false
+    },
+    {
+     "t": "2 x Bottles Single Malt Whisky and 2 x Bottles Red Wine - Gifted by Casella Wines",
+     "who": null,
+     "src": "added",
+     "date": "2025-10-27",
+     "unsure": false
+    },
+    {
+     "t": "Day for Daniel Badge - Gifted by Daniel Morecombe Foundation",
+     "who": null,
+     "src": "added",
+     "date": "2025-10-27",
+     "unsure": false
+    },
+    {
+     "t": "Chaplaincy Crunch Breakfast Cereal - Gifted by International School Chaplaincy",
+     "who": null,
+     "src": "added",
+     "date": "2025-10-27",
+     "unsure": false
+    },
+    {
+     "t": "4 x Digital Travel Bags - Gifted by Parliamentary Friends of Aviation",
+     "who": null,
+     "src": "added",
+     "date": "2025-10-27",
+     "unsure": false
+    },
+    {
+     "t": "Book Voice for the Voiceless - His Holiness the Dalai Lama & Silk Scarf - Gifted by Young Tibetans - Australian Tibet Council",
+     "who": null,
+     "src": "added",
+     "date": "2025-10-28",
+     "unsure": false
+    },
+    {
+     "t": "2025/26 Calendar - Gifted by Boeing",
+     "who": null,
+     "src": "added",
+     "date": "2025-11-30",
+     "unsure": false
+    },
+    {
+     "t": "Bible - Gifted by Mission Australia",
+     "who": null,
+     "src": "added",
+     "date": "2025-11-30",
+     "unsure": false
+    },
+    {
+     "t": "Laminated $2 Paper Note - Gifted by David Jochinke",
+     "who": null,
+     "src": "added",
+     "date": "2025-11-30",
+     "unsure": false
+    },
+    {
+     "t": "Desk Calendar & Jelly Beans - Gifted by Pharmacy Guild",
+     "who": null,
+     "src": "added",
+     "date": "2025-11-30",
+     "unsure": false
+    },
+    {
+     "t": "T-Shirt Zero Suicide Community Awareness Program - Gifted by Paul Withall",
+     "who": null,
+     "src": "added",
+     "date": "2025-11-30",
+     "unsure": false
+    },
+    {
+     "t": "Book - Ghost Cities - Gifted by Copyright Agency",
+     "who": null,
+     "src": "added",
+     "date": "2025-11-30",
+     "unsure": false
+    },
+    {
+     "t": "Plum Pudding - Gifted by CropLife",
+     "who": null,
+     "src": "added",
+     "date": "2025-12-01",
+     "unsure": false
+    },
+    {
+     "t": "Lapel Pin - Gifted by Health Equity Matters",
+     "who": null,
+     "src": "added",
+     "date": "2025-12-01",
+     "unsure": false
+    },
+    {
+     "t": "2026 Calendar - Gifted by So Brave",
+     "who": null,
+     "src": "added",
+     "date": "2025-12-01",
+     "unsure": false
+    },
+    {
+     "t": "2026 Calendar - Gifted by He Mr Suzuki Kazuhiro Ambassador of Japan",
+     "who": null,
+     "src": "added",
+     "date": "2025-12-01",
+     "unsure": false
+    },
+    {
+     "t": "First Aid Kit - Gifted by National Road Transport Authority",
+     "who": null,
+     "src": "added",
+     "date": "2025-12-01",
+     "unsure": false
+    },
+    {
+     "t": "Notepad, Socks & Hot Chocolate - Gifted by Infrastructure Australia",
+     "who": null,
+     "src": "added",
+     "date": "2025-12-01",
+     "unsure": false
+    },
+    {
+     "t": "Christmas Chocolate Cake - Gifted by Woolworths Group",
+     "who": null,
+     "src": "added",
+     "date": "2025-12-01",
+     "unsure": false
+    },
+    {
+     "t": "Bottle Veuve Clicquote Champagne - Gifted by Infrastructure Partnerships",
+     "who": null,
+     "src": "added",
+     "date": "2026-01-14",
+     "unsure": false
+    },
+    {
+     "t": "2025 Desk Diary - Gifted by Australasian Institute of Policing",
+     "who": null,
+     "src": "added",
+     "date": "2026-01-14",
+     "unsure": false
+    },
+    {
+     "t": "Half Leg Ham - Gifted by Australian Pork",
+     "who": null,
+     "src": "added",
+     "date": "2026-01-14",
+     "unsure": false
+    },
+    {
+     "t": "Bottle of Muscat - Gifted by Campbell's Wines Rutherglen",
+     "who": null,
+     "src": "added",
+     "date": "2026-01-14",
+     "unsure": false
+    },
+    {
+     "t": "Menorah - Gifted by Rachel Jones",
+     "who": null,
+     "src": "added",
+     "date": "2026-01-14",
+     "unsure": false
+    },
+    {
+     "t": "Book - Pearlers, Book - Becoming - Gifted by Paula Collins",
+     "who": null,
+     "src": "added",
+     "date": "2026-01-14",
+     "unsure": false
+    },
+    {
+     "t": "2026 Calendar & Biscuits - Gifted by Australian Tibet Council",
+     "who": null,
+     "src": "added",
+     "date": "2026-01-14",
+     "unsure": false
+    },
+    {
+     "t": "5 x Water Safety Booklets - Gifted by Kids Alive",
+     "who": null,
+     "src": "added",
+     "date": "2026-02-02",
+     "unsure": false
+    },
+    {
+     "t": "Book The relentless War on Masculinity - Author David Maywald - Gifted by David Maywald",
+     "who": null,
+     "src": "added",
+     "date": "2026-03-09",
+     "unsure": false
+    },
+    {
+     "t": "Drink Bottle - Gifted by Australian Restaurant & Catering Association",
+     "who": null,
+     "src": "added",
+     "date": "2026-03-09",
+     "unsure": false
+    },
+    {
+     "t": "Candle x 3 - Gifted by Women in Government Relations Australia",
+     "who": null,
+     "src": "added",
+     "date": "2026-03-09",
+     "unsure": false
+    },
+    {
+     "t": "Notepad, Pens, Chop Sticks, Food & Drink Items, Bag Tag - Gifted by Embassy of Japan",
+     "who": null,
+     "src": "added",
+     "date": "2026-03-09",
+     "unsure": false
+    },
+    {
+     "t": "Lapel Pin Ribbon - Gifted by Epilepsy Action Australia",
+     "who": null,
+     "src": "added",
+     "date": "2026-03-24",
+     "unsure": false
+    },
+    {
+     "t": "Noble One Wine - Gifted by Australian Minerals Industry",
+     "who": null,
+     "src": "added",
+     "date": "2026-03-24",
+     "unsure": false
+    },
+    {
+     "t": "Box of Assorted Chocolates - Gifted by Christian Schools Australia",
+     "who": null,
+     "src": "added",
+     "date": "2026-03-24",
+     "unsure": false
+    },
+    {
+     "t": "F1 T-shirt & Hat - Gifted by Engineers Australia",
+     "who": null,
+     "src": "added",
+     "date": "2026-03-24",
+     "unsure": false
+    },
+    {
+     "t": "Gift Bag - Cupcakes, Nuts, Can Beer - Gifted by Business Council of Co-operatives & Mutuals",
+     "who": null,
+     "src": "added",
+     "date": "2026-06-19",
+     "unsure": false
+    },
+    {
+     "t": "Bluetooth Mini Speaker - Gifted by Minerals Council",
+     "who": null,
+     "src": "added",
+     "date": "2026-06-19",
+     "unsure": false
+    },
+    {
+     "t": "Book - Strong Enough by Jane Rowan - Gifted by Eating Disorders Families Australia",
+     "who": null,
+     "src": "added",
+     "date": "2026-06-19",
+     "unsure": false
+    },
+    {
+     "t": "Toy Truck - Gifted by Minerals Council Australia",
+     "who": null,
+     "src": "added",
+     "date": "2026-06-19",
+     "unsure": false
+    },
+    {
+     "t": "Cap - Gifted by Yenda Producers Co-Operative",
+     "who": null,
+     "src": "added",
+     "date": "2026-06-19",
+     "unsure": false
+    },
+    {
+     "t": "Bamboo Socks - Gifted by Mates",
+     "who": null,
+     "src": "added",
+     "date": "2026-06-19",
+     "unsure": false
+    },
+    {
+     "t": "Book - What we owe the Water - Gifted by the Australia Institute",
+     "who": null,
+     "src": "added",
+     "date": "2026-06-19",
+     "unsure": false
+    },
+    {
+     "t": "Set of Playing Cards - Gifted by Infrastructure Partnership",
+     "who": null,
+     "src": "added",
+     "date": "2026-06-19",
+     "unsure": false
+    },
+    {
+     "t": "Scarf - Australia Made - Gifted by Australian Made Committee",
+     "who": null,
+     "src": "added",
+     "date": "2026-06-19",
+     "unsure": false
+    },
+    {
+     "t": "Book - Thinking Globally - Charles Peter Hunt Kiefel AM - Gifted by Dr Stella M Barber",
+     "who": null,
+     "src": "added",
+     "date": "2026-06-19",
+     "unsure": false
+    },
+    {
+     "t": "Book - Magnifica Humanitas - The Grandeur of Humanity - Gifted by Australian Catholic Bishops Conference",
+     "who": null,
+     "src": "added",
+     "date": "2026-06-30",
+     "unsure": false
+    },
+    {
+     "t": "Lapel Pin - Gifted by Australian Railway Association",
+     "who": null,
+     "src": "added",
+     "date": "2026-09-29",
+     "unsure": false
+    },
+    {
+     "t": "Tote Bag, Coffee Cup and Thomas & Friends Mini - Gifted by Parliamentary Friends of Rail",
+     "who": null,
+     "src": "added",
+     "date": "2026-09-29",
+     "unsure": false
+    },
+    {
+     "t": "Lapel Pin - Gifted by Children's Cancer Institute",
+     "who": null,
+     "src": "added",
+     "date": "2026-09-29",
+     "unsure": false
+    },
+    {
+     "t": "Scarf - Gifted by Netball Australia",
+     "who": null,
+     "src": "added",
+     "date": "2026-09-29",
+     "unsure": false
+    },
+    {
+     "t": "Lolly Dispenser - Gifted by The Pharmacy Guild of Australia",
+     "who": null,
+     "src": "added",
+     "date": "2026-09-30",
+     "unsure": false
+    },
+    {
+     "t": "T-Shirt and Cap - Gifted by Cricket ACT",
+     "who": null,
+     "src": "added",
+     "date": "2026-09-30",
+     "unsure": false
+    },
+    {
+     "t": "Box of Fresh Fruit - Gifted by Australian Fresh Produce Alliance",
+     "who": null,
+     "src": "added",
+     "date": "2026-09-30",
+     "unsure": false
+    },
+    {
+     "t": "Tie, Flag and Earrings - Gifted by Mates",
+     "who": null,
+     "src": "added",
+     "date": "2026-09-30",
+     "unsure": false
+    },
+    {
+     "t": "Books - New Game New Rules - by Allan Behm - More Fool Me - Richard Denniss - Gifted by the Australia Institute",
+     "who": null,
+     "src": "added",
+     "date": "2026-09-30",
+     "unsure": false
+    },
+    {
+     "t": "Book - 100 of the Best Books for Men - Author David Maywald - Gifted by David Maywald",
+     "who": null,
+     "src": "added",
+     "date": "2026-09-30",
+     "unsure": false
+    },
+    {
+     "t": "Child size cap, Little Ace Match Set and Puzzle - Gifted by Tennis Australia",
+     "who": null,
+     "src": "added",
+     "date": "2026-10-13",
+     "unsure": false
+    },
+    {
+     "t": "Desk Name Tag in Braille - Gifted by Braille House",
+     "who": null,
+     "src": "added",
+     "date": "2026-10-13",
+     "unsure": false
+    },
+    {
+     "t": "Bunch of Fresh Native Flowers - Gifted by Lvly",
+     "who": null,
+     "src": "added",
+     "date": "2026-10-23",
+     "unsure": false
+    },
+    {
+     "t": "Box of assorted chocolates - Gifted by Mars Australia",
+     "who": null,
+     "src": "added",
+     "date": "2026-10-23",
+     "unsure": false
+    },
+    {
+     "t": "Apple Strudel - Gifted by Austrian Embassy",
+     "who": null,
+     "src": "added",
+     "date": "2026-10-23",
+     "unsure": false
+    },
+    {
+     "t": "Clothing and Towel - Gifted by Tennis Australia",
+     "who": null,
+     "src": "added",
+     "date": "2026-11-12",
+     "unsure": false
+    },
+    {
+     "t": "Lapel Pin - Gifted by Gifted Pancreatic Cancer Australia",
+     "who": null,
+     "src": "added",
+     "date": "2026-11-12",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 19,
+   "others": [],
+   "entries": [
+    {
+     "t": "Tickets to Netball Grand Final and VIP Lunch x 2 - Gifted by Netball Australia",
+     "who": null,
+     "src": "added",
+     "date": "2025-08-13",
+     "unsure": false
+    },
+    {
+     "t": "1 x Ticket to Mid Winter Ball - Gifted by Sydney Airport",
+     "who": null,
+     "src": "added",
+     "date": "2025-08-28",
+     "unsure": false
+    },
+    {
+     "t": "2 x Tickets 2025 MCAV Get Together Molyullah - Gifted by the Mountains Cattleman's Association of Victoria Inc",
+     "who": null,
+     "src": "added",
+     "date": "2025-10-27",
+     "unsure": false
+    },
+    {
+     "t": "2 x Tickets to Constellation Cup - Diamonds v NZ - Gifted by Netball Australia",
+     "who": null,
+     "src": "added",
+     "date": "2025-10-27",
+     "unsure": false
+    },
+    {
+     "t": "2 x Tickets to Royal Melbourne Presidents Lunch - Gifted by Royal Melbourne Show",
+     "who": null,
+     "src": "added",
+     "date": "2025-10-27",
+     "unsure": false
+    },
+    {
+     "t": "1 x Ticket to Test Cricket - Australia v England (MCG - 2 days) - Gifted by Cricket Australia",
+     "who": null,
+     "src": "added",
+     "date": "2026-01-14",
+     "unsure": false
+    },
+    {
+     "t": "2 x Tickets to Australian Open Tennis - Gifted by Tennis Australia",
+     "who": null,
+     "src": "added",
+     "date": "2026-02-02",
+     "unsure": false
+    },
+    {
+     "t": "Ticket to Formula 1 Qatar Airways Australian Grand Prix 2026 - Saturday 07/03/2026 - Gifted by Engineers Australia",
+     "who": null,
+     "src": "added",
+     "date": "2026-03-09",
+     "unsure": false
+    },
+    {
+     "t": "Return Airfares - Melbourne to London - Gifted by Alliance for Responsible Citizenship Ltd (ARC)",
+     "who": null,
+     "src": "added",
+     "date": "2026-06-30",
+     "unsure": false
+    },
+    {
+     "t": "Accommodation - London 22nd to 26th June - Gifted by Alliance for Responsible Citizenship Ltd (ARC)",
+     "who": null,
+     "src": "added",
+     "date": "2026-06-30",
+     "unsure": false
+    },
+    {
+     "t": "Complimentary 3 Day Speakers Ticket to ARC Conference and Events - Gifted by Alliance for Responsible Citizenship Ltd (ARC)",
+     "who": null,
+     "src": "added",
+     "date": "2026-06-30",
+     "unsure": false
+    },
+    {
+     "t": "Complimentary 3 Day Ticket to CPAC Conference and Events - Gifted by CPAC Great Britain",
+     "who": null,
+     "src": "added",
+     "date": "2026-07-26",
+     "unsure": false
+    },
+    {
+     "t": "Accommodation - London 15th, 16th & 17th July 2026 - Gifted by CPAC Great Britain",
+     "who": null,
+     "src": "added",
+     "date": "2026-07-26",
+     "unsure": false
+    },
+    {
+     "t": "1 x Ticket AFL Grand Final Breakfast - Gifted by North Melbourne Football Club",
+     "who": null,
+     "src": "added",
+     "date": "2026-09-30",
+     "unsure": false
+    },
+    {
+     "t": "Lunch Tickets x 2 - Shadow Cabinet Luncheon - Gifted by Melbourne Royal",
+     "who": null,
+     "src": "added",
+     "date": "2026-10-13",
+     "unsure": false
+    },
+    {
+     "t": "Ticket x 1 for Conference & Dinners plus Accommodation (2 Nights) - Gifted by CPAC",
+     "who": null,
+     "src": "added",
+     "date": "2026-10-13",
+     "unsure": false
+    },
+    {
+     "t": "Return Airfares, Accommodation (3 Nights) and Conference Pass (including Meals) - Gifted by Centre for Independent Studies",
+     "who": null,
+     "src": "added",
+     "date": "2026-10-23",
+     "unsure": false
+    },
+    {
+     "t": "Tickets to Melbourne Cup including hospitality - Gifted by Sportsbet",
+     "who": null,
+     "src": "added",
+     "date": "2026-11-12",
+     "unsure": false
+    },
+    {
+     "t": "Lunch - Gifted by Niko Niko",
+     "who": null,
+     "src": "added",
+     "date": "2026-11-12",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 6,
+   "others": [],
+   "entries": [
+    {
+     "t": "Member - Sporting Shooters Association of Australia",
+     "who": null,
+     "src": "added",
+     "date": "2025-08-13",
+     "unsure": false
+    },
+    {
+     "t": "Member - Field & Game Australia",
+     "who": null,
+     "src": "added",
+     "date": "2025-08-13",
+     "unsure": false
+    },
+    {
+     "t": "Member - Transport Women Australia",
+     "who": null,
+     "src": "added",
+     "date": "2025-08-13",
+     "unsure": false
+    },
+    {
+     "t": "Member - Deer Stalkers Club",
+     "who": null,
+     "src": "added",
+     "date": "2025-08-13",
+     "unsure": false
+    },
+    {
+     "t": "Member - Sporting Shooters Association of Australia",
+     "who": null,
+     "src": "added",
+     "date": "2025-08-13",
+     "unsure": false
+    },
+    {
+     "t": "Member - Australian Deer Association",
+     "who": null,
+     "src": "added",
+     "date": "2025-08-13",
+     "unsure": false
+    }
+   ]
+  }
+ ]
+}

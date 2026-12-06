@@ -1,0 +1,287 @@
+{
+ "name": "James Paterson",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/144138",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Melbourne, Victoria — Investment property",
+     "who": null,
+     "src": "statement",
+     "removed": "2026-04-07"
+    },
+    {
+     "t": "Canberra, ACT — Residential",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Commonwealth Bank — Mastercard",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Advantedge Financial Services, backed by NAB — Mortgage on investment property",
+     "who": null,
+     "src": "statement",
+     "removed": "2026-04-07"
+    },
+    {
+     "t": "Mortgage, Macquarie Bank Limited",
+     "who": null,
+     "src": "added",
+     "date": "2026-04-07",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Commonwealth Bank — Access account",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Superannuation account, Australian Super",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 0,
+   "others": [],
+   "entries": [
+    {
+     "t": "Rental income, investment property",
+     "who": null,
+     "src": "statement",
+     "removed": "2026-04-07"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Continuing complementary electorate office Foxtel subscription",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 10,
+   "others": [],
+   "entries": [
+    {
+     "t": "Chairman's Lounge membership, Qantas",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Beyond membership, Virgin Australia",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Two tickets to the Press Gallery Mid-Winter Ball, courtesy of The Australian",
+     "who": null,
+     "src": "added",
+     "date": "2025-09-14",
+     "unsure": false
+    },
+    {
+     "t": "Flights, accommodation and hospitality to participate in Centre for Independent Studies Consilium conference, Gold Coast, 23-25 October, courtesy CIS",
+     "who": null,
+     "src": "added",
+     "date": "2025-11-19",
+     "unsure": false
+    },
+    {
+     "t": "Upgrade to Business Class, Melbourne to Canberra, 12 November, courtesy Qantas",
+     "who": null,
+     "src": "added",
+     "date": "2025-11-19",
+     "unsure": false
+    },
+    {
+     "t": "Return flights to Canberra for family to attend McKinnon Prize event, courtesy McKinnon",
+     "who": null,
+     "src": "added",
+     "date": "2026-07-08",
+     "unsure": false
+    },
+    {
+     "t": "One ticket to Press Gallery Mid-Winter Ball, Parliament House, Canberra, 1 July, courtesy News Corp",
+     "who": null,
+     "src": "added",
+     "date": "2026-07-08",
+     "unsure": false
+    },
+    {
+     "t": "Partial contribution towards travel costs to attend the Australian American Leadership Dialogue and visit the United States, 12-19 July, courtesy Mr Charles Kiefel",
+     "who": null,
+     "src": "added",
+     "date": "2026-07-20",
+     "unsure": false
+    },
+    {
+     "t": "Return flights and accommodation in Sydney to deliver the 2026 Commencement Address to the Ramsay Postgraduate Scholars, 23-24 July, courtesy Ramsay Centre for Western Civilisation",
+     "who": null,
+     "src": "added",
+     "date": "2026-07-26",
+     "unsure": false
+    },
+    {
+     "t": "Return flights, accommodation and hospitality to participate in Consilium conference, Gold Coast, 16-17 October, courtesy Centre for Independent Studies",
+     "who": null,
+     "src": "added",
+     "date": "2026-10-19",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "officeHolderDonating",
+   "label": "Groups they hold office in or donate to",
+   "one": "group",
+   "many": "groups",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Liberal Party of Australia, Victorian Division",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member of the advisory Council of the Krach Institute for Tech Diplomacy at Purdue University",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 10,
+   "others": [],
+   "entries": [
+    {
+     "t": "Policy holder, CommInsure",
+     "who": null,
+     "src": "statement",
+     "removed": "2026-04-07"
+    },
+    {
+     "t": "Policy holder, HCF",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member, Richmond Football Club",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member, Institute of Public Affairs",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member, Centre for Independent Studies",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member, Menzies Institute",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member, Athenaeum Club",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member, Samuel Griffith Society",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Ongoing legal assistance, courtesy of Arnold Bloch Leibler",
+     "who": null,
+     "src": "added",
+     "date": "2025-09-14",
+     "unsure": false
+    },
+    {
+     "t": "Policy holder, Allianz",
+     "who": null,
+     "src": "added",
+     "date": "2026-04-07",
+     "unsure": false
+    },
+    {
+     "t": "Associate Member, Hawthorn RSL",
+     "who": null,
+     "src": "added",
+     "date": "2026-04-21",
+     "unsure": false
+    }
+   ]
+  }
+ ]
+}

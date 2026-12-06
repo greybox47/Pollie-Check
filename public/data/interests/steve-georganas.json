@@ -1,0 +1,279 @@
+{
+ "name": "Steve Georganas",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/DZY/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 3,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "CBD apartment in Adelaide — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "House in Mile End — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Greece — Block of unconstructed residential land (inheritance)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Small Apartment in Athens, Greece — Residential not rented vacant",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "mortgage on CBD apartment in Adelaide — Macquarie Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Savings Account — ANZ",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 5,
+   "others": [],
+   "entries": [
+    {
+     "t": "Vision Super",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Statewide Super",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Super",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Super SA",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Ownership of a small block of farm land (olive groves) in Greece -inherited",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "interest from savings account",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Return Flights -Australia/Greece -to attend the World Hellenic Inter-Parliamentary Association (WHIA) for the WHIA Board Meeting (15-19 July, 2025). Sponsored by WHIA.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "1 economy return airfare Athens.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 5,
+   "others": [],
+   "entries": [
+    {
+     "t": "Return Flights -Australia/Greece -to attend the World Hellenic Inter-Parliamentary Association (WHIA) for the WHIA Board Meeting (15-19 July, 2025). Sponsored by WHIA.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "1 economy return airfare Athens.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "trip to Taiwan sponsored by Taiwan\n2 return Premium Economy airfares from Adelaide to Taipei return, accommodation and hospitality for 4 days for self and spouse.\nDeparted from Adelaide 17 October 2025\nReturned on 22 October 2025",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-13",
+     "unsure": false
+    },
+    {
+     "t": "trip to Taiwan sponsored by Taiwan\n2 return Premium Economy airfares from Adelaide to Taipei return, accommodation and hospitality for 4 days for self and spouse.\nDeparted from Adelaide 17 October 2025\nReturned on 22 October 2025",
+     "who": "partner",
+     "src": "added",
+     "date": "2025-11-13",
+     "unsure": false,
+     "removed": "2025-11-13"
+    },
+    {
+     "t": "World Hellenic Inter-Parliamentary (WHIA) Board Meeting in Athens and Istanbul.\nBoard Meeting 10 January, 2026 to 17 January\nOne return economy airfare Adelaide Australia to Athens Greece return.\nVisit to the Orthodox Patriarch in Istanbul with the WHIA Board.\nOne economy airfare Athens to Istanbul, return.\nwith 3 nights accommodation in Athens and two nights in Istanbul.\n16 January, 2025 to 19 January, 2025\nFunded by the World Hellenic Inter Parliamentary Association.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-02-12",
+     "unsure": false
+    },
+    {
+     "t": "World Hellenic Inter-Parliamentary (WHIA) Board Meeting in Athens and Istanbul.\nBoard Meeting 10 January, 2026 to 17 January\nOne return economy airfare Adelaide Australia to Athens Greece return.\nVisit to the Orthodox Patriarch in Istanbul with the WHIA Board.\nOne economy airfare Athens to Istanbul, return.\nwith 3 nights accommodation in Athens and two nights in Istanbul.\n16 January, 2025 to 19 January, 2025\nFunded by the World Hellenic Inter Parliamentary Association.",
+     "who": "partner",
+     "src": "removal",
+     "removed": "2026-02-12",
+     "unsure": false
+    },
+    {
+     "t": "Return Flights -Australia/Greece Sponsored by World Hellenic InterParliamentary Association.\n-to attend the World Hellenic Inter- Parliamentary Association (WHIA) for the WHIA Board Meeting and participate in Eastern Mediterranian Security and Geopolitis Summit Forum (20July, 31 July 2026). Sponsored by WHIA.\nOne economy return airfare Adelaide Athens. Accommodation for duration of Board meeting and summit.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-28",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 9,
+   "others": [],
+   "entries": [
+    {
+     "t": "Member of West Adelaide Football Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Hon Board Member - Thebarton Senior College",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member of the ALP",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Services Union",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "CPSU",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Board Member of World Hellenic Inter- Parliamentary Association",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "West Adelaide Football Club No1 Ticket Holder",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Qantas Chairman's Lounge and Membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin VIP Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

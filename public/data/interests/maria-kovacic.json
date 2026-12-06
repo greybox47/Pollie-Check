@@ -1,0 +1,359 @@
+{
+ "name": "Maria Kovacic",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/306168",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Beecroft, NSW — Residence",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Mobile Home & Investment Services Pty Ltd and Mobile Home & Investment Services Trust",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Borrowright Pty Ltd",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Kovacic Holdings Pty Ltd",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "trusts",
+   "label": "Trusts",
+   "one": "trust",
+   "many": "trusts",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "Beneficiary — Mobile Home & Investment Services Trust — Trustee",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Shareholder — Mobile Home & Investment Services Pty Ltd — Financial Services & Consulting",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Shareholder — BorrowRight Pty Ltd — Financial Services & Consulting",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Shareholder — Kovacic Holdings Pty Ltd — Holding Company",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "registeredDirectorshipsOfCompanies",
+   "label": "Company directorships",
+   "one": "directorship",
+   "many": "directorships",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Financial Services & Consulting — Mobile Home & Investment Services Pty Ltd",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Financial Services & Consulting — BorrowRight Pty Ltd",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Holding Company — Kovacic Holdings Pty Ltd",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "UBank — Mortgage on residential property",
+     "who": null,
+     "src": "statement",
+     "removed": "2026-09-28"
+    },
+    {
+     "t": "ANZ — Commercial Facilities",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "ANZ — Credit Card",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Credit Card AMEX",
+     "who": null,
+     "src": "added",
+     "date": "2026-04-16",
+     "unsure": false
+    },
+    {
+     "t": "Mortgage on residential property - CBA",
+     "who": null,
+     "src": "added",
+     "date": "2026-09-28",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "UBank — Savings",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "UBank — Mortgage Offset",
+     "who": null,
+     "src": "statement",
+     "removed": "2026-09-29"
+    },
+    {
+     "t": "ANZ — Savings",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "ING — Savings",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage Offset - CBA",
+     "who": null,
+     "src": "added",
+     "date": "2026-09-29",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Superannuation",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Life Insurance, Trauma & TPD",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Mobile Home & Investment Services Pty Ltd; business income & distribution of any profit.",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "BorrowRight Pty Ltd; business income & distribution of any profit.",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "Tickets (x2) to Mid Winter Ball, Canberra, June 2023. Hosted by Australian Investment Council.",
+     "who": null,
+     "src": "statement",
+     "removed": "2025-11-17"
+    },
+    {
+     "t": "Gift Bag containing L’Oréal products, given to all attendees at L’Oreal UNESCO for Women in Science Lunch, Sydney, Nov 2023.",
+     "who": null,
+     "src": "statement",
+     "removed": "2025-11-17"
+    },
+    {
+     "t": "Qantas Chairman’s Lounge Access, commenced March 2024.",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Beyond Membership, commenced May 2024.",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Foxtel Subscription and 2 x Set Top Boxes for Electorate Office",
+     "who": null,
+     "src": "added",
+     "date": "2026-04-16",
+     "unsure": false
+    },
+    {
+     "t": "Advanced Political Leadership 2026 Scholarship provided by McKinnon Institute for Political Leadership (MKI)\nInduction, 12 – 13 June 2026, Victoria \nResidential Intensive, 12 – 17 July 2026, South Australia \nWorkshop & Graduation, 11 – 12 September 2026, Australian Capital Territory \nValue - $32,000.00 (excluding GST)",
+     "who": null,
+     "src": "added",
+     "date": "2026-09-28",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "Whale Watching, Sydney Harbour, July 2023; hosted by Environmental Leadership Australia.",
+     "who": null,
+     "src": "statement",
+     "removed": "2025-11-17"
+    },
+    {
+     "t": "Travel & Accomodation, COP28 Dubai, Dec 2023; hosted by Environmental Leadership Australia.",
+     "who": null,
+     "src": "statement",
+     "removed": "2025-11-17"
+    },
+    {
+     "t": "Dinner at Good Luck Restaurant, Sydney, Sept 2024; hosted by Association of Superannuation Funds of Australia. Estimated value $150.",
+     "who": null,
+     "src": "statement",
+     "removed": "2025-11-17"
+    },
+    {
+     "t": "Dinner at Toppi Restaurant, Sydney, Sept 2024; hosted by Tattarang. Estimated value $150.",
+     "who": null,
+     "src": "statement",
+     "removed": "2025-11-17"
+    },
+    {
+     "t": "Ticket to Sydney Institute Annual Dinner, Sydney, Nov 2024; hosted by Woolworths Group.",
+     "who": null,
+     "src": "statement",
+     "removed": "2025-11-17"
+    },
+    {
+     "t": "Tickets (x2) to National Press Club address by The Leader of the Opposition, The Hon Sussan Ley, Canberra, June 2025; hosted by Woolworths Group.",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Ticket to the Mid-Winter Ball, Canberra, August 2025. Hosted by Qantas Airways Limited",
+     "who": null,
+     "src": "added",
+     "date": "2025-11-17",
+     "unsure": false
+    },
+    {
+     "t": "On 26 March 2026, I was booked on QANTAS flight QF1456 Canberra to Sydney, economy fare. Due to a delay to my flight, QANTAS changed my flight to QF1524. There were no economy seats left on this flight and QANTAS upgraded me to Business Class in order for me to make this flight. The upgrade was unsolicited.",
+     "who": null,
+     "src": "added",
+     "date": "2026-04-16",
+     "unsure": false
+    },
+    {
+     "t": "Tickets (x2) The Australian Ballet to opening night of Flora, 7 April 2026. Hosted by Telstra",
+     "who": null,
+     "src": "added",
+     "date": "2026-04-16",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "officeHolderDonating",
+   "label": "Groups they hold office in or donate to",
+   "one": "group",
+   "many": "groups",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Liberal Party of Australia",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Liberal Party (NSW Division)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Young Liberals",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  }
+ ]
+}

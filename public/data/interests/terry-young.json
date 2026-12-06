@@ -1,0 +1,412 @@
+{
+ "name": "Terry Young",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/201906/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 4,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Caboolture — Principal place of residence",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Buderim — Secondary place of residence",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Nanango — Investment property (Held in TAY Super)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2025-11-13"
+    },
+    {
+     "t": "Nanango — Residential block (Held in Young Family Trust)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2025-08-18"
+    },
+    {
+     "t": "Nanango — Investment property (Held in Young Family Trust)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Caboolture — Residential",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Buderim — Residential",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Nanango — Investment property (Held in TAY Super)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2025-11-13"
+    },
+    {
+     "t": "Nanango — Residential block (Held in Young Family Trust)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2025-08-18"
+    },
+    {
+     "t": "Nanango — Investment property (Held in Young Family Trust)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Investment property in Nanango (Held by Young family trust) July 2025",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-18",
+     "unsure": false,
+     "removed": "2026-10-14"
+    },
+    {
+     "t": "Investment property in Nanango (Held by Young family trust) July 2025",
+     "who": "partner",
+     "src": "added",
+     "date": "2025-08-18",
+     "unsure": false,
+     "removed": "2026-10-14"
+    },
+    {
+     "t": "Rural Land in Nanango - Held in TAY Super (Settlement 17/09/2025)",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-13",
+     "unsure": false
+    },
+    {
+     "t": "Rural Land in Nanango - Held in TAY Super (Settlement 17/09/2025)",
+     "who": "partner",
+     "src": "added",
+     "date": "2025-11-13",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "trusts",
+   "label": "Trusts",
+   "one": "trust",
+   "many": "trusts",
+   "count": 1,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "The Young Family Trust — Investment Trust — Terry Young",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Young Family Trust — Investment Trust — Alexandra Young",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Young Family Trust — Investment Trust — Children",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Young Family Trust — Investment Trust — Terry Young (as trustee)",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Young Family Trust — Investment Trust — Alexandra Young (as trustee)",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Young Family Trust — Investment Trust — Children (as trustee)",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "registeredDirectorshipsOfCompanies",
+   "label": "Company directorships",
+   "one": "directorship",
+   "many": "directorships",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Name of Company: Just Spas Sunshine Coast\nActivities of Company: Retailing of Spas and Wellness Products",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-03",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mortgage on principal place of residence — NAB",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2025-08-18"
+    },
+    {
+     "t": "Mortgages on Nanango investment properties x 2 - Young Family Trust — NAB",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on principal place of residence — NAB",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2025-08-18"
+    },
+    {
+     "t": "Mortgages on Nanango investment properties x 2 - Young Family Trust — NAB",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on Buderim - NAB",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-18",
+     "unsure": false
+    },
+    {
+     "t": "Mortgage on Buderim - NAB",
+     "who": "partner",
+     "src": "added",
+     "date": "2025-08-18",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 2,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Cheque — NAB",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — BOQ",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Cheque — NAB",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — ING",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 3,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Sporting Memorabilia",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Investment property at Nanango - Held in TAY Super (SMSF)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Gold bullion - Held in TAY Super (SMSF)",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-18",
+     "unsure": false
+    },
+    {
+     "t": "Gold bullion - Held in TAY Super (SMSF)",
+     "who": "partner",
+     "src": "added",
+     "date": "2025-08-18",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Trust distributions",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rent from granny flat",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Wage",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Trust distributions",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rent from granny flat",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "Complimentary SkyNews Streaming subscription",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Foxtel subscription",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Qantas Chairmans lounge",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin The Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "2025 NRL grand final ticket sponsored by Telstra",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-13",
+     "unsure": false
+    },
+    {
+     "t": "2025 NRL grand final ticket sponsored by Telstra",
+     "who": "partner",
+     "src": "added",
+     "date": "2025-11-13",
+     "unsure": false
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

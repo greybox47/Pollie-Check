@@ -1,0 +1,327 @@
+{
+ "name": "Mark Dreyfus",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/HWG/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "Malvern — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "South Yarra — Investment through superannuation fund",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Camberwell — Investment",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Aireys Inlet — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The South Yarra property has been sold.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-18",
+     "unsure": false,
+     "removed": "2026-03-18"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Kenley Dale Pty Ltd (trustee of self-managed superannuation fund)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Fairbank Tower Pty Ltd (dormant trustee company)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "trusts",
+   "label": "Trusts",
+   "one": "trust",
+   "many": "trusts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Dreyfus Superannuation Fund (trustee Kenley Dale Pty Ltd) — Self-managed superannuation fund — Beneficiary",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "registeredDirectorshipsOfCompanies",
+   "label": "Company directorships",
+   "one": "directorship",
+   "many": "directorships",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Kenley Dale Pty Ltd — Trustee of self-managed superannuation fund",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Fairbank Tower Pty Ltd — Dormant (former trustee)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "investments",
+   "label": "Investments",
+   "one": "investment",
+   "many": "investments",
+   "count": 23,
+   "others": [],
+   "entries": [
+    {
+     "t": "Managed funds held by Dreyfus Superannuation fund — Allan Gray Australia Equity Fund Class A",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Managed funds held by Dreyfus Superannuation fund — SGH ICE Fund",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Managed funds held by Dreyfus Superannuation fund — T.Rowe Price Global Equity Fund",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Managed funds held by Dreyfus Superannuation fund — PIMCO Income Fund - Wholesale",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Managed funds held by Dreyfus Superannuation fund — Fidelity Australian Equities Fund",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Managed funds held by Dreyfus Superannuation fund — Greenscape Wholesale Broadcap Fund",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Managed funds held by Dreyfus Superannuation fund — Walter Scott Global Equity Fund",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Managed funds held by Dreyfus Superannuation fund — Munro Global Growth Fund - Ordinary Class",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Managed funds held by Dreyfus Superannuation fund — Perpetual Wholesale Concentrated Equity Fund",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Managed funds held by Dreyfus Superannuation fund — Pengana Emerging Companies Fund",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Managed funds held by Dreyfus Superannuation fund — ATLAS Infrastructure Australian Feeder Fund Unhedged",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Managed funds held by Dreyfus Superannuation fund — WCM Quality Global Growth Fund - Class A",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Managed funds held by Dreyfus Superannuation fund — Unhedged",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Managed funds held by Dreyfus Superannuation fund — Clearbridge RARE Infrastructure Value -",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Managed funds held by Dreyfus Superannuation fund — Unhedged A",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Managed funds held by Dreyfus Superannuation fund — Bell Global Emerging Companies Fund",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Managed funds held by Dreyfus Superannuation fund — CC Sage Capital Absolute Return Fund",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Managed funds held by Dreyfus Superannuation — Ironbark Apis Global Small Companies Fund",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "fund — PIMCO TRENDS Managed Futures Strategy Fund",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Managed funds held by Dreyfus Superannuation — Aikya Emerging Market Opportunities Fund - A Class",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "fund — Vanguard Australian Shares Index Fund",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Managed funds held by Dreyfus Superannuation — CC JCB Active Bond Fund",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "fund — Smarter Money Long Short Credit Fund",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Savings — Commonwealth Bank of Australia",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Cash Management Account — Macquarie Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Emergency Services and State Superannuation",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Dreyfus Superannuation Fund Superannuation",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "QANTAS Chairman's Lounge",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Beyond Lounge",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

@@ -1,0 +1,521 @@
+{
+ "name": "Anika Wells",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/264121/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Chermside, QLD — Rental property",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Wavell Heights, QLD — Joint residency with spouse",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Chermside, QLD — Rental property",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Wavell Heights, QLD — Joint residency with spouse",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Joint mortgage with spouse on residential property — Commonwealth Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Joint mortgage with spouse on residential property — Commonwealth Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 1,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Joint savings account with spouse — Commonwealth Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Joint savings account with spouse — Commonwealth Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings account — ME account",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Superannuation (Macquarie)",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-09",
+     "unsure": false
+    },
+    {
+     "t": "Superannuation (Macquarie)",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-01-09",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Income from joint investment property set out above",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Income from joint investment property set out above",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Income from Employment",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-01-09",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 32,
+   "others": [],
+   "entries": [
+    {
+     "t": "14/03/2025 Motorsport Australia President's dinner",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "28/03/2025 Dolphins V Broncos NRL Match 2 x Ticket/Hospitality",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "28/05/2025 Ampol State of Origin Ticket/Hospitality x 2",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "10/06/2025 AFL Hall of Fame Dinner Ticket/Hospitality x 2",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "03/08/2025 Ticket x 2 TV Week Logies",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-08",
+     "unsure": false
+    },
+    {
+     "t": "13/09/2025 AFL Lions V Suns ticket/hospitality x 2",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-08",
+     "unsure": false
+    },
+    {
+     "t": "27/09/2025 AFL Grand Final tickets/hospitality x 2",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-08",
+     "unsure": false
+    },
+    {
+     "t": "28/09/2025 NRL Prelim final tickets/hospitality x 2",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-08",
+     "unsure": false
+    },
+    {
+     "t": "5/10/2025 NRLW Grand Final tickets/hospitality x 2",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-08",
+     "unsure": false
+    },
+    {
+     "t": "5/10/2025 NRL Grand Final ticket/hospitality x 2",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-08",
+     "unsure": false
+    },
+    {
+     "t": "22/10/2025 Netball Diamonds V NZ tickets x 2",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-08",
+     "unsure": false
+    },
+    {
+     "t": "8/11/2025 Venues NSW Oasis tickets x 2",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-08",
+     "unsure": false
+    },
+    {
+     "t": "17/11/2025 Sporting Australia Hall of Fame tickets x 2",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-08",
+     "unsure": false
+    },
+    {
+     "t": "22/11/2025 AFLW Lions V Carlton Ticket x 2",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-08",
+     "unsure": false
+    },
+    {
+     "t": "Tickets to Softball USA Down Under match: Australia v USA, Redlands Softball Association (Friday 2 January 2026)",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-30",
+     "unsure": false
+    },
+    {
+     "t": "Tickets to day session for D Kasatkina v A Potapova match, Pat Rafter Arena, Brisbane International tournament (Sunday 4 January 2026)",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-30",
+     "unsure": false
+    },
+    {
+     "t": "2 x Ticket to Formula 1 Australian Grand Prix - The Deck @Thirteen on 6 & 7 March 2026 - Guest of Motorsport Australia\n1 x Ticket to Motorsport Australia President's Dinner on 6 March 2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-31",
+     "unsure": false
+    },
+    {
+     "t": "2 x Tickets for 2026 FIFA Women's Asian Cup - Matildas Australia v Korea Republic match in Sydney as guest of FIFA\n2 x Tickets for 2026 FIFA Women's Asian Cup FINALS - Matildas Australia v Japan match in Sydney as guest of FIFA",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-31",
+     "unsure": false
+    },
+    {
+     "t": "Two Tickets for the 2026 Suncorp Super Netball - Queensland Firebirds v Adelaide Thunderbirds as guest of Queensland Netball",
+     "who": "self",
+     "src": "added",
+     "date": "2026-04-20",
+     "unsure": false
+    },
+    {
+     "t": "2 x tickets to Gather Round Welcome Dinner on 8 April 2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-04-28",
+     "unsure": false
+    },
+    {
+     "t": "1 x ticket to 2026 AFL Gather Round – Crows v Carlton match in Adelaide as guest of the South Australian Government",
+     "who": "self",
+     "src": "added",
+     "date": "2026-04-28",
+     "unsure": false
+    },
+    {
+     "t": "1 x ticket to the Prime Minister’s address at the National Press Club as guest of Westpac.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-04-28",
+     "unsure": false
+    },
+    {
+     "t": "1 x ticket to the AFL game - Lions v Carlton - Guest of the Brisbane Lions",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-27",
+     "unsure": false
+    },
+    {
+     "t": "Tickets to Broncos vs Warriors as guest of the Brisbane Broncos",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-27",
+     "unsure": false
+    },
+    {
+     "t": "Tickets to the Australian Parliament House 2026 Mid-Winter Ball, as guest of the ABC.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-24",
+     "unsure": false
+    },
+    {
+     "t": "Horse Spirit sculpture from the Federation Equestre Internationale (FEI) on the 7 July.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-10",
+     "unsure": false
+    },
+    {
+     "t": "Tickets to AFLW Brisbane Lions v North Melbourne, gift of the Brisbane Lions on the 22 August 2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-08",
+     "unsure": false
+    },
+    {
+     "t": "Tickets to the NFL Game - LA Rams v San Fran 49ers - Guest of the NFL on the 11 September 2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-16",
+     "unsure": false
+    },
+    {
+     "t": "Tickets to the AFL Game - Lions v Crows - Guest of the Brisbane Lions on the 12 September 2026",
+     "who": "self",
+     "src": "removal",
+     "removed": "2026-09-16",
+     "unsure": false
+    },
+    {
+     "t": "Tickets to the NRL Game - Dolphins v Sydney Roosters - Guest of the NRL on the 25 September 2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-30",
+     "unsure": false
+    },
+    {
+     "t": "Tickets/hospitality to the 2026 AFL Grand Final - Guest of the AFL on the 26 September 2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-30",
+     "unsure": false
+    },
+    {
+     "t": "Tickets to the Queensland Football Series - Australia v Brazil - Guest of Football Australia on the 29 September 2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-30",
+     "unsure": false
+    },
+    {
+     "t": "Tickets/hospitality to the 2026 NRL & NRLW Grand Final - Guest of the NRL on the 4 October 2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-30",
+     "unsure": false
+    },
+    {
+     "t": "Tickets and hospitality to 2026 Rugby League World Cup Final as guest of the NRL.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-12-01",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 6,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "QANTAS Chairman's Membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Beyond Membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Beyond Membership",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "10/10/2025 Cauliflower Cup lunch ticket/hospitality x 2",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-08",
+     "unsure": false
+    },
+    {
+     "t": "Hospitality as guest of AFL, NRL, Brisbane Broncos, Brisbane Lions at AFL Gather Round, NRL Magic Round, and various matches",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-28",
+     "unsure": false
+    },
+    {
+     "t": "Tickets to 2026 Telstra Premiership – Brisbane Broncos v Gold Coast Titans as guest of the Black Dog Institute",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-24",
+     "unsure": false
+    },
+    {
+     "t": "Tickets to 2026 Ampol State of Origin Game 2 – NSW Blues v QLD Maroons match in Melbourne as guest of the NRL",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-24",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 5,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Australian Labor Party",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Lawyers Alliance",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Queensland Law Society",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Australian Workers' Union",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Services Union",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Australian Workers' Union",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Labor Party",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian People for Health, Education and Development Abroad (AKA Union Aid Abroad)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

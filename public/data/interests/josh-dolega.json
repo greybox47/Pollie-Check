@@ -1,0 +1,244 @@
+{
+ "name": "Josh Dolega",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/316935",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Rokeby Tasmania — Former residential premises, listed for sale",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Latrobe Tasmania — Home residence",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Rokeby Tas. Property Sold. Settled 2/10/2025",
+     "who": null,
+     "src": "removal",
+     "removed": "2025-10-14",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "investments",
+   "label": "Investments",
+   "one": "investment",
+   "many": "investments",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Westpac — Banking accounts",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 6,
+   "others": [],
+   "entries": [
+    {
+     "t": "Westpac — Mortgage on Rokeby property",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Westpac — Mortgage on Latrobe property",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Westpac — Car loan",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Money — Credit Card",
+     "who": null,
+     "src": "statement",
+     "removed": "2025-10-14"
+    },
+    {
+     "t": "Latitude Gem — Interest free card",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Credit Card. Creditor: Westpac",
+     "who": null,
+     "src": "added",
+     "date": "2025-10-14",
+     "unsure": false
+    },
+    {
+     "t": "Credit Card - AMEX",
+     "who": null,
+     "src": "added",
+     "date": "2026-03-31",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Westpac — Offset account",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Super - Australian Super",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "Virgin Beyond Membership",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Qantas Chairmans Lounge Membership",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "26/04/26 - 03/05/26: Flights, accommodation and hospitality in Taiwan - Taipei Economic & Cultural Office in Australia",
+     "who": null,
+     "src": "added",
+     "date": "2026-05-13",
+     "unsure": false
+    },
+    {
+     "t": "On 11/10/26 I was booked on QF1468 (Melbourne to Canberra) where an economy ticket was purchased by CTM. I was moved by the airline to QF1524. I was upgraded at the gate to business. This upgrade was unsolicited.",
+     "who": null,
+     "src": "added",
+     "date": "2026-10-15",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "officeHolderDonating",
+   "label": "Groups they hold office in or donate to",
+   "one": "group",
+   "many": "groups",
+   "count": 11,
+   "others": [],
+   "entries": [
+    {
+     "t": "CPSU (PSU) Membership",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "AMWU Membership",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "ASU VicTas Membership",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Labor Party",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Devonport Community House (Donations)",
+     "who": null,
+     "src": "added",
+     "date": "2026-02-01",
+     "unsure": false
+    },
+    {
+     "t": "Burnie Community House (Donations)",
+     "who": null,
+     "src": "added",
+     "date": "2026-02-01",
+     "unsure": false
+    },
+    {
+     "t": "TasPride (Donations)",
+     "who": null,
+     "src": "added",
+     "date": "2026-02-01",
+     "unsure": false
+    },
+    {
+     "t": "Birchgrove Feline Assistance (Donation)",
+     "who": null,
+     "src": "added",
+     "date": "2026-03-31",
+     "unsure": false
+    },
+    {
+     "t": "Orange Sky / Walk the Walk (Donations)",
+     "who": null,
+     "src": "added",
+     "date": "2026-03-31",
+     "unsure": false
+    },
+    {
+     "t": "Tasmania Devils 1866 Club Membership",
+     "who": null,
+     "src": "added",
+     "date": "2026-06-17",
+     "unsure": false
+    },
+    {
+     "t": "Donations to Cancer Council and Cancer Council Tasmania",
+     "who": null,
+     "src": "added",
+     "date": "2026-06-18",
+     "unsure": false
+    }
+   ]
+  }
+ ]
+}

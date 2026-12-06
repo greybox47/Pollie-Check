@@ -1,0 +1,428 @@
+{
+ "name": "Tania Lawrence",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/299150/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Mundaring , WA — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Bayswater, WA — Business",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-05-19"
+    },
+    {
+     "t": "Kingston, ACT — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Beelu Forest Distilling Company Pty Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Advantage Enterprises Pty Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Advantage Enterprises Pty Ltd",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "trusts",
+   "label": "Trusts",
+   "one": "trust",
+   "many": "trusts",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Nenia Family Trust — Family Trust — Joint Beneficiary",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Nenia Family Trust — Family Trust — Joint Beneficiary",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "registeredDirectorshipsOfCompanies",
+   "label": "Company directorships",
+   "one": "directorship",
+   "many": "directorships",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Beelu Forest Distilling Company Pty Ltd — Distillery",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Advantage Enterprises Pty Ltd — Health and Fitness",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mortgage — St George",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-05-19"
+    },
+    {
+     "t": "Mortgage — AMP",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Credit Card — St George",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Credit Card — Westpac",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 3,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings — St George",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — Bendigo",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — AMP",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — Westpac",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Motor Vehicles",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Employment Advantage Enterprises Pty Ltd",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Beelu Forest Distilling Company Pty Ltd",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rental income, Kingston ACT.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-06",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 9,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Qantas Chairman's Lounge access",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Beyond Lounge access",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Perth Airport carpark pass",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Foxtel subscription for electorate office from Subscription Television Aust",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Beyond Lounge access",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Qantas platinum membership",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "McKinnon Institute Advanced Political Leadership Program 2026 scholarship",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-22",
+     "unsure": false
+    },
+    {
+     "t": "McKinnon Institute Course in Advanced Political Leadership 2026: Course Tuition",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-06",
+     "unsure": false
+    },
+    {
+     "t": "McKinnon Institute Course in Advanced Political Leadership 2026: Course Tuition",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-06",
+     "unsure": false
+    },
+    {
+     "t": "Upgrade of general admission tickets to hospitality stand, by Motorcycling Australia for the MotoGP, Victoria 23,25 October 2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-12",
+     "unsure": false
+    },
+    {
+     "t": "Sponsorship of radio segment on Ellenbrook Community Radio 88.5FM by Bendigo Bank branches at Ellenbrook, Bullsbrook and Bindoon",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-26",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 6,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "PRL pty Ltd. Ticket to Chinese New Year Ball Feb 2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-19",
+     "unsure": false
+    },
+    {
+     "t": "Save the Children Accom Brisbane Airport Jan 2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-19",
+     "unsure": false
+    },
+    {
+     "t": "PRL Pty Ltd. Ticket to Chinese New Year Ball Feb 2026",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-05-19",
+     "unsure": false
+    },
+    {
+     "t": "Save the Children Accom Brisbane Airport Jan 2026",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-05-19",
+     "unsure": false
+    },
+    {
+     "t": "Ground transport and hospitality associated with the McKinnon Institute Advanced Political Leadership program 2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-22",
+     "unsure": false
+    },
+    {
+     "t": "McKinnon Institute for Political Leadership: Advanced Political Leadership course 2026, associated accommodation, transfers, catering",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-06",
+     "unsure": false
+    },
+    {
+     "t": "McKinnon Institute Course in Advanced Political Leadership 2026: Associated transfers, meals and accommodation",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-06",
+     "unsure": false
+    },
+    {
+     "t": "Airfares, transfers, meals and accommodation to participate in ICA US/UK/EU Study Tour (29 September – 7 October 2026) provided by the Insurance Council of Australia (ICA)",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-06",
+     "unsure": false
+    },
+    {
+     "t": "Upgrade of general admission tickets to hospitality stand, by Motorcycling Australia for the MotoGP, Victoria 23,25 October 2026",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-11-12",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Appointed vice-patron Ellenbrook Bowls Club Inc for the 2024/25 season",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-11-06"
+    },
+    {
+     "t": "Appointed co-patron Swan Districts Football Club for the 2025 season",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Patron Swan Districts Football Club (ongoing)",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-06",
+     "unsure": false
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

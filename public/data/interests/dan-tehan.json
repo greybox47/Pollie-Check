@@ -1,0 +1,325 @@
+{
+ "name": "Dan Tehan",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/210911/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Hamilton, VIC — Private residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "O'Connor, ACT — Residential investment",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Tehan Trade Pty Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "trusts",
+   "label": "Trusts",
+   "one": "trust",
+   "many": "trusts",
+   "count": 1,
+   "others": [
+    "children"
+   ],
+   "entries": [
+    {
+     "t": "Tehan Trade Pty Ltd — Investment Trust — Eligible Beneficiary",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Tehan Trade Pty Ltd — Investment Trust — Eligible Beneficiary",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "registeredDirectorshipsOfCompanies",
+   "label": "Company directorships",
+   "one": "directorship",
+   "many": "directorships",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Tehan Trade Pty Ltd — Investment Trust",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Mortgage on residential property - Hamilton VIC — Aussie Home Loans",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on investment property - O'Connor, ACT — National Australia Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 3,
+   "others": [
+    "children"
+   ],
+   "entries": [
+    {
+     "t": "Savings — NAB",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — ANZ",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — Macquarie Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — CBA",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Part ownership of racehorses and occasional earnings from racehorses",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Life insurance",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Income from investments set out above",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 5,
+   "others": [],
+   "entries": [
+    {
+     "t": "QANTAS Chairman's Lounge Membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Australia Club Lounge Membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Foxtel subscription for Hamilton electorate office provided by ASTRA",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Complimentary membership to the National Press Club of Australia",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Canberra Calling column in Pyrenees Advocate",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 12,
+   "others": [],
+   "entries": [
+    {
+     "t": "7 September 2025 to 12 September 2025, sponsored domestic travel, accommodation and meals for self for a visit in the United States for the purpose of participating in a nuclear study tour.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-07",
+     "unsure": false
+    },
+    {
+     "t": "Provider of the benefit was Charles Kiefel AM former Director of Clean Energy Regulator.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-07",
+     "unsure": false
+    },
+    {
+     "t": "Attendance for Self and Guest at 2025 Everest Day, Asahi Marquee on Saturday 18 October 2025. Provider of the benefit was Asahi Beverages.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-16",
+     "unsure": false
+    },
+    {
+     "t": "Attendance for Self and Guests at Moonee Valley Racing Club, Club Cox Plate, Committee Room on Saturday 25 October 2025. Provider of the benefit was Entain Group.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-16",
+     "unsure": false
+    },
+    {
+     "t": "Attendance for Self and Guest at Victoria Derby Day, Flemington Committee Room on Saturday 1 November 2025. Provider of the benefit was the Victoria Racing Club.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-16",
+     "unsure": false
+    },
+    {
+     "t": "Attendance for self and guest to the NRMA Insurance Ashes Test between Australia and England on Friday 19 December 2025. Provider of the benefit was Cricket Australia.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-17",
+     "unsure": false
+    },
+    {
+     "t": "Attendance for self and two guests to the Australia Open Men's Semi Final on Friday 30 January 2026. Provider of the benefit was Sportsbet.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-02-04",
+     "unsure": false
+    },
+    {
+     "t": "27 April 2026 to 3 May 2026, sponsored international travel, accommodation and meals for self for a visit to Taiwan as part of a Parliamentary delegation.\nProvider of the benefit was the Taiwan Economic & Cultural Office in Australia.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-19",
+     "unsure": false
+    },
+    {
+     "t": "15 June 2026 to 19 June 2026 sponsored economy flights, accommodation and meals for self for a visit to London, Oslo and Munich for high level discussions around energy, industry and defence policy. Flights London – Oslo – Munich.\nProvider of the benefit was the Svalbard Group and Just Transition Institute.\nBusiness class airfare from Munich to Melbourne provider of the benefit was Charles Kiefel AM former director of Clean Energy Regulator.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-06",
+     "unsure": false
+    },
+    {
+     "t": "31/10/2026 – Attendance for Self and Guest at Howden Victoria Derby Day, Flemington Racecourse.\nProvider of the benefit was Neil Wilson, Chairman of the Victoria Racing Club Limited.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-30",
+     "unsure": false
+    },
+    {
+     "t": "2/11/2026 – Attendance for Self and Guest at AHA National Board Luncheon, Como House & Garden, South Yarra.\nProvider of the benefit was David Basheer – AHA National President and Treasury Wine Estates.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-30",
+     "unsure": false
+    },
+    {
+     "t": "3/11/2026 – Attendance for Self and Guest at Lexus Melbourne Cup.\nProvider of the benefit was Sportsbet.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-30",
+     "unsure": false
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

@@ -1,0 +1,243 @@
+{
+ "name": "Anne Ruston",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/243273",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Norwood, SA — Residential",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "BankSA — Savings",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "MacQuarie Bank — Savings",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Superannuation - Super SA",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation - AustSuper",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Signed 2025 Sydney Swans Guernsey from the Sydney Swans Football Club",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 22,
+   "others": [],
+   "entries": [
+    {
+     "t": "Chairman's Lounge Membership - Qantas",
+     "who": null,
+     "src": "added",
+     "date": "2025-09-02",
+     "unsure": false
+    },
+    {
+     "t": "The Club Membership - Virgin",
+     "who": null,
+     "src": "added",
+     "date": "2025-09-02",
+     "unsure": false
+    },
+    {
+     "t": "Attended the 2025 AFL First Semi Final, Adelaide Crows v Hawthorn on Friday 12 September 2025, guest of the Australian Football League.",
+     "who": null,
+     "src": "added",
+     "date": "2025-12-11",
+     "unsure": false
+    },
+    {
+     "t": "Attended the CommBank Socceroos v New Zealand on Friday 5 September 2025, guest of Football Australia.",
+     "who": null,
+     "src": "added",
+     "date": "2025-12-11",
+     "unsure": false
+    },
+    {
+     "t": "Attended the Diamonds v South Africa Netball match on Sunday 12 October 2025, guest of Netball Australia.",
+     "who": null,
+     "src": "added",
+     "date": "2025-12-11",
+     "unsure": false
+    },
+    {
+     "t": "Attended the 2025 Mazda North Melbourne Breakfast on Saturday 27 September 2025, guest of the AFL Commission and the North Melbourne Football Club.",
+     "who": null,
+     "src": "added",
+     "date": "2025-12-11",
+     "unsure": false
+    },
+    {
+     "t": "Attended the 2025 Suncorp Super Netball Grand Final Lunch and Suncorp Super Netball Grand Final match on Saturday 2 August 2025, guest of Netball Australia.",
+     "who": null,
+     "src": "added",
+     "date": "2025-12-11",
+     "unsure": false
+    },
+    {
+     "t": "Attended Victoria Derby Day on 1 November 2025, guest of Lion.",
+     "who": null,
+     "src": "added",
+     "date": "2025-12-11",
+     "unsure": false
+    },
+    {
+     "t": "Attended the Jane McGrath High Tea on Tuesday 6 January 2026, guest of the McGrath Foundation.",
+     "who": null,
+     "src": "added",
+     "date": "2026-02-25",
+     "unsure": false
+    },
+    {
+     "t": "Attended Day 1 of the NRMA Insurance Men's Ashes Pink Test. Australia v England on Sunday 4 January 2026, guest of Cricket Australia.",
+     "who": null,
+     "src": "added",
+     "date": "2026-02-25",
+     "unsure": false
+    },
+    {
+     "t": "Attended the Australian Open 2026 Men's Semi Final on Friday 30 January 2026, guest of Tennis Australia.",
+     "who": null,
+     "src": "added",
+     "date": "2026-02-25",
+     "unsure": false
+    },
+    {
+     "t": "Attended the Santos Tour Down Under final stage on 25 January 2026, guest of Santos.",
+     "who": null,
+     "src": "added",
+     "date": "2026-02-25",
+     "unsure": false
+    },
+    {
+     "t": "Attended Day 3 of the NRMA Insurance Men's Ashes Christmas Test. Australia v England on Friday 19 December 2025, guest of Cricket Australia.",
+     "who": null,
+     "src": "added",
+     "date": "2026-02-25",
+     "unsure": false
+    },
+    {
+     "t": "Attended Day 1 of the NRMA Insurance Men's Ashes Boxing Day Test. Australia v England on Friday 26 December 2025, guest of Cricket Australia.",
+     "who": null,
+     "src": "added",
+     "date": "2026-02-25",
+     "unsure": false
+    },
+    {
+     "t": "Attended the Adelaide International day of Tennis on Friday 16 January 2026, guest of Tennis SA.",
+     "who": null,
+     "src": "added",
+     "date": "2026-02-25",
+     "unsure": false
+    },
+    {
+     "t": "Attended the Parliamentary Friends of Tennis event on Saturday 31 January 2026, guest of Tennis Australia.",
+     "who": null,
+     "src": "added",
+     "date": "2026-02-25",
+     "unsure": false
+    },
+    {
+     "t": "Attended the Women's T20 International, Australia v India on Saturday 21 February 2026. Guest of the South Australian Cricket Association.",
+     "who": null,
+     "src": "added",
+     "date": "2026-03-19",
+     "unsure": false
+    },
+    {
+     "t": "Attended the Glenelg leg of the Australian Beach Volleyball Tour on Sunday 22 February 2026. Guest of Volleyball Australia.",
+     "who": null,
+     "src": "added",
+     "date": "2026-03-19",
+     "unsure": false
+    },
+    {
+     "t": "Part of an Australian Parliamentary delegation to Taiwan between 26 April and 2 May 2026 including sponsored international travel, accommodation and meals organised by the Taipei Economic and Cultural Office in Australia.",
+     "who": null,
+     "src": "added",
+     "date": "2026-07-09",
+     "unsure": false
+    },
+    {
+     "t": "Attended the 2026 Women's Australian Open on Sunday 15 March 2026, hosted by Golf Australia.",
+     "who": null,
+     "src": "added",
+     "date": "2026-07-09",
+     "unsure": false
+    },
+    {
+     "t": "2 x tickets to Australia v Türkiye in Vancouver, Saturday 13 June 2026, guest of Football Australia.",
+     "who": null,
+     "src": "added",
+     "date": "2026-11-09",
+     "unsure": false
+    },
+    {
+     "t": "Ticket to Australia v USA in Seattle, Friday 19 June 2026, guest of Football Australia.",
+     "who": null,
+     "src": "added",
+     "date": "2026-11-09",
+     "unsure": false
+    }
+   ]
+  }
+ ]
+}

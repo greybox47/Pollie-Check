@@ -1,0 +1,758 @@
+{
+ "name": "Richard Marles",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/HWQ/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 3,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "East Geelong — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Queanbeyan — Canberra Residence",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Thomson — Investment property",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "East Geelong — Residential",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Queanbeyan — Canberra residence",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Thomson — Investment property",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Shine Justice Ltd (ACN 162 817 905) entered into on 7 December 2022 (not yet vested)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Shine Justice Ltd (ACN 162 817 905) via deed entered into on 7 February 2025 (to be vested on or about July 2025)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Pengana Capital Investments. Share portfolio. This fund is broadly diversified, my spouse has no influence over investment decisions and the fund does not invest in areas covered by my portfolio",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Update to previously declared - Shine Justice Ltd (ACN 162 817 905) entered into on 7 December 2022 (vested)",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-03-17",
+     "unsure": false
+    },
+    {
+     "t": "Shine Justice Ltd (ACN 162 817 905) entered into on 17 February 2026 (not yet vested)",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-03-17",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 4,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Credit Card — Bendigo Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Joint Mortgage - East Geelong — Macquarie Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Joint Mortgage - Thomson — Macquarie Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Joint Mortgage - Queanbeyan — Macquarie Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Joint Mortgage - East Geelong — Macquarie Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Joint Mortgage - Thomson — Macquarie Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Joint Mortgage - Queanbeyan — Macquarie Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 5,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Joint offset account — Macquarie Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings account — Bendigo Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings account — Bendigo Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings account — Bendigo Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings account — Bendigo Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Joint offset account — Macquarie Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings account — ING Bank Australia",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings account — ING Bank Australia",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings account — ING Bank Australia",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings account — ING Bank Australia",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings account — Commonwealth Bank",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings account — Commonwealth Bank",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings account — Commonwealth Bank",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings account — Commonwealth Bank",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Term Deposit — ME Bank",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Toyota Kluger",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-07-29"
+    },
+    {
+     "t": "Subaru Forester",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "AIA - Income Protection & Death & Disability Insurance",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Life insurance - Host Plus Superannuation",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "My spouse, Rachel Schutze, now owns a Toyota Rav 4",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-07-29",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Shine Lawyers (salary)",
+     "who": "partner",
+     "src": "added",
+     "date": "2025-08-25",
+     "unsure": false
+    },
+    {
+     "t": "Pengana Capital Investments (which is put directly back into the investment)",
+     "who": "partner",
+     "src": "added",
+     "date": "2025-08-25",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 3,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Foxtel package for the Corio Electorate provided by ASTRA.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-25",
+     "unsure": false
+    },
+    {
+     "t": "Membership of the Qantas Chairman's Lounge courtesy of Qantas.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-25",
+     "unsure": false
+    },
+    {
+     "t": "Membership of the Beyond Lounge courtesy of Virgin Australia.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-25",
+     "unsure": false
+    },
+    {
+     "t": "Membership of the Qantas Chairman's Lounge courtesy of Qantas.",
+     "who": "partner",
+     "src": "added",
+     "date": "2025-08-25",
+     "unsure": false
+    },
+    {
+     "t": "Membership of the Beyond Lounge courtesy of Virgin Australia.",
+     "who": "partner",
+     "src": "added",
+     "date": "2025-08-25",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 19,
+   "others": [],
+   "entries": [
+    {
+     "t": "2 Tickets to Presidents lunch and football match Geelong Vs GWS, GMHBA, Sunday 11 May 2025. Tickets provided Geelong Football Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "2 Tickets to Presidents dinner and football match Geelong Vs Brisbane, GMHBA, Friday 20 June 2025. Tickets provided Geelong Football Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "2 Tickets to Presidents dinner and football match Geelong Vs Essendon, GMHBA, Friday 8 August 2025. Tickets provided Geelong Football Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Flight from Port Moresby to Manus Island return via charter plane to attend official opening of Lombrum Naval Base as guest of PNG Government. Flights provided by PNG Government.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Hosted as a Guest of Government of the Philippines in August 2025 as part of official travel, accommodation and transport was provided.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-25",
+     "unsure": false
+    },
+    {
+     "t": "2 tickets to AFL formal function for Preliminary Finals at Geelong Vs Hawthorn, MCG, Friday 19th September 2025. Tickets provided by AFL",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-21",
+     "unsure": false
+    },
+    {
+     "t": "2 tickets to AFL formal function for AFL Grand final - Geelong Vs Hawthorn, MCG, Saturday 27th September 2025. Tickets provided by AFL",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-21",
+     "unsure": false
+    },
+    {
+     "t": "Hosted as a Guest of Government of Chile in October 2025 as part of official travel, road transport for official delegation.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-28",
+     "unsure": false
+    },
+    {
+     "t": "An alteration made on 21/10/25 needs clarification. The AFL Grand Final was between Geelong Vs Brisbane Lions not Hawthorn as originally declared.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-05",
+     "unsure": false
+    },
+    {
+     "t": "Flight on a UK Government special purpose aircraft in February 2026 as part of official travel between Brussels, Belgium and Munich, Germany.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-10",
+     "unsure": false
+    },
+    {
+     "t": "Flight on an Indonesian special purpose aircraft in March 2026 as part of official travel between Jakarta, Indonesia and Melbourne, Australia.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-17",
+     "unsure": false
+    },
+    {
+     "t": "2 Tickets to Presidents dinner and football match Geelong Vs Western Bulldogs, GMHBA Stadium, Friday 17 April, 2026. Tickets provided by Kardinia Park Trust",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-15",
+     "unsure": false
+    },
+    {
+     "t": "Accompanying spouse to her work event, provided with return Melbourne to Brisbane flights and 1 night's accommodation by Shine Justice Ltd in April 2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-15",
+     "unsure": false
+    },
+    {
+     "t": "Hotel upgrade in Abu Dhabi, UAE from a deluxe room to a rosewood suite, received from the accommodation provider.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-23",
+     "unsure": false
+    },
+    {
+     "t": "Hosted as a Guest of Government of the United Kingdom (UK) in June 2026, accommodation (3 rooms) and ground transport provided by UK Government.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-23",
+     "unsure": false
+    },
+    {
+     "t": "2 Tickets to Midwinter Ball 2026, Parliament House Canberra, Wednesday 1 June 2026. Tickets provided by News Corp.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-29",
+     "unsure": false
+    },
+    {
+     "t": "President’s function – North Melbourne vs Geelong, Saturday 15th August 2026 at Marvel Stadium, 3 tickets provided by the North Melbourne Football Club.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-18",
+     "unsure": false
+    },
+    {
+     "t": "2 ticket to NFL San Francisco 49ers vs. Los Angeles Rams game in a corporate suite at Melbourne Cricket Ground (MCG), Friday 11 September 2026. Tickets provided by Netflix.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-15",
+     "unsure": false
+    },
+    {
+     "t": "2 tickets to 2026 Toyota AFL Grand Final Commission lunch and football match in a Corporate Suite at Brisbane Lions Vs Freemantle Dockers on Saturday 26 September 2026 at MCG. Tickets provided by AFL.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-06",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 13,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "13th Beach Golf Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Royal Melbourne Golf Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Geelong Football Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Transport Workers' Union of Australia",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Labor Party",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Ambulance Victoria",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "BUPA Health Insurance",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "United States Golf Association",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Patron - Care Leavers of Australia Network",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Patron - Melanie Jewson Foundation",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "\"No. 1 ticket holder\" at various community sports clubs from time to time",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "St Mary's Football and Netball Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Emily's List",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Victorian Women Lawyers",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Services Union",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Law Institute Victoria",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Geelong Law Association",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Labor Party",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Ambulance Victoria",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Lawyers Alliance",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "BUPA Health Insurance",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "RACV",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Geelong Regional Library",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Bell Park Football and Netball Club",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "St Mary's Football and Netball Club",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Geelong Football Club",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Victorian Netball Association",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "13th Beach Golf Club",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "North Geelong Cricket Club",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Geelong Cricket Association",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "North Ballarat Football Netball Club",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "East Point Football Netball Club",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Exies-Acmy Basketball Club",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Melbourne Cricket Club (continuation of membership as per earlier iterations of the register of members’ interests)",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-05",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Shine Lawyers",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Interest on $91,000 with Pengana Capital Investments which is reinvested back into the share portfolio fund",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

@@ -1,0 +1,230 @@
+{
+ "name": "Carol Berry",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/23497/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mt Kembla — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Balgownie — Investment",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Residential - Mt Kembla (co-owned with spouse)\nInvestment - Balgownie (co-owned with spouse)",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-01-15",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Credit card - Teachers Mutual Bank",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-15",
+     "unsure": false
+    },
+    {
+     "t": "Mortgage - Teachers Mutual Bank",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-15",
+     "unsure": false
+    },
+    {
+     "t": "Mortgage - Teachers Mutual Bank",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-01-15",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings Accounts — Teachers Mutual Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Term Deposit Accounts — Teachers Mutual Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings accounts - Teachers Mutual Bank\nTerm Deposit Accounts - Teachers Mutual Bank",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-01-15",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Superannuation",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-15",
+     "unsure": false
+    },
+    {
+     "t": "Superannuation",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-01-15",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Term Deposit interest earnings",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rental income from investment property set out above",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Employment income",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Employment income - NSW Department of Education\nTerm deposit interest earnings\nRental income from investment property",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-01-15",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Complimentary ticket to attend the Ocean Decade Australia Ocean Summit.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-16",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Australian Labor Party\nEmily's List\nAustralian Services Union (ASU)\nCommunity and Public Sector Union (CPSU)\nShellharbour Lions Club\nNational Parks Association of NSW",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-15",
+     "unsure": false
+    },
+    {
+     "t": "Illawarra Hawks",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-01-15",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 0,
+   "others": [],
+   "entries": [
+    {
+     "t": "Patron - Shellharbour U3A",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-15",
+     "unsure": false,
+     "removed": "2026-09-15"
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

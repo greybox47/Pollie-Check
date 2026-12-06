@@ -1,0 +1,418 @@
+{
+ "name": "Matt Thistlethwaite",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/182468/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Matraville NSW — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Matraville, NSW — Residential",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 3,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mortgage on residential home — Bendigo Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "credit card — Amex",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "credit card — Bendigo bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on residential home — Bendigo Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Credit card — Amex",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 3,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings — St George",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "savings — Bendigo Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation — Australia Super",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — St George",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — ING",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation — Aware Super",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Car",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Cereal, muesli bars and chips supplied by Kellogs for gift packs for a seniors morning tea",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 15,
+   "others": [
+    "children"
+   ],
+   "entries": [
+    {
+     "t": "Tickets to state of origin game 3 in Sydney on 9 July 2025 supplied by the NRL",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Tickets to Matilda's v Sth Korea game on 8 April 2025 at Allianz stadium supplied by Football Australia.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Ticket to Midwinter Ball on Wednesday 27 August 2025 at APH, supplied by Qantas.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-16",
+     "unsure": false
+    },
+    {
+     "t": "Tickets to Roosters v Rabbitohs NRL game, Friday 5 September 2025, NRL Suite Allianz Stadium, supplied by NRL.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-16",
+     "unsure": false
+    },
+    {
+     "t": "Tickets supplied by NBL - Pavlos Giannakopoulos Tournament (Partizan v Sydney & Panathinaikos v Adelaide)\nSunday 21 September, Qudos Bank Arena, Homebush",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-07",
+     "unsure": false
+    },
+    {
+     "t": "Tickets supplied by Cricket Australia\nThe Ashes Australia v England\nSunday 4 January 2026\nSydney Cricket Ground",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-23",
+     "unsure": false
+    },
+    {
+     "t": "Tickets to AFC Women's Asian Cup - Australia v Korea Republic @ Accor Stadium 8 March 2026",
+     "who": "children",
+     "src": "added",
+     "date": "2026-03-10",
+     "unsure": false
+    },
+    {
+     "t": "AFC Women's Asian Cup, Aus v Korea Republic @ Stadium Australia\n8 March 2026\n2 general admission tickets",
+     "who": "children",
+     "src": "added",
+     "date": "2026-03-10",
+     "unsure": false
+    },
+    {
+     "t": "Tickets - AFC Women's Asian Cup Australia v Japan 21 March 2026\nAt Stadium Australia",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-31",
+     "unsure": false
+    },
+    {
+     "t": "Tickets supplied by NSW Ports Rabbitohs v Roosters NRL Match 13 March 2026\nAllianz Stadium",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-31",
+     "unsure": false
+    },
+    {
+     "t": "Tickets supplied by South Sydney Rabbitohs\nRabbitohs v Bulldogs NRL Match - Friday 3 April, 2026\nAccor Stadium, Homebush",
+     "who": "self",
+     "src": "added",
+     "date": "2026-04-21",
+     "unsure": false
+    },
+    {
+     "t": "Tickets supplied by Sydney Swans AFL\nRound 10 Sydney v Collingwood game - Friday 15 May, 2026\nVenue: Sydney Cricket Ground",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-19",
+     "unsure": false
+    },
+    {
+     "t": "Tickets to Matilda's v Mexico women's football game\nTuesday 9 June, 2026 - Commbank Stadium\nSupplied by Football Australia",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-15",
+     "unsure": false
+    },
+    {
+     "t": "Ticket supplied by The Pharmacy Guild of Australia to the Midwinter Ball\nWednesday 1 July\nGreat Hall, Parliament House",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-14",
+     "unsure": false
+    },
+    {
+     "t": "Tickets supplied by South Sydney Rabbitohs\nRabbitohs v Eels - Round 23 NRL game\nSaturday 8 August, 2026 at Allianz Stadium, Moore Park",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-13",
+     "unsure": false
+    },
+    {
+     "t": "Tickets to the Rabbitohs v Roosters game at Alliance Stadium on 4 September 2026 supplied by NSW Ports",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-17",
+     "unsure": false
+    },
+    {
+     "t": "Tickets to the Rabbitohs v Knights preliminary final at Alliance Stadium on 11 September 2026 supplied by the Rabbitohs.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-30",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 16,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "• Qantas Chairmans Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "• Virgin Lounge Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "• Maroubra Surf Lifesaving Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "• South Sydney Rabbitohs",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "• Souths Juniors",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "• Australian Republic Movement",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "• Mascot RSL Sub-Branch",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "• Yarra Bay Sailing Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "• Maroubra Seals Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "• Coogee Legion Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "• Matraville RSL",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "• Randwick Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "• Coogee Diggers Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "• Surfrider Foundation",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "• Maroubra Lions Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "• Australian Workers Union",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "• Coogee Dolphins Hockey Club",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "• Qantas Chairmans Lounge",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "• Virgin Lounge Club",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "• NSW Nurses and Midwives Association",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

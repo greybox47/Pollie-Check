@@ -1,0 +1,196 @@
+{
+ "name": "Vanessa Bleyer",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/25813",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Stanley, Tas — Primary residence",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "West Launceston, Tas — Secondary residence",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Bleyer Lawyers Pty Ltd",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "trusts",
+   "label": "Trusts",
+   "one": "trust",
+   "many": "trusts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Primary beneficiary — Bleyer Lawyers Trust — Legal services",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "registeredDirectorshipsOfCompanies",
+   "label": "Company directorships",
+   "one": "directorship",
+   "many": "directorships",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Legal services — Bleyer Lawyers Pty Ltd",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "investments",
+   "label": "Investments",
+   "one": "investment",
+   "many": "investments",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Legal Super — Superannuation",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Super — Superannuation",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "National Australia Bank Limited — Mortgage on secondary residence",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "National Australia Bank Limited (NAB) — Savings",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "NAB — Trust",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "NAB — Office",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Motor vehicle",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Subscription from Foxtel for electorate office",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "officeHolderDonating",
+   "label": "Groups they hold office in or donate to",
+   "one": "group",
+   "many": "groups",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "Australian Greens",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Tasmanian Greens",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Asia Pacific Greens Federation",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Donor - Just Cats",
+     "who": null,
+     "src": "added",
+     "date": "2026-10-30",
+     "unsure": false
+    }
+   ]
+  }
+ ]
+}

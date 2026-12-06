@@ -1,0 +1,293 @@
+{
+ "name": "Julian Hill",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/86256/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 4,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Victoria, Port Melbourne — Previous/family residence",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Victoria, Dandenong — Residential lease/personal residence",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Capital Territory, Kingston — Residential/investment",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "New South Wales, Eden — Investment, 60% share",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "New South Wales, Eden — Investment, 40% share",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 3,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Residential lease, personal residence in Dandenong — Owner, via real estate",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage — Macquarie Bank Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Credit card — ANZ",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage — Macquarie Bank Ltd",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Credit Card — ANZ Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 3,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Transaction Account — Bank of Melbourne/St George Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Cheque Account — ANZ Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Offset Account — Macquarie Bank Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Offset Account — Macquarie Bank Ltd",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings account — Teachers Mutual Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Superannuation Account - Aware Superannuation (formerly VicSuper)",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-09",
+     "unsure": false
+    },
+    {
+     "t": "Superannuation Account - Australian Ethical Super",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-01-09",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Minor income from accounts/investments listed",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Sole trader - Barrister at Victorian Bar",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Minor income from accounts/investments listed",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Silver ring with turquoise stone. Gift from Mr Ahmad on behalf of Afghan Defence community. Value unknown.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-02-03",
+     "unsure": false
+    },
+    {
+     "t": "Arts Centre Melbourne - Theatre ticket to The Gospel According to Paul.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-06",
+     "unsure": false
+    },
+    {
+     "t": "Arts Centre Melbourne - Theatre ticket to The Gospel According to Paul.",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-11-06",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 3,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Hospitality/membership of Qantas and Virgin lounges",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Membership of Virgin Lounge",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Unsolicited upgrade at the gate on oversold flight - Qantas (Melbourne to Canberra, 23 November 2025)",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-14",
+     "unsure": false
+    },
+    {
+     "t": "Australian Open Tennis - Hospitality (dinner and drinks) and evening match (men's semi-final) Friday 30 January provided by Australian Open.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-02-03",
+     "unsure": false
+    },
+    {
+     "t": "Australian Open Tennis - Hospitality (dinner and drinks) and evening match (men's semi-final) Friday 30 January provided by Australian Open.",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-02-03",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "IPAA (Vic) - Member and Fellow",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "CPSU - Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

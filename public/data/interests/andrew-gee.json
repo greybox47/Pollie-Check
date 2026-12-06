@@ -1,0 +1,365 @@
+{
+ "name": "Andrew Gee",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/261393/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Sydney — Rental",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Sydney — Rental held via SMSF company",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Orange — Home",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Orange — Rental",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Sydney — Rental held via SMSF company",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Country Mile Superannuation Pty Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "ACGee Pty Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Country Mile Superannuation Pty Ltd",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "ACGee Pty Ltd",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "trusts",
+   "label": "Trusts",
+   "one": "trust",
+   "many": "trusts",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "-Director and shareholder of Country Mile Superannuation\nPty Ltd which is trustee of ACG Superannuation Fund\n-Director and shareholder of ACGee Pty Ltd, SMSF property trustee — -Self Managed Super Fund\n(SMSF)\n-SMSF — -Director and shareholder of Country Mile\nSuperannuation\nPty Ltd which is trustee of\nACG Superannuation Fund\n-Director and shareholder of ACGee Pty Ltd, SMSF\nproperty trustee",
+     "who": "self",
+     "asWritten": true,
+     "src": "statement"
+    },
+    {
+     "t": "-Director and shareholder of Country Mile Superannuation\nPty Ltd which is trustee of ACG Superannuation Fund\n-Director and shareholder of ACGee Pty Ltd, SMSF property trustee — - SMSF\n- SMSF — -Director and shareholder of Country Mile\nSuperannuation\nPty Ltd which is trustee of ACG Superannuation Fund\n-Director and shareholder of ACGee Pty Ltd, SMSF\nproperty trustee",
+     "who": "partner",
+     "asWritten": true,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "registeredDirectorshipsOfCompanies",
+   "label": "Company directorships",
+   "one": "directorship",
+   "many": "directorships",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Country Mile Superannuation Pty Ltd — SMSF",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "ACGee Pty Ltd — SMSF",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Country Mile Superannuation Pty Ltd — SMSF",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "ACGee Pty Ltd — SMSF",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mortgage on property — Commonwealth Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on home — Commonwealth Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-09-19"
+    },
+    {
+     "t": "Mortgage on property held via SMSF referred to above — Liberty Financial",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on property — Commonwealth Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on home — Commonwealth Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-09-19"
+    },
+    {
+     "t": "Mortgage on property held via SMSF referred to above — Liberty Financial",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 1,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings, mortgage and SMSF accounts — ANZ, Commonwealth and Greater Banks",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings, mortgage and SMSF accounts — ANZ and Commonwealth Banks",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — Commonwealth Bank",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Assets held through operation of SMSF referred to above, Legal Super and associated benefits, caravan, precious metal, vehicle",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Assets held through operation of SMSF referred to above, Legal Super and associated benefits, AMP Life Insurance Policy",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Assets held through operation of SMSF referred to above being a property, funds in SMSF bank account and precious metal",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-14",
+     "unsure": false
+    },
+    {
+     "t": "Assets held through operation of SMSF referred to above being a property, funds in SMSF bank account and precious metal",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-01-14",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Income from rental property referred to above",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Income from employment, income from rental property referred to above",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Office Foxtel Subscription value unknown, Virgin Australia Club membership, Bathurst Thoroughbred Racing 2 complimentary passes to 25/26 race meets - value unknown, Bathurst Regional Council complimentary passes to motor racing events and council suite (incl lunch) at Mt Panorama including but not limited to Bathurst 1000; 2025 Garma Festival entry/attendance from Australian Government",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Bottle of wine from Chris Gittani, Kandos tea towel from Buzz Sanderson/Kandos Museum",
+     "who": "self",
+     "src": "added",
+     "date": "2026-02-11",
+     "unsure": false
+    },
+    {
+     "t": "Tickets to Bathurst 1000 and luncheon from Bathurst Regional Council/Supercars",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-19",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "2 tickets/guest passes to Australian Open Tennis Women's Final 31/1/26 from Emirates",
+     "who": "self",
+     "src": "added",
+     "date": "2026-02-11",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "- Patron Oberon Tarana Heritage Railway Inc - Patron Lithgow RSL Sub Branch - Member Orange Ex-Services Club - Member Lions Club of Orange - Honorary Member Orange Golf Club t/as Duntryleague - Member Bathurst RSL Club - Patron Orange & District Pistol Club - Member NSW Rural Fire Service - Orange Emulators Rugby - Member NSW Rural Fire Service Association - Patron Orange Show Society - Member Cudgegong Cruisers - Member Litghow Workies",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Patron Oberon Hospital Auxiliary",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-19",
+     "unsure": false
+    }
+   ]
+  }
+ ],
+ "warnings": [
+  "section 2i (self): columns have different numbers of entries; kept as one combined entry",
+  "section 2i (partner): columns have different numbers of entries; kept as one combined entry"
+ ]
+}

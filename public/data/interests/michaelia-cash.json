@@ -1,0 +1,199 @@
+{
+ "name": "Michaelia Cash",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/I0M",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Floreat — Primary Residence",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Floreat — Investment with Husband",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Turner ACT — Second Residence",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "trusts",
+   "label": "Trusts",
+   "one": "trust",
+   "many": "trusts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Discretionary Family Trust — The Control Trust (Discretionary) — Discretionary Shares (as trustee)",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Bankwest — Mortgage on Primary Residence",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Bankwest — Mortgage on Investment Property",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Bankwest — Mortgage on Second Residence",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 7,
+   "others": [],
+   "entries": [
+    {
+     "t": "Bankwest — Mortgage Saver Account",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Bankwest — Mortgage Saver Account",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "ANZ — Savings Account",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Bankwest — Interest Account",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Bankwest — Cheque Account",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "ING Direct — Cheque Account",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "ANZ — Interest Account",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Spouse - Life Insurance",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Life Insurance",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Rent from Investment Property",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Foxtel EO Subscription",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "See previous statements of interests as per notes",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "officeHolderDonating",
+   "label": "Groups they hold office in or donate to",
+   "one": "group",
+   "many": "groups",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Cat Haven WA",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Liberal Party WA",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  }
+ ]
+}

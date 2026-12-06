@@ -1,0 +1,267 @@
+{
+ "name": "Jane Hume",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/266499",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "NAB — Credit Card (Visa)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "CBA — Credit Card ( Visa)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "David Jones AMEX — Credit Card (Amex)",
+     "who": null,
+     "src": "statement",
+     "removed": "2026-03-04"
+    },
+    {
+     "t": "Bankwest — Credit Card ( Mastercard)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Nature of liability: Credit Card (Mastercard); Creditor: David Jones (Latitude Mastercard)",
+     "who": null,
+     "src": "added",
+     "date": "2026-03-03",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "NAB — Savings & Transactions Account",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "CBA — Savings & Transactions Account",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "RAIZ — Investment Account",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Superannuation ( Unisuper)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation ( Hostplus nil balance)",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Continuing complimentary FOXTEL subscription ( Electorate Office)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "1 x liqueur from Minerals Council of Australia",
+     "who": null,
+     "src": "added",
+     "date": "2026-08-14",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 8,
+   "others": [],
+   "entries": [
+    {
+     "t": "Hospitality - 2 x Derby Day Tickets- Kirin Ichiban",
+     "who": null,
+     "src": "added",
+     "date": "2025-11-02",
+     "unsure": false
+    },
+    {
+     "t": "Hospitality - 2 x Informal Invitation by Diageo to Don Julio 1942 Bar on Derby Day",
+     "who": null,
+     "src": "added",
+     "date": "2025-11-02",
+     "unsure": false
+    },
+    {
+     "t": "4 x A reserve tickets to Collingwood vs St Kilda Match at MCG on 8th March 2026 from AFL House",
+     "who": null,
+     "src": "added",
+     "date": "2026-08-14",
+     "unsure": false
+    },
+    {
+     "t": "1 x Ticket to Midwinter Ball from Fairfax",
+     "who": null,
+     "src": "added",
+     "date": "2026-08-14",
+     "unsure": false
+    },
+    {
+     "t": "1 x Ticket to Mazda North Melbourne Grand Final Breakfast from the AFL Commission and North Melbourne Football Club",
+     "who": null,
+     "src": "added",
+     "date": "2026-10-12",
+     "unsure": false
+    },
+    {
+     "t": "2 x Tickets to Diageo marquee on Derby Day Sat 31st October 2026 from Tom Green Diageo",
+     "who": null,
+     "src": "added",
+     "date": "2026-11-23",
+     "unsure": false
+    },
+    {
+     "t": "2x Tickets to Nine Marquee from Nine",
+     "who": null,
+     "src": "added",
+     "date": "2026-11-23",
+     "unsure": false
+    },
+    {
+     "t": "5 x Tickets to Crown Marquee on Oaks Day Thursday 5th November 2026 from Crown Resorts",
+     "who": null,
+     "src": "added",
+     "date": "2026-11-23",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "officeHolderDonating",
+   "label": "Groups they hold office in or donate to",
+   "one": "group",
+   "many": "groups",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Liberal Party Of Australia (Donor)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Menzies Research Centre ( Donor)",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 11,
+   "others": [],
+   "entries": [
+    {
+     "t": "Liberal Party of Australia ( Victorian Division-member)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Melbourne Cricket Club ( Member)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Victoria Racing Club ( Member)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "University Ski Club ( Member)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Kooyong Lawn Tennis Club ( Member)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "St Kilda Football Club (Member)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Qantas Chairman's Club Lounge (Member)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Club ( Member)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Joy FM ( Member)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Loan to Partner",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member of Alexandra Club",
+     "who": null,
+     "src": "added",
+     "date": "2026-03-04",
+     "unsure": false
+    }
+   ]
+  }
+ ]
+}

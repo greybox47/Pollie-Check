@@ -1,0 +1,1 @@
+{"root":["./src/main.tsx","./src/vite-env.d.ts","./src/components/empty-notice.tsx","./src/components/party-badge.tsx","./src/components/portrait.tsx","./src/components/site-header.tsx","./src/lib/data.ts","./src/lib/types.ts","./src/lib/utils.ts","./src/pages/AboutPage.tsx","./src/pages/HomePage.tsx","./src/pages/ProfilePage.tsx","./src/pages/VotesPage.tsx"],"version":"5.9.3"}

@@ -1,0 +1,373 @@
+{
+ "name": "Deborah O'Neill",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/140651",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 5,
+   "others": [],
+   "entries": [
+    {
+     "t": "Copacabana, NSW — Residential",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Alcomie, TAS — Investment",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Stanley, TAS — Investment",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Yorkeys Knob, QLD — Investment",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Kingston, ACT — Investment",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Telstra",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "AIG",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "trusts",
+   "label": "Trusts",
+   "one": "trust",
+   "many": "trusts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Joint beneficiary — Partnership with spouse — Property investment",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "registeredDirectorshipsOfCompanies",
+   "label": "Company directorships",
+   "one": "directorship",
+   "many": "directorships",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "SMSF vehicle – not yet active — CBN Developments",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "partnerships",
+   "label": "Partnerships",
+   "one": "partnership",
+   "many": "partnerships",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Property investment — Partnership in our names — Financial partners",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "investments",
+   "label": "Investments",
+   "one": "investment",
+   "many": "investments",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Uni Super — Superannuation in managed fund",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 5,
+   "others": [],
+   "entries": [
+    {
+     "t": "NAB — Mortgage on residential property",
+     "who": null,
+     "src": "statement",
+     "removed": "2025-12-03"
+    },
+    {
+     "t": "NAB — Mortgages on investment properties x3",
+     "who": null,
+     "src": "statement",
+     "removed": "2025-12-03"
+    },
+    {
+     "t": "CBA — Mortgage on investment property",
+     "who": null,
+     "src": "statement",
+     "removed": "2025-12-03"
+    },
+    {
+     "t": "Westpac — Personal loan",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "NAB — Personal loan",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on residential property - Bankwest",
+     "who": null,
+     "src": "added",
+     "date": "2025-09-18",
+     "unsure": false
+    },
+    {
+     "t": "Mortgage on investment property - NAB",
+     "who": null,
+     "src": "added",
+     "date": "2025-09-18",
+     "unsure": false
+    },
+    {
+     "t": "Mortgage on investment properties (3) - Bankwest",
+     "who": null,
+     "src": "added",
+     "date": "2025-09-18",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Westpac, NAB, ANZ, CBA — Savings and investment accounts",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Life insurance",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Cars x2",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Motor vehicles (3)",
+     "who": null,
+     "src": "added",
+     "date": "2025-09-18",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Income from investment properties listed above",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Foxtel in electorate office",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Chairman’s Lounge, Virgin Beyond Lounge",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Crystal Standing Cross - gift from National Catholic Education Commission",
+     "who": null,
+     "src": "added",
+     "date": "2026-09-23",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 8,
+   "others": [],
+   "entries": [
+    {
+     "t": "2025 Press Gallery Midwinter Ball - ticket as guest of Westpac",
+     "who": null,
+     "src": "added",
+     "date": "2025-09-18",
+     "unsure": false
+    },
+    {
+     "t": "Sponsored Economy flight and accommodation sponsored by Inter-Parliamentary Alliance on China - Brussels summit 2025",
+     "who": null,
+     "src": "added",
+     "date": "2025-12-03",
+     "unsure": false
+    },
+    {
+     "t": "Ticket - National Press Club - Treasurer's Post-Budget Address - sponsored by Westpac",
+     "who": null,
+     "src": "added",
+     "date": "2026-05-12",
+     "unsure": false
+    },
+    {
+     "t": "Travel (economy airfare) and accomodation to participate in conference in United States April 2026 - Pyne and Partners",
+     "who": null,
+     "src": "added",
+     "date": "2026-05-13",
+     "unsure": false
+    },
+    {
+     "t": "John Curtin Research Centre dinner ticket - Australian Automotive Dealers Association",
+     "who": null,
+     "src": "added",
+     "date": "2026-05-13",
+     "unsure": false
+    },
+    {
+     "t": "2026 Press Gallery Midwinter Ball ticket - sponsored by Westpac",
+     "who": null,
+     "src": "added",
+     "date": "2026-07-13",
+     "unsure": false
+    },
+    {
+     "t": "National Press Club Lunch - Assistant Treasurer Daniel Mulino - ticket sponsored by Telstra",
+     "who": null,
+     "src": "added",
+     "date": "2026-09-23",
+     "unsure": false
+    },
+    {
+     "t": "Inter-Parliamentary Alliance on China - airfare (economy) and accommodation to attend annual conference, Netherlands",
+     "who": null,
+     "src": "added",
+     "date": "2026-11-16",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "officeHolderDonating",
+   "label": "Groups they hold office in or donate to",
+   "one": "group",
+   "many": "groups",
+   "count": 6,
+   "others": [],
+   "entries": [
+    {
+     "t": "Australian Labor Party",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Shop, Distributive and Allied Employees Association",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Lansdowne Club",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "St Patrick’s Day Organising (Sydney)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Lipstick Lunch, Campbelltown",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Moree Miyay Birray Youth Service",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  }
+ ]
+}

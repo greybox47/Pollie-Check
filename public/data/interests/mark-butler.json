@@ -1,0 +1,284 @@
+{
+ "name": "Mark Butler",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/HWK/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Grange, South Australia — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Grange, South Australia — Residential",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mortgage on residential property — Westpac",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on residential property — Westpac",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 1,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings accounts — Bank SA",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings accounts — ING, Beyond Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings accounts — Bank SA",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Superannuation account with Australian Super",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation accounts with Australian Super and PSS",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Self employed as a communications consultant, events MC.",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 8,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Subscription for Foxtel in electorate office",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Airport lounge memberships from Qantas and Virgin",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Airport lounge membership from Qantas and Virgin",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "FIFA - 2 x tickets Australia v France",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-14",
+     "unsure": false
+    },
+    {
+     "t": "Cricket Australia - 2 x tickets - Ashes Pink Test Day Three- Australia v England",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-13",
+     "unsure": false
+    },
+    {
+     "t": "Virgin Australia - Forever Gold Status membership",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-13",
+     "unsure": false
+    },
+    {
+     "t": "WOMADelaide - 2 x Guest weekend passes",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-12",
+     "unsure": false
+    },
+    {
+     "t": "The Australian - 2 x tickets for the Mid-Winter Ball Canberra",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-09",
+     "unsure": false
+    },
+    {
+     "t": "Fred Hollows Foundation - Indigenous Art piece",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-09",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "McGrath Foundation - 2 x tickets - Jane McGrath High Tea",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-13",
+     "unsure": false
+    },
+    {
+     "t": "Received a Qantas business class upgrade for personal flight 7 June 2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-16",
+     "unsure": false
+    },
+    {
+     "t": "Hosted as a guest on 12 November 2026 to a luncheon from the Don Dunstan Foundation.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-30",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "United Workers Union; Port Adelaide Football Club; RSL (Semaphore and Port Adelaide Sub- Branch); Progressive Left Unions and Sub-branches (PLUS); Australian Labor Party",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Seaside Tennis Club - patron\nWest Torrens Cricket Club - co- patron\nGrange Surf Life Saving Club - patron\nGlenelg Baseball Club - patron\nHenley and Grange Arts Society - patron\nNational Railway Museum - patron\nWestward Ho Golf Club - co-patron\nRosewater Bowling Club - co-patron",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-16",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "My partner is self employed as a communications consultant and events MC.",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "My partner has been appointed a Board Member of the Adelaide Festival of Arts.",
+     "who": "partner",
+     "src": "added",
+     "date": "2025-12-11",
+     "unsure": false,
+     "removed": "2026-01-13"
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

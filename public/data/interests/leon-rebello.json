@@ -1,0 +1,217 @@
+{
+ "name": "Leon Rebello",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/316547/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Griffith, ACT — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Burleigh Heads, QLD — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "registeredDirectorshipsOfCompanies",
+   "label": "Company directorships",
+   "one": "directorship",
+   "many": "directorships",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Multicultural Communities Council Gold Coast Ltd — MCCGC provides a wide range of services and activities aimed at supporting and empowering multicultural communities on the Gold Coast.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Mortgage on residential property — Beyond Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Savings — Commonwealth Bank of Australia",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — Beyond Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Superannuation - PSSAP",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-08",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Interest on savings",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "Membership - Virgin Beyond Program",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Membership - Qantas Chairman's Lounge",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Framed Gold Coast Titans jersey signed by players, received as a gift from The Lottery Office. Estimated value $1,000.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-27",
+     "unsure": false
+    },
+    {
+     "t": "Thrive Health Band wearable health monitoring device, gifted by Optihealth Group Holdings Pty Ltd, a Gold Coast-based health technology company. Estimated retail value of $589. Received 19 November 2026.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-19",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "1 x Ticket to Corporate Box at Gold Coast Titans Game (10 August 2025)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2025-09-29"
+    },
+    {
+     "t": "2 x Tickets to Corporate Box at Gold Coast Titans Game (23 August 2025)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Sponsored hospitality - 2x complimentary tickets to AFC Women's Asian Cup match",
+     "who": "self",
+     "src": "added",
+     "date": "2026-04-10",
+     "unsure": false
+    },
+    {
+     "t": "27 April 2026 to 3 May 2026,\nsponsored international travel,\naccommodation and meals for self\nfor a visit to Taiwan as part of a\nParliamentary delegation.\nProvider of the benefit was the\nTaiwan Economic & Cultural Office in\nAustralia.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-01",
+     "unsure": false
+    },
+    {
+     "t": "1–10 November 2026 – Return international airfares and conference accommodation sponsored by the Inter-Parliamentary Alliance on China (IPAC) to attend the 6th Annual IPAC Summit, held in The Hague, Netherlands, on 5–6 November 2026.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-16",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Member, Kirra Surf Life Saving Club\nMember, Rotary Club of Burleigh Heads\nPatron, Gold Coast District Orchid Society",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-24",
+     "unsure": false
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

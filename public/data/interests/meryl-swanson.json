@@ -1,0 +1,509 @@
+{
+ "name": "Meryl Swanson",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/264170/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 3,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "House Buchanan NSW — Residential (owned jointly with spouse)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Unit Kingston ACT — Residential (owned jointly with spouse)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "House and granny flat Kurri Kurri NSW — Investment (owned jointly with spouse)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Unit Nelson Bay NSW — Investment (owned jointly with spouse)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-09-21"
+    },
+    {
+     "t": "House Buchanan NSW — Residential (owned jointly with spouse)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Unit Kingston ACT — Residential (owned jointly with spouse)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "House and granny flat Kurri Kurri NSW — Investment (owned jointly with spouse)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Unit Nelson Bay NSW — Investment (owned jointly with spouse)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-09-21"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 5,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Swanridge Investments Pty Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Swanridge Super Pty Ltd Swanridge Superannuation Fund (SMSF)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Harvey Norman Holdings Ltd, Lynas Corporation Ltd, National Australia Bank Ltd, NIB Holdings Ltd held indirectly via SMSF",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Swanridge Investments Pty Ltd Swanridge Group Pty Ltd - investment and trustee of Swanridge Family Trust",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Commonwealth Bank Shares",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Swanridge Investments Pty Ltd",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Swanridge Super Pty Ltd Swanridge Superannuation Fund (SMSF)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Harvey Norman Holdings Ltd, Lynas Corporation Ltd, National Australia Bank Ltd, NIB Holdings Ltd held indirectly via SMSF",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Swanridge Investments Pty Ltd Swanridge Group Pty Ltd - investment and trustee of Swanridge Family Trust",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Commonwealth Bank Shares",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Not appliocable",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "trusts",
+   "label": "Trusts",
+   "one": "trust",
+   "many": "trusts",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Swanridge Family Trust — Investment/operates business providing agistment and fencing services.\nUnit holder of operating trust — Principal beneficiary (jointly with spouse)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Swanridge Family Trust — investment/operates business providing agistment and fencing services. — Principal beneficiary (jointly with spouse)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "registeredDirectorshipsOfCompanies",
+   "label": "Company directorships",
+   "one": "directorship",
+   "many": "directorships",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Director of Swanridge Super Pty Ltd. — Self Managed Superannuation Fund",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Director of Swanridge Super Pty Ltd. — Self Managed Superannuation Fund",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Swanridge Investments — Small Business.",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Home loan (jointly with spouse) — The Mutual",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Investment property loan (jointly with spouse) — The Mutual",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Home loan (jointly with spouse) — The Mutual",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Investment property loan (jointly with spouse) — The Mutual",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 3,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Investment account (via SMSF jointly with spouse) — Macquarie Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings account (jointly with spouse) — Commonwealth Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings account (jointly with spouse) — The Mutual",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Investment account (via SMSF jointly with spouse) — Macquarie Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings account (jointly with spouse) — Commonwealth Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings account (jointly with spouse) — The Mutual",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Business Account (via Swanridge Investments Pty Ltd) — National Australia Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Credit Card (via Swanridge Investments Pty Ltd) — National Australia Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Perpetual Managed Funds - By Property Securities, Fidelity Australia Equity, Lazards Global List infrastructure, MFS Global Equity, OnePath Diversified Fixed Interest (via SMSF jointly held with spouse)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Perpetual Managed Funds - By Property Securities, Fidelity Australia Equity, Lazards Global List infrastructure, MFS Global Equity, OnePath Diversified Fixed Interest (via SMSF jointly held with spouse)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Life insurance policy held via SMSF",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Tractor held in Swanridge Family Trust",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Income from investments as set out above",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Income from investments as set out above",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Income from operating trust as set out above",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Foo Fighters concert tickets, valued at $518 from Newcastle Airport on 12/11/2026.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-30",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "QANTAS Chairmans Lounge Membership (covers spouse)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Australia The Club Membership (covers spouse)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 14,
+   "others": [],
+   "entries": [
+    {
+     "t": "Tomaree Business Chamber Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-09-21"
+    },
+    {
+     "t": "Cessnock Performing Arts Centre Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Womens Network Hunter Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Richmond Vale Rail Trail Inc Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Kurri Golf Club Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Raymond Terrace & District Historical Society Patron",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Maitland Repertory Theatre Patron",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "National Service & Combined Forces Association of Australia Inc",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Maitland Branch - Patron",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Newcastle Golf Club - Honorary membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Patron of Maitland and District Cricket Umpire' and Scorers' Association",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Incorporated",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member of Maitland Regional Art Gallery",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Patron - Maitland Musical Society Inc.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Patron of Maitland High School P&C Association\nPatron of Nelson Bay Croquet Club\nEmily's List Australia Member\nCoalfields Local History Association Member",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-21",
+     "unsure": false
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

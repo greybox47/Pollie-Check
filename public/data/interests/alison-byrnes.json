@@ -1,0 +1,464 @@
+{
+ "name": "Alison Byrnes",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/299145/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 3,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Wollongong NSW — Principal place of residence (joint owner)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Bulli NSW — Joint owner for administrative purposes (no income derived)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-08-11"
+    },
+    {
+     "t": "Sydney NSW — Secondary place of residence (joint owner)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Unanderra NSW — Storage unit (joint owned)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Wollongong NSW — Principal place of residence (joint owned)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Bulli NSW — Joint owner for administrative purposes (no income derived)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-08-11"
+    },
+    {
+     "t": "Sydney NSW — Secondary place of residence (joint owned)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Unanderra NSW — Storage unit (joint owned)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mortgage on principal place of residence — Bank West",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on secondary place of residence — Bank West",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on principal place of residence — Bank West",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on secondary place of residence — Bank West",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Motor vehicle lease — Maxxia",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Transaction Account (x2) — Bank West",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Transaction Account — ANZ",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Transaction Account (x2) — Bank West",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Transaction Account — CBA",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Transaction Account — ING",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Transaction account with Macquarie Bank",
+     "who": "partner",
+     "src": "added",
+     "date": "2025-08-18",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Australian Super",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Public Sector Superannuation Scheme",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Super",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Public Sector Superannuation Scheme",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Income from employment as Member of NSW Parliament and NSW Government Minister for Planning and Public Spaces",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 10,
+   "others": [],
+   "entries": [
+    {
+     "t": "Membership of Qantas Chairman's Lounge from Qantas",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Membership of Virgin Beyond Membership from Virgin",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "2 x courtside tickets to the Illawarra Hawks on 4 December 2025 from Tiny Tins.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-11",
+     "unsure": false
+    },
+    {
+     "t": "1 x ticket to the ARIA Awards 2025 from ARIA.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-11",
+     "unsure": false
+    },
+    {
+     "t": "1x tickets - UFC 325 - Alexander Volkanovski v Diego Lopes corporate hospitality - Destination NSW - value unknown",
+     "who": "self",
+     "src": "added",
+     "date": "2026-02-09",
+     "unsure": false
+    },
+    {
+     "t": "1 Ticket (3 days) - Suncorp - Australian Grand Prix 2026 Entry and Hospitality ticket (please note that costs for travel and accommodation were met personally)",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-23",
+     "unsure": false
+    },
+    {
+     "t": "1 ticket -ANZAC Day Cup - Dragons Vs Roosters game hospitality- NSW\nPorts",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-17",
+     "unsure": false
+    },
+    {
+     "t": "1 ticket - Boots and Ballgowns event -Tiny Tins",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-17",
+     "unsure": false
+    },
+    {
+     "t": "1 ticket - Rodeo 4 Life event and Bull Bar hospitality-Tiny Tins",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-17",
+     "unsure": false
+    },
+    {
+     "t": "1 ticket - Dragons Vs Raiders game corporate hospitality - Birketu Limited",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-11",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 8,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "ALP (NSW Branch)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "United Services Union",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Health Services Union",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Bellambi Surf Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Port Kembla Chamber of Commerce",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Wests Illawarra Leagues Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Beyond",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Chairman's Lounge (Qantas)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Bellambi Surf Club",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "United Services Union",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Health Services Union",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "ALP (NSW Branch)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Wests Illawarra Leagues Club",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Wollongong City Diggers Club",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Illawarra Yacht Club",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Qantas Frequent Flyers",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Velocity Frequent Flyer",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Affiliate member of RSL NSW",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Men of League Foundation",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Membership of Qantas Chairman's Lounge from Qantas",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Steelers Club Membership",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Red V Supporter Membership",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Spouse of NSW Member of Parliament and NSW Minister for Planning and Public Spaces",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member of NSW Parliament and NSW Minister for Planning and Public Spaces",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

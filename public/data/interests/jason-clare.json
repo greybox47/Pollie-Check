@@ -1,0 +1,1407 @@
+{
+ "name": "Jason Clare",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/HWL/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Padstow Heights, NSW — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Milton, NSW — Holiday and Investment (50% ownership - split with spouse)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Milton, NSW — Holiday and Investment (50% ownership - split with spouse)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "Australian Institute for Teaching and School Leadership (Corporate Commonwealth Entity; Sole Shareholder)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Education Services Australia (Corporate Commonwealth Entity; Joint Shareholder with State and Territory Education Ministers)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Curriculum, Assessment and Reporting Authority (Corporate Commonwealth Entity; Joint Shareholder with State and Territory Education Ministers)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Education Research Organisation (Corporate Commonwealth Entity; Joint Shareholder with State and Territory Education Ministers)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mortgage on holiday/investment property — Westpac",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on holiday/investment property — Westpac",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 3,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings — Westpac",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Chequing (electorate allowance) — Westpac",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings (joint account) — Westpac",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — ING",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — Commonwealth Bank of Australia",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings (joint account) — Westpac",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Car",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "CBUS Superannuation",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-08",
+     "unsure": false
+    },
+    {
+     "t": "Ethical Super",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-01-08",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Rent from investment property",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rent from investment property",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Income from Employment",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 151,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Qantas Chairman's Lounge Membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Velocity Lounge Membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Foxtel subscription for electorate office from Australian Subscription Television and Radio Association",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Velocity Lounge Membership",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Qantas Chairman's Lounge Membership",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Sydney Royal Easter Show tickets from the Royal Agricultural Society of NSW – received on 19 April 2025 – valued at $178",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-06",
+     "unsure": false
+    },
+    {
+     "t": "Two pens from the National Growth Area Alliance – received on 28 April 2025 – valued at $10",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-06",
+     "unsure": false
+    },
+    {
+     "t": "Sweets from the Australians for Syria Association – received on 1 May 2025 – valued at $50",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-06",
+     "unsure": false
+    },
+    {
+     "t": "Flowers from Gallipoli Home - received on 20 May 2025 – valued at $50",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-06",
+     "unsure": false
+    },
+    {
+     "t": "Ornament and chocolates from Human Appeal - received on 29 May 2025 – valued at $100",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-06",
+     "unsure": false
+    },
+    {
+     "t": "Card game and tea towel from Sound Slam – received on 2 June 2025 – valued at $50",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-06",
+     "unsure": false
+    },
+    {
+     "t": "Book from Black Inc – received on 4 June 2025 – valued at $35",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-06",
+     "unsure": false
+    },
+    {
+     "t": "Book from Islamic Museum of Australia - received on 6 June 2025 – valued at $20",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-06",
+     "unsure": false
+    },
+    {
+     "t": "Beanie from Bankstown RSL – received on 10 June 2025 – valued at $10",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-06",
+     "unsure": false
+    },
+    {
+     "t": "Book from Monash University Publishing – received on 13 June 2025 – valued at $20",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-06",
+     "unsure": false
+    },
+    {
+     "t": "Badge from National Police Legacy Day – received on 17 June 2025 – valued at $10",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-06",
+     "unsure": false
+    },
+    {
+     "t": "Traditional Nepalese ornaments and scarves from Auburn Nepalese Community – received on 18 June 2025 – valued at $50",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-06",
+     "unsure": false
+    },
+    {
+     "t": "Book from George Petrou OAM – received on 7 July 2025 – valued at $85",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-06",
+     "unsure": false
+    },
+    {
+     "t": "Tote bag containing jellybeans, coffee mug, notepad, pens, mini first aid kit, hand sanitizer from The Pharmacy Guild of Australia – received on 21 July 2025 – valued at $70",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-06",
+     "unsure": false
+    },
+    {
+     "t": "Coffee mug and tea from Embassy of Israel in Australia – received on 21 July 2025 – valued at $20",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-06",
+     "unsure": false
+    },
+    {
+     "t": "Book from Ian Hunter – received on 23 July 2025 – valued at $35",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-06",
+     "unsure": false
+    },
+    {
+     "t": "Composition of Parliament poster from The Pharmacy Guild of Australia – received on 23 July 2025 – valued at $10",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-06",
+     "unsure": false
+    },
+    {
+     "t": "Travel mug, notebook and pen from MTC FutureReady – received on 24 July 2025 – valued at $30",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-06",
+     "unsure": false
+    },
+    {
+     "t": "Lunchbox, stress ball from the Heart Foundation - received on 31 July 2025 - valued at $20",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-06",
+     "unsure": false
+    },
+    {
+     "t": "Original artwork and chocolates from Lansvale Public School - received on 6 August 2025 - valued at $50",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-06",
+     "unsure": false
+    },
+    {
+     "t": "Bottle of alcohol from Embassy of Japan - received on 4 August 2025 - valued at $190",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-06",
+     "unsure": false
+    },
+    {
+     "t": "Tote bag containing book, two compendiums, pen, mug, water bottle, cufflinks, mug, key ring, charging cord and cap from Batchelor Institute – received on 14 August 2025 – valued at $150",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-10",
+     "unsure": false
+    },
+    {
+     "t": "Book from B. McKinnon – received on 25 August 2025 – valued at $25",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-10",
+     "unsure": false
+    },
+    {
+     "t": "Commemorative Crystal Trophy from University Study Hub in Mt Druitt - received on 14 August 2025 - valued at $85",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-10",
+     "unsure": false
+    },
+    {
+     "t": "Early Learning STEM Australia resource pack from University of Canberra - received on 1\nSeptember 2025 - valued at $110",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-10",
+     "unsure": false
+    },
+    {
+     "t": "Wooden ornament from the Hindu Council of Australia - received on 10 September 2025 - valued at $50",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-24",
+     "unsure": false
+    },
+    {
+     "t": "Tie from the University of NSW - received on 24 September 2025 - valued at $55",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-24",
+     "unsure": false
+    },
+    {
+     "t": "AFL Premiership Cup Pin from the Ladder Project Foundation - received on 1 October 2025 - valued at $10",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-31",
+     "unsure": false
+    },
+    {
+     "t": "Tray of fruit and calico bag from the Australian Fresh Produce Alliance - received on 27 October 2025 - valued at $30",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-31",
+     "unsure": false
+    },
+    {
+     "t": "School tote bag, mug, notebook, pen and chocolates from St Joseph the Worker Catholic Primary School (Auburn South) - received on 24 October 2025 - valued at $40",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-31",
+     "unsure": false
+    },
+    {
+     "t": "Book '50 Years Fifty Stories\" from the University of Newcastle - received on 3 November 2025 - valued at $20",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-07",
+     "unsure": false
+    },
+    {
+     "t": "Book 'Gough Whitlam - The Vista of the New' from Troy Bramston and Harper Collins Publishers - received on 3 November 2025 - valued at $55",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-07",
+     "unsure": false
+    },
+    {
+     "t": "Commemorative glass trophy from Australian Islamic Cultural Centre (Auburn) - received on 24 October 2025 - valued at $50",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-07",
+     "unsure": false
+    },
+    {
+     "t": "Two books from Rebecca Birch - received on 5 November 2025 - valued at $88",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-07",
+     "unsure": false
+    },
+    {
+     "t": "Two books from Ian Findley - received on 6 November 2025 - valued at $80",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-07",
+     "unsure": false
+    },
+    {
+     "t": "Book from Prof George Williams - received on 4 November 2025 - valued at $20",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-07",
+     "unsure": false
+    },
+    {
+     "t": "Book from Beth Graham - received on 7 November 2025 - valued at $25",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-07",
+     "unsure": false
+    },
+    {
+     "t": "Book from Curtin University - received on Tuesday 11 November 2025 - valued at $45",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-17",
+     "unsure": false
+    },
+    {
+     "t": "School tote bag, lanyard, keyrings, notepad and toy koala from Shailer Park State High School - received on 13 November 2025 - valued at $30",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-17",
+     "unsure": false
+    },
+    {
+     "t": "Book from the Copyright Agency - received on 17 November 2025 - valued at $35",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-28",
+     "unsure": false
+    },
+    {
+     "t": "Eight STEM books from H.Solyom - received on 17 November 2025 - valued at $48",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-28",
+     "unsure": false
+    },
+    {
+     "t": "Tray of sweets from Canterbury- Bankstown Chamber of Commerce - received on 21 November 2025 - valued at $90",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-28",
+     "unsure": false
+    },
+    {
+     "t": "Desk calendar and jelly beans from The Pharmacy Guild of Australia - received on 24 November 2025 - valued at $20",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-28",
+     "unsure": false
+    },
+    {
+     "t": "Cake from the Woolworths Group - received on 24 November 2025 - valued at $25",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-28",
+     "unsure": false
+    },
+    {
+     "t": "Braille office sign from Braille House – received on 17 November 2025 – valued at $20",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-28",
+     "unsure": false
+    },
+    {
+     "t": "Wall calendar from Embassy of Japan – received on 25 November 2025",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-28",
+     "unsure": false
+    },
+    {
+     "t": "Plum Pudding from Croplife - received on 25 November 2025 – valued at $50",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-28",
+     "unsure": false
+    },
+    {
+     "t": "Christmas ornament from AFPA – received on 26 November 2025 - valued at $5",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-28",
+     "unsure": false
+    },
+    {
+     "t": "Four tickets to the School Spectacular Concert from NSW Department of Education - received on 29 November 2025 - valued at $145",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-05",
+     "unsure": false
+    },
+    {
+     "t": "Small handmade wooden ornament from Professor Shahin AO - received on 11 December 2025",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-22",
+     "unsure": false
+    },
+    {
+     "t": "Ruled notebook from Bespoke Approach - received on 12 December 2025 - valued at $45",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-22",
+     "unsure": false
+    },
+    {
+     "t": "Desk diary from the Australasian Institute of Policing - received on 18 December 2025 - valued at $40",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-22",
+     "unsure": false
+    },
+    {
+     "t": "Book from Australian Catholic Bishops General Secretariat - received on 18 December 2025 - valued at $14",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-22",
+     "unsure": false
+    },
+    {
+     "t": "Personalised scarf from Indian Government - received on 8 December 2025",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-22",
+     "unsure": false
+    },
+    {
+     "t": "Conference bag, calendar, pen, notebook and copy of Indian Constitution from Indian Government - received on 8 December 2025 - surrendered (Australian High Commission in India)",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-22",
+     "unsure": false
+    },
+    {
+     "t": "Pashmina scarf and Jaipur watch from Minister Pradhan - received on 8 December 2025 - surrendered (Australian High Commission in India)",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-22",
+     "unsure": false
+    },
+    {
+     "t": "Artwork from RMIT student (South Saigon campus) - received on 10 December 2025",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-22",
+     "unsure": false
+    },
+    {
+     "t": "Commemorative plaque and painting made of rice from Western Sydney University and University of Economics Ho Chi Minh City - received on 10 December 2025 - surrendered (Australian Embassy in Vietnam)",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-22",
+     "unsure": false
+    },
+    {
+     "t": "Framed embroidery of Hanoi from Vietnam Education Minister - received on 11 December 2025 - surrendered (Australian Embassy in Vietnam)",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-22",
+     "unsure": false
+    },
+    {
+     "t": "Tote bag, umbrella, desk calendar, pen and student artwork from Hanoi Adelaide School - received on 11 December 2025 - surrendered (Australian Embassy in Vietnam)",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-22",
+     "unsure": false
+    },
+    {
+     "t": "Book by David Maywald - received on 4 February 2026 - valued at $32",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-03",
+     "unsure": false
+    },
+    {
+     "t": "Book by Naba Alfayadh - received on 27 January 2026 - valued at $20",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-03",
+     "unsure": false
+    },
+    {
+     "t": "Wooden reed diffuser and candle from Antonine College - received on 19 February 2026 - valued at $20",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-03",
+     "unsure": false
+    },
+    {
+     "t": "Tray of sweets from Holy Saviour School, Greenacre - received 24 February 2026 - valued at $40",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-03",
+     "unsure": false
+    },
+    {
+     "t": "Four Healthy Harold soft toys from Life Ed Australia - received on 24 February 2026 - valued at $39",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-16",
+     "unsure": false
+    },
+    {
+     "t": "Candle and student artwork from Bright Gems Childcare - received on 24 February 2026 - valued at $25",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-16",
+     "unsure": false
+    },
+    {
+     "t": "Tray of sweets from the Lebanese Muslim Association - received on 11 March 2026 - valued at $50",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-16",
+     "unsure": false
+    },
+    {
+     "t": "Book from NextSense School - received on 13 March 2026 - valued at $50",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-16",
+     "unsure": false
+    },
+    {
+     "t": "Pair of socks from MATES Australia - received on 20 March 2026 - valued at $13",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-27",
+     "unsure": false
+    },
+    {
+     "t": "Book from Minerals Council of Australia - received on 23 March 2026 - valued at $20",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-27",
+     "unsure": false
+    },
+    {
+     "t": "Book from C.Ball - received on 23 March 2026 - valued at $14",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-27",
+     "unsure": false
+    },
+    {
+     "t": "Book from T.Payne - received on 23 March 2026 - Valued at $20",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-27",
+     "unsure": false
+    },
+    {
+     "t": "Book from Eating Disorders Families Australia - received on 27 March 2026 - valued at $30",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-27",
+     "unsure": false
+    },
+    {
+     "t": "Chocolates from Christian Schools Australia - received on 27 March 2026 - valued at $15",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-27",
+     "unsure": false
+    },
+    {
+     "t": "Matchbox truck from Minerals Council of Australia - received on Tuesday 31 March 2026 - valued at $10",
+     "who": "self",
+     "src": "added",
+     "date": "2026-04-02",
+     "unsure": false
+    },
+    {
+     "t": "Book from Story Factory - received on Wednesday 1 April 2026 - valued at $15",
+     "who": "self",
+     "src": "added",
+     "date": "2026-04-02",
+     "unsure": false
+    },
+    {
+     "t": "Book from D. Paris - received on 15 April 2026 - valued at $27",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-05",
+     "unsure": false
+    },
+    {
+     "t": "Decorative brass tray from Dr K Martin - received on 24 April 2026 - valued at $50.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-05",
+     "unsure": false
+    },
+    {
+     "t": "Chocolates, traditional sweets, cocoa and coffee mugs from Al Faisal College (Auburn) - received on 6 May 2026 - valued at $100",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-21",
+     "unsure": false
+    },
+    {
+     "t": "Book from G.Masters - received on 8 May 2026 - valued at $35",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-21",
+     "unsure": false
+    },
+    {
+     "t": "Deck of playing cards from Infrastructure Partnerships Australia - received on 11 May 2026 - valued at $5",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-21",
+     "unsure": false
+    },
+    {
+     "t": "Scarf from Australian Made Week - received on 14 May 2026 - valued at $20",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-21",
+     "unsure": false
+    },
+    {
+     "t": "Two books from Dr Niraj Lal - received on 19 May 2026 - valued at $40",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-21",
+     "unsure": false
+    },
+    {
+     "t": "Book from C.Ball - received on 20 May 2026 - valued at $35",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-21",
+     "unsure": false
+    },
+    {
+     "t": "Book from the University of Tasmania - received on 29 May 2026 - valued at $20",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-18",
+     "unsure": false
+    },
+    {
+     "t": "Scarf from the Top Blokes Foundation - received on 1 June 2026 - valued at $15",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-18",
+     "unsure": false
+    },
+    {
+     "t": "Two notebooks from The Smith Family 'Growing Careers Project' - received on 16 June 2026 - valued at $20",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-18",
+     "unsure": false
+    },
+    {
+     "t": "Coffee mug and pen from Miller Technology High School - received on 16 June 2026 - valued at $30",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-18",
+     "unsure": false
+    },
+    {
+     "t": "Book from Australia Institute Press - received on 22 June 2026 - valued at $20",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-02",
+     "unsure": false
+    },
+    {
+     "t": "Cupcake and pin from MND Australia - received on 22 June 2026 - valued at $20",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-02",
+     "unsure": false
+    },
+    {
+     "t": "Book from Kath Stewart - received on 23 June 2026 - valued at $30",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-02",
+     "unsure": false
+    },
+    {
+     "t": "Book from Catholic Archbishop of Melbourne - received on 26 June 2026 - valued at $20",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-02",
+     "unsure": false
+    },
+    {
+     "t": "Book from Brad Gaynor - received on 1 July 2026 - valued at $40",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-02",
+     "unsure": false
+    },
+    {
+     "t": "Book from the Institute of Public Affairs - received on 8 July 2026 - valued at $30",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-14",
+     "unsure": false
+    },
+    {
+     "t": "Book from Stephen Byron - received on 1 July 2026 - valued at $20",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-14",
+     "unsure": false
+    },
+    {
+     "t": "Tray of mangoes from the High Commission for Pakistan in Canberra - received on 14 July 2026 - valued at $55",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-14",
+     "unsure": false
+    },
+    {
+     "t": "Hoodie from the University of New South Wales - received on 13 July 2026 - valued at $80",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-16",
+     "unsure": false
+    },
+    {
+     "t": "Book from the National Museum of Australia - received on 15 July 2026 - valued at $20",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-16",
+     "unsure": false
+    },
+    {
+     "t": "Travel mug, note book, pen and power bank from the University of Notre Dame - received on 21 July 2026 - valued at $100",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-21",
+     "unsure": false
+    },
+    {
+     "t": "Handball from St Patrick's Catholic Primary School, Mortlake- received on 27 July 2026 - valued at $5",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-30",
+     "unsure": false
+    },
+    {
+     "t": "Glass plaque, pen and biscuits from Salamah College, Chester Hill - received on 30 July 2026 - valued at $70",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-30",
+     "unsure": false
+    },
+    {
+     "t": "Book from Dr Anna Boucher - received on 6 August 2026 - valued at $60",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-07",
+     "unsure": false
+    },
+    {
+     "t": "Commemorative framed replica of Vietnamese bronze drum from the Vietnam Ministry of Education and Training - received on 11 August 2026 - surrendered.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-17",
+     "unsure": false
+    },
+    {
+     "t": "Water bottle and pen from the University of Sydney - received on 17 August 2026 - valued at $35",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-17",
+     "unsure": false
+    },
+    {
+     "t": "Book and jar of honey from the Australasian Union of Jewish Students - received on 17 August 2026 - valued at $40",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-17",
+     "unsure": false
+    },
+    {
+     "t": "Original framed student artwork from Merrylands East Public School - received on 7 August 2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-21",
+     "unsure": false
+    },
+    {
+     "t": "Original student artwork from Youth Off The Streets - received on 18 August 2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-21",
+     "unsure": false
+    },
+    {
+     "t": "Tote bag, water bottle, apron, fridge planner and cap from Outback Global Australia - received on 18 August 2026 - valued at $50",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-21",
+     "unsure": false
+    },
+    {
+     "t": "Book from D. Maywald - received on 18 August 2026 - valued at $54",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-21",
+     "unsure": false
+    },
+    {
+     "t": "Tote bag, tie, umbrella, pens, mints from Pharmaceutical Society of Australia - received on 18 August 2026 - valued at $50",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-21",
+     "unsure": false
+    },
+    {
+     "t": "T-shirt and stickers from the National Indigenous Youth Education Coalition (NIYEC) - received on 19 August 2026 - valued at $30",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-21",
+     "unsure": false
+    },
+    {
+     "t": "Book from Tim McDonald - received on 20 August 2026 - valued at $70",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-21",
+     "unsure": false
+    },
+    {
+     "t": "Book from M.Dent - received on 28 August 2026 - valued at $35",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-07",
+     "unsure": false
+    },
+    {
+     "t": "Tie, earrings and flag from Mates Australia \"Fly the Flag Week\" for suicide prevention - received on 2 September 2026 - valued at $40",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-07",
+     "unsure": false
+    },
+    {
+     "t": "Book from Cooperative Research Australia and the Rozetta Institute - received on 4 September 2026 - valued at $20",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-07",
+     "unsure": false
+    },
+    {
+     "t": "Two books from The Australia Institute - received on 4 September 2026 - valued at $40",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-07",
+     "unsure": false
+    },
+    {
+     "t": "Three cookies from The Parenthood - received on 8 September 2026 - valued at $15",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-17",
+     "unsure": false
+    },
+    {
+     "t": "Book from H. Coates - received on 9 September 2026 - valued at $68",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-17",
+     "unsure": false
+    },
+    {
+     "t": "Tray of fruit and calico bag from the Australian Fresh Produce Alliance - received on 14 September 2026 - valued at $30",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-17",
+     "unsure": false
+    },
+    {
+     "t": "Collection of books from David Maywald - received on 15 September 2026 - valued at $350",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-17",
+     "unsure": false
+    },
+    {
+     "t": "Book from Southern Cross University - received on 15 September 2026 - valued at $208",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-17",
+     "unsure": false
+    },
+    {
+     "t": "Glass cross ornament from Scott Ryan and the National Catholic Education Commission - received on 16 September 2026 - valued at $150",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-17",
+     "unsure": false
+    },
+    {
+     "t": "Five books from M.J. Lowry - received on 28 September 2026 - valued at $135",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-16",
+     "unsure": false
+    },
+    {
+     "t": "AFL Premiership Pin from Ladder Project Foundation - received on 25 September 2026 - valued at $10",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-16",
+     "unsure": false
+    },
+    {
+     "t": "Book from Monash University Publishing - received on 9 October 2026 - valued at $19",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-16",
+     "unsure": false
+    },
+    {
+     "t": "Braille sign from Braille House - received on 16 October 2026 - valued at $20",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-16",
+     "unsure": false
+    },
+    {
+     "t": "Pin from PanKind Foundation for World Pancreatic Cancer Day - received on 3 November 2026 - valued at $10",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-04",
+     "unsure": false
+    },
+    {
+     "t": "Trucker cap and four books from Find Ya Feet - received on 3 November 2026 - valued at $130",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-04",
+     "unsure": false
+    },
+    {
+     "t": "Two pins for Remembrance Day from Cumberland RSL sub-Branch - received on 3 November 2026 - valued at $4",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-04",
+     "unsure": false
+    },
+    {
+     "t": "Book from S. Corben - received on 5 November 2026 - valued at $25",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-12",
+     "unsure": false
+    },
+    {
+     "t": "Ticket from Sydney Theatre Company - received on 10 November 2026 - valued at $199",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-12",
+     "unsure": false
+    },
+    {
+     "t": "Book, drink bottle, pen, letter opener and ruler from Copperfield College - received on 12 November 2026 - valued at $40",
+     "who": "self",
+     "src": "added",
+     "date": "2026-12-01",
+     "unsure": false
+    },
+    {
+     "t": "Coffee mug from Ipswich State High School - received on Wednesday 18 November 2026 - valued at $15",
+     "who": "self",
+     "src": "added",
+     "date": "2026-12-01",
+     "unsure": false
+    },
+    {
+     "t": "Book from UNICEF Australia - received on 19 November 2026 - valued at $20",
+     "who": "self",
+     "src": "added",
+     "date": "2026-12-01",
+     "unsure": false
+    },
+    {
+     "t": "Book from J. Johnston - received on 20 November 2026 - valued at $32",
+     "who": "self",
+     "src": "added",
+     "date": "2026-12-01",
+     "unsure": false
+    },
+    {
+     "t": "Wall calendar from the Ambassador of Japan to Australia - received on 23 November 2026.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-12-01",
+     "unsure": false
+    },
+    {
+     "t": "Keep cup and t-shirt from Dads Group - received on 23 November 2026 – valued at $50",
+     "who": "self",
+     "src": "added",
+     "date": "2026-12-01",
+     "unsure": false
+    },
+    {
+     "t": "Christmas pudding from Croplife Australia – received on 23 November 2026 – valued at $50",
+     "who": "self",
+     "src": "added",
+     "date": "2026-12-01",
+     "unsure": false
+    },
+    {
+     "t": "Badge from Breakthrough T1D - received on 24 November 2026 - valued at $10",
+     "who": "self",
+     "src": "added",
+     "date": "2026-12-01",
+     "unsure": false
+    },
+    {
+     "t": "Three buckets hats from Melanoma Skin Cancer Advocacy Network- received on 24 November 2026 - valued at $90",
+     "who": "self",
+     "src": "added",
+     "date": "2026-12-01",
+     "unsure": false
+    },
+    {
+     "t": "Two cookies from Parliamentary Friends of infrastructure - received on 24 November 2026 - valued at $10",
+     "who": "self",
+     "src": "added",
+     "date": "2026-12-01",
+     "unsure": false
+    },
+    {
+     "t": "Tie and pin from White Ribbon Australia - received on 25 November 2026 - valued at $35",
+     "who": "self",
+     "src": "added",
+     "date": "2026-12-01",
+     "unsure": false
+    },
+    {
+     "t": "Two Little Sid Seagull soft toys, sunscreen, lip balm and sunglasses from the Cancer Council - received on 26 November 2026 - valued at $120",
+     "who": "self",
+     "src": "added",
+     "date": "2026-12-01",
+     "unsure": false
+    },
+    {
+     "t": "Activity book from Driver Development International - received on 26 November 2026 - valued at $20",
+     "who": "self",
+     "src": "added",
+     "date": "2026-12-01",
+     "unsure": false
+    },
+    {
+     "t": "Breakfast cereal from National School Chaplaincy Association - received on 25 November 2026 - valued at $10",
+     "who": "self",
+     "src": "added",
+     "date": "2026-12-01",
+     "unsure": false
+    },
+    {
+     "t": "Pen from Kateb Hazara Association - received on 26 November 2026 - valued at $20",
+     "who": "self",
+     "src": "added",
+     "date": "2026-12-01",
+     "unsure": false
+    },
+    {
+     "t": "Sunscreen, thongs and cooler bag from the Pharmacy Guild - received on 26 November 2026 - valued at $30",
+     "who": "self",
+     "src": "added",
+     "date": "2026-12-01",
+     "unsure": false
+    },
+    {
+     "t": "Four tickets to the Schools Spectacular Concert from the NSW Department of Education -received on 28 November 2026 - valued at $210.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-12-01",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Press Gallery Midwinter Ball ticket courtesy of Sky – received on 27 August 2025 – valued at $185",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-10",
+     "unsure": false
+    },
+    {
+     "t": "Two concert tickets from Destination NSW - received on 15 November 2025 - valued at $600",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-17",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 10,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Patron, Care Leavers Australasia Network (CLAN)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Honorary Member, South Metropolitan Regional Scouts Council",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Patron, Bankstown District Sports Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Patron, Bankstown RSL",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Patron, Berala Carramar Hardcourt Tennis Association",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Patron, Canterbury Bankstown Chamber of Commerce",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Patron, Bankstown District Amateur Football Association (BDAFA)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member, Australian Labor Party (NSW Branch)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member, Australian Workers Union",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Patron, Outloud Inc",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Chair, Multicultural Leadership Initiative",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Employed by OzHarvest as part of the leadership team (CEO of OzHarvest ventures, and founder of VietHarvest)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

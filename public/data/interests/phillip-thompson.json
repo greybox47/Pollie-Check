@@ -1,0 +1,193 @@
+{
+ "name": "Phillip Thompson",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/281826/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Townsville QLD — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-10-15"
+    },
+    {
+     "t": "Cairns QLD — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Your Property Investor",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "trusts",
+   "label": "Trusts",
+   "one": "trust",
+   "many": "trusts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "A&E Investments Trust — Share investment — Family Trust",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Thompson Family Trust — Family (as trustee)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Mortgage — NAB",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-10-15"
+    },
+    {
+     "t": "Mortgage — NAB",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Car — Defence Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Savings — NAB",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — Defence Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Comcare",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Wounded In Combat Class A Defence Pension",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Foxtel in EO office",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-02",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Qantas Chairman's lounge\nVirgin Beyond lounge",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-02",
+     "unsure": false
+    },
+    {
+     "t": "Patron of Jubilee Bowls Club",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-15",
+     "unsure": false
+    },
+    {
+     "t": "Patron of Spartans Rugby Club",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-15",
+     "unsure": false
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

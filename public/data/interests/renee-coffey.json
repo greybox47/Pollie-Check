@@ -1,0 +1,631 @@
+{
+ "name": "Renee Coffey",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/312323/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "House - Brisbane — residential (with spouse)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "House – Brisbane — formerly residential, now investment",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2025-12-05"
+    },
+    {
+     "t": "House - Brisbane — residential (with spouse, as above)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Townhouse - Brisbane — formerly residential, now investment",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Unit - Melbourne — investment",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Apartment - Canberra, secondary residence (with spouse)",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-05",
+     "unsure": false
+    },
+    {
+     "t": "Apartment - Canberra, secondary residence (with spouse)",
+     "who": "partner",
+     "src": "added",
+     "date": "2025-12-05",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Future Generation Australia Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2025-10-09"
+    },
+    {
+     "t": "Jason McKenzie Holdings Pty Ltd",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Vanguard Ethically Conscious Australian Shares ETF",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-30",
+     "unsure": false,
+     "removed": "2026-02-26"
+    },
+    {
+     "t": "Vanguard Ethically Conscious International Shares Index ETF",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-30",
+     "unsure": false,
+     "removed": "2026-02-26"
+    }
+   ]
+  },
+  {
+   "key": "registeredDirectorshipsOfCompanies",
+   "label": "Company directorships",
+   "one": "directorship",
+   "many": "directorships",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Administrative Committee – Queensland Labor — Queensland branch of the Australian Labor Party",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Katanya Ventures Limited (UK) — application development",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Jason McKenzie Holdings Pty Ltd — holdings company",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "partnerships",
+   "label": "Partnerships",
+   "one": "partnership",
+   "many": "partnerships",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "M GALLIERS & B LEVY & J MCKENZIE — Partner — digital communications management",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "investments",
+   "label": "Investments",
+   "one": "investment",
+   "many": "investments",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Vanguard Ethically Conscious Australian Shares ETF",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-30",
+     "unsure": false
+    },
+    {
+     "t": "Vanguard Ethically Conscious International Shares Index ETF",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-30",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 3,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Joint mortgage with spouse — HSBC",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage — Heritage Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Credit Cards — HSBC, Heritage Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Joint mortgage with spouse (as above) and other mortgages — HSBC",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Credit Cards — AMERICAN EXPRESS, NAB, HSBC",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 3,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Bank accounts — Heritage Bank, HSBC",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Bank accounts — NAB, HSBC",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Bank accounts - Suncorp Bank",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-09",
+     "unsure": false
+    },
+    {
+     "t": "Vanguard Cash Account",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-30",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Superannuation - QSuper",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Life insurance (as part of superannuation)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation – Australian Retirement Trust",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Life insurance (as part of superannuation)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Income from property",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-06-24"
+    },
+    {
+     "t": "Income from investments and partnerships as listed",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Qantas Chairman’s Lounge",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Donation of miscellaneous health and hygiene items from TerryWhite Chemmart Coorparoo (332 Old Cleveland Road, Coorparoo QLD 4151) to the Electorate Office “Kindness Cupboard.” All donated items are being made available to local community members in need of support. Estimated value: $750.00",
+     "who": "self",
+     "src": "added",
+     "date": "2026-04-07",
+     "unsure": false
+    },
+    {
+     "t": "Donation of miscellanous food and hygiene items from Woodturners Society of Queensland to the Electorate Office \"Kidness Cupboard\". All donated items are being made available to local community members in need of support. Estimated value: $400.00",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-16",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 5,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Midwinter ball ticket provided by Lion Pty Ltd (valued at $200)",
+     "who": "partner",
+     "src": "added",
+     "date": "2025-09-02",
+     "unsure": false
+    },
+    {
+     "t": "Unrequested flight upgrade from Qantas on 16/10/2025",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-17",
+     "unsure": false
+    },
+    {
+     "t": "2X Tickets provided by Opera Queensland to La Cenerentola (valued between $79 - $199 each)",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-19",
+     "unsure": false
+    },
+    {
+     "t": "Midwinter ball ticket provided by Precision Public Affairs (valued at $200)",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-07-03",
+     "unsure": false
+    },
+    {
+     "t": "1x Ticket to Eastern Suburbs Football Club Awards Night (17/10/26, valued at $165)",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-20",
+     "unsure": false
+    },
+    {
+     "t": "1x Ticket to Eastern Suburbs Football Club Awards Night (17/10/26, valued at $165)",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-10-20",
+     "unsure": false
+    },
+    {
+     "t": "Unrequested flight upgrade from Qantas on 22/10/2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-16",
+     "unsure": false
+    },
+    {
+     "t": "Unrequested flight upgrade from Qantas on 27/11/2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-30",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 20,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Australian Labor Party (QLD)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "United Workers Union",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rail Tram Bus Union",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Alliance Francaise de Brisbane",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Institute of Company Directors",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Fundraising Institute of Australia",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "CHAC Alumni",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "QAGOMA",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Beelarong Community Farm",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Morningside School of the Arts",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Morningside Panthers",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Carina Leagues Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Cannon Hill State School P&C",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Brisbane Broncos",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Brisbane Lions",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Various airline, hotel and other loyalty programs",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Labor Party (QLD)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Alliance Francaise de Brisbane",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Institute of Company Directors",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "QAGOMA",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "QAGOMA Foundation",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Beelarong Community Farm",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Morningside School of the Arts",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Various airline, hotel and other loyalty programs",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "QAGOMA",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Beelarong Community Farm",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Queensland Performing Arts Centre membership",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-19",
+     "unsure": false
+    },
+    {
+     "t": "Queensland Performing Arts Centre membership",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-01-19",
+     "unsure": false
+    },
+    {
+     "t": "EMILY's List Australia",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-30",
+     "unsure": false
+    },
+    {
+     "t": "NGA Foundation",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-03",
+     "unsure": false
+    },
+    {
+     "t": "NGA Foundation",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-07-03",
+     "unsure": false
+    },
+    {
+     "t": "Patron of Bulimba Community Centre",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-20",
+     "unsure": false
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

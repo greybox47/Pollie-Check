@@ -1,0 +1,421 @@
+{
+ "name": "Ted O'Brien",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/138932/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Buderim Qld — Primary Residence",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Canberra ACT — Second residence for sitting weeks and during other Parliamentary duties",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Canberra ACT — Investment",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Buderim QLD — Primary Residence",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Investment property in Canberra",
+     "who": "self",
+     "src": "removal",
+     "removed": "2025-08-18",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 5,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Aurizon Holdings Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Super Retail Rep Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Suncorp Grp Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Woolworths Grp Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Lottery Corporation",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Findi",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "trusts",
+   "label": "Trusts",
+   "one": "trust",
+   "many": "trusts",
+   "count": 3,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Equity for Sophia - GCI - Gryphon Capital Income Trust — Managed investment",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Equity for Sophia - Regal Investment Fund — Managed investment",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Equity for Children - Ophir High Conviction Fund — Managed investment",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Store Invest Enhanced Income Fund No. 1 — Investment vehicle for self storage properties — Yes",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2025-08-18"
+    },
+    {
+     "t": "MXT (Metrics) Master Income Trust — unitholding in Australian based alternative asset manager — Yes",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Equity for Sophia - GCI - Gryphon Capital Income Trust — Managed investment — Yes",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Equity for Sophia - Regal Investment Fund — Managed Investment — Yes",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Equity for Children - Ophir High Conviction Fund — Management Invesment — Yes",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "WAM Income Maximiser",
+     "who": "partner",
+     "src": "added",
+     "date": "2025-12-28",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "registeredDirectorshipsOfCompanies",
+   "label": "Company directorships",
+   "one": "directorship",
+   "many": "directorships",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Generation Innovation — Not for Profit assisting young Australians (unpaid)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Generation Innovation — Not for Profit assisting young Australians (unpaid)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Home loan (Joint) against Buderim property — Commonwealth Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Home loan (Joint) against Canberra property — Commonwealth Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Home loan (Joint) against Buderim property — Commonwealth Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Home loan (Joint) against Canberra property — Commonwealth Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 6,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings Account (joint) — Commonwealth Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Complete Access Account (joint) — Commonwealth Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mastercard — Commonwealth Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Personal Credit Card — Commonwealth Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Electorate Allowance Transaction Account — Commonwealth Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation Account — Australian Super",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Account (joint) — Commonwealth Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Complete Access Account (joint) — Commonwealth Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Account (sole) — Commonwealth Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation Account — Uni Super",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Managed Investment Scheme — Ord Minnett Multi-Asset High Growth Portfolio",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Youth Saver Account\nManaged investment scheme, encompassing\nseparately managed accounts:\n- Ord Minnett Australian Emerging Companies\nportfolio\n- Ord Minnett Australian Core Equities Portfolio\n- ASIA - BETA ASIATECH TIGERS ETF UNITS\n- CRED - BETAAUSCORPBONDETF ETF\nUNITS\n- MNRS - BETA GLOBAL GOLD ETF UNITS\n- MVA - VANECK PROPERTY ETF UNITS\n- NDQ - BETASHARENASDAQ100 ETF UNITS\n- QHAL - VANEXK QUAL HEDGED ETF UNITS — Commonwealth Bank\nInvestor directed portfolio service",
+     "who": "children",
+     "asWritten": true,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Car",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Car",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Qantas Chairman's Lounge Membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin VIP Club Membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Astra TV Subscription in Electorate Office",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2025-08-18"
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "Travel - flights, ground transfers, meals and accommodation provided by \"China Matters\" for a study tour to China: 23-29 Sept 2019.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Travel - flights, ground transfers, meals and accommodation provided by \"the Ministry of Foreign Affairs, Republic of China (Taiwan)\" for a study tour to Taiwan: 29 October - 1 November 2019. Contribution of $5,000 towards accommodation and domestic flights provided by \"Coalition for Conservation\" for a study tour to the USA and Canada: 23 Jan - 9 Feb 2023.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Attendance at the Alliance for Responsible Citizenship, including flights, accommodation, transfers, conference registration and events provided by \"Alliance for Responsible Citizenship\" held in the United Kingdom: expenses spread between 27 Oct - 5 Nov 2023.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Attendance at COP28, including flights, accommodation, transfers, conference registration and events provided by \"Coalition for Conservation\" held in Dubai, United Arab Emirates: expenses spread between 5 Dec - 13 Dec 2023.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Queensland Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  }
+ ],
+ "warnings": [
+  "section 8 (children): columns have different numbers of entries; kept as one combined entry"
+ ]
+}

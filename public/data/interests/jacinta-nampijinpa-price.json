@@ -1,0 +1,163 @@
+{
+ "name": "Jacinta Nampijinpa Price",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/263528",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "A traditional owner within the Janganpa Land Trust in accordance with the NT Land Rights Act 1976",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "trusts",
+   "label": "Trusts",
+   "one": "trust",
+   "many": "trusts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Senator Nampijinpa Price and her broader family (while the Senator is a named beneficiary, the purpose of the trust is primarily for the distribution of benefits to other family members. — Kuja-Purda Jukurra Pty Ltd — Discretionary Trust established to hold royalties money received from the sale of book, Matters of the Heart; trust does not hold investments or real estate property.",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "registeredDirectorshipsOfCompanies",
+   "label": "Company directorships",
+   "one": "directorship",
+   "many": "directorships",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Trustee company that does not trade in its own right and exists only for the purposes of the associated trust. — Director of Kuja-Purda Jukurra Pty Ltd",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Commonwealth Bank of Australia — Credit Card",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Commonwealth Bank of Australia — Personal Loan",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Pepper Money — Car Loan",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Commonwealth Bank of Australia — Savings",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Superannuation - Australian Super",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Australasian Performing Right Association - Writer and Performance Royalties",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 5,
+   "others": [],
+   "entries": [
+    {
+     "t": "Qantas Chairman's Lounge Membership",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Australia Beyond Lounge Membership",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Foxtel subscription for electorate office",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Legal fund - refer to notes at the top of this page",
+     "who": null,
+     "src": "added",
+     "date": "2025-09-11",
+     "unsure": false
+    },
+    {
+     "t": "Assorted apparel from Ringers Western (Gold Coast) - 23 September 2026.",
+     "who": null,
+     "src": "added",
+     "date": "2026-11-16",
+     "unsure": false
+    }
+   ]
+  }
+ ]
+}

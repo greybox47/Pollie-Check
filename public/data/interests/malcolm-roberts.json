@@ -1,0 +1,191 @@
+{
+ "name": "Malcolm Roberts",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/266524",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Pullenvale, QLD. Jointly owned with wife — Residential home - my personal residence",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Conscious Pty Ltd",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "registeredDirectorshipsOfCompanies",
+   "label": "Company directorships",
+   "one": "directorship",
+   "many": "directorships",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Leadership, Management & Environmental consulting & productivity improvement — Conscious Pty Ltd",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 6,
+   "others": [],
+   "entries": [
+    {
+     "t": "NAB — Cheque Account",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "WBC — Joint Savings Account with wife",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "CBA — Savings Account",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "NAB — Joint Savings & Cheque Accounts - Superannuation",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "NAB — Joint Savings Account with wife",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Heritage Bank Business Cheque Account, Target Saver Account, OnLine Saver Account - Superannuation",
+     "who": null,
+     "src": "added",
+     "date": "2025-08-18",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Gold & silver bullion",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "CFCP Superannuation Benefit Fund joint beneficiary with wife",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Senate salary",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "Membership to Chairman's Lounge provided by QANTAS – Early to mid July 2024 (estimate only).",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Airlines membership of The Club.",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "2 x Premium Tickets to Shen Yun 2025 plus 1 night accommodation - Total Value = $800.00 13-May-2025, HOTA Cultural Centre - Surfers Paradise QLD - Provided by Shen Yun QLD.",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Artwork by Australian Bush Artist - Peter J. Hill. Gifted to Senator Roberts by Deb & Rob Millar - Queensland supporters and constituents on 25 January 2023. Retail Value = $500.00 approx.",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "2 x tickets from organisers to a speaking engagement and private dinner with Nigel Farage, Thursday, 29 September 2022, Brisbane City Hall\nRetail Value = $1250.00 each.\nChartered flights and bus to attend mine reopening at Burton Complex - Bowen Coking Coal Limited. Day trip only. Thursday 4 May 2023.",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "officeHolderDonating",
+   "label": "Groups they hold office in or donate to",
+   "one": "group",
+   "many": "groups",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Donations to various organisations over the years including Royal Flying Doctor Service, McIntyre Riding for the Disabled, Karuna Hospice Service, Cyclone Larry Relief Fund, Vipassana Meditation Centre, Pomona, Queensland, …",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  }
+ ]
+}

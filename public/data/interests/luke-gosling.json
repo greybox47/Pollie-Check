@@ -1,0 +1,386 @@
+{
+ "name": "Luke Gosling",
+ "source": "https://static.aph.gov.au/-/media/03_Senators_and_Members/32_Members/Register/48p/GJ/Gosling_48P.pdf?rev=ddfb21f111ee479e8a5c4a7dd6626524&hash=2390DE68517173F8F93C6FF96C395BAF",
+ "checked": "2026-12-05",
+ "read": "2026-12-06",
+ "kind": "house-transcribed",
+ "how": "Parliament published this statement as pictures of paper pages, not text. We copied it by hand, word for word, and checked every word twice.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Ludmilla, NT — Family Home",
+     "who": "self",
+     "asWritten": false,
+     "page": 2,
+     "src": "statement"
+    },
+    {
+     "t": "Same as above — Jointly own the family home above",
+     "who": "partner",
+     "asWritten": false,
+     "page": 2,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Home loan mortgage — AFG Homeloans",
+     "who": "self",
+     "asWritten": false,
+     "page": 3,
+     "src": "statement"
+    },
+    {
+     "t": "As above — Mortgage is in joint account",
+     "who": "partner",
+     "asWritten": false,
+     "page": 3,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings — NAB",
+     "who": "self",
+     "asWritten": false,
+     "page": 3,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — ING",
+     "who": "partner",
+     "asWritten": false,
+     "page": 3,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Car",
+     "who": "partner",
+     "asWritten": false,
+     "page": 4,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "MP Salary",
+     "who": "self",
+     "asWritten": false,
+     "page": 4,
+     "src": "statement"
+    },
+    {
+     "t": "Sole Trader Income",
+     "who": "partner",
+     "asWritten": false,
+     "page": 4,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 3,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "QANTAS Chairmans Lounge",
+     "who": "self",
+     "asWritten": false,
+     "page": 4,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Lounge",
+     "who": "self",
+     "asWritten": false,
+     "page": 4,
+     "src": "statement"
+    },
+    {
+     "t": "Supercars VIP Tix",
+     "who": "self",
+     "asWritten": false,
+     "page": 4,
+     "src": "statement"
+    },
+    {
+     "t": "QANTAS Chairmans Lounge",
+     "who": "partner",
+     "asWritten": false,
+     "page": 4,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Lounge",
+     "who": "partner",
+     "asWritten": false,
+     "page": 4,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Supercars VIP",
+     "who": "self",
+     "asWritten": false,
+     "crossed": true,
+     "page": 4,
+     "src": "statement"
+    },
+    {
+     "t": "Brewers Association Lunch",
+     "who": "self",
+     "asWritten": false,
+     "crossed": true,
+     "page": 4,
+     "src": "statement"
+    },
+    {
+     "t": "Excellence in Building and Construction Awards",
+     "who": "self",
+     "asWritten": false,
+     "crossed": true,
+     "page": 4,
+     "src": "statement"
+    },
+    {
+     "t": "Flights return to North Kimberley airport for work.",
+     "who": "self",
+     "asWritten": false,
+     "hand": true,
+     "page": 4,
+     "src": "statement"
+    },
+    {
+     "t": "Tickets for Darwin Cup Day 2026 03 August 2026 from Mungalalu North Kimberley Airport",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-06",
+     "unsure": false,
+     "page": 7
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 15,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Territory Labor",
+     "who": "self",
+     "asWritten": false,
+     "page": 5,
+     "src": "statement"
+    },
+    {
+     "t": "SDA",
+     "who": "self",
+     "asWritten": false,
+     "page": 5,
+     "src": "statement"
+    },
+    {
+     "t": "Emily's List",
+     "who": "self",
+     "asWritten": false,
+     "page": 5,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Republican Movement",
+     "who": "self",
+     "asWritten": false,
+     "page": 5,
+     "src": "statement"
+    },
+    {
+     "t": "AFANT",
+     "who": "self",
+     "asWritten": false,
+     "page": 5,
+     "src": "statement"
+    },
+    {
+     "t": "AIBC NT",
+     "who": "self",
+     "asWritten": false,
+     "page": 5,
+     "src": "statement"
+    },
+    {
+     "t": "AIIA NT",
+     "who": "self",
+     "asWritten": false,
+     "page": 5,
+     "src": "statement"
+    },
+    {
+     "t": "Order of Australia Association NT",
+     "who": "self",
+     "asWritten": false,
+     "page": 5,
+     "src": "statement"
+    },
+    {
+     "t": "Veterans Australia NT",
+     "who": "self",
+     "asWritten": false,
+     "page": 5,
+     "src": "statement"
+    },
+    {
+     "t": "RSL SA/NT",
+     "who": "self",
+     "asWritten": false,
+     "page": 5,
+     "src": "statement"
+    },
+    {
+     "t": "Darwin Ski Club",
+     "who": "self",
+     "asWritten": false,
+     "page": 5,
+     "src": "statement"
+    },
+    {
+     "t": "Trailer Boat Club",
+     "who": "self",
+     "asWritten": false,
+     "page": 5,
+     "src": "statement"
+    },
+    {
+     "t": "Casuarina Club",
+     "who": "self",
+     "asWritten": false,
+     "page": 5,
+     "src": "statement"
+    },
+    {
+     "t": "Railway Club",
+     "who": "self",
+     "asWritten": false,
+     "page": 5,
+     "src": "statement"
+    },
+    {
+     "t": "Buffalo Club",
+     "who": "self",
+     "asWritten": false,
+     "page": 5,
+     "src": "statement"
+    },
+    {
+     "t": "Territory Labor",
+     "who": "partner",
+     "asWritten": false,
+     "page": 5,
+     "src": "statement"
+    },
+    {
+     "t": "Darwin Ski Club",
+     "who": "partner",
+     "asWritten": false,
+     "page": 5,
+     "src": "statement"
+    },
+    {
+     "t": "CPSU",
+     "who": "self",
+     "src": "removal",
+     "removed": "2025-08-19",
+     "unsure": false,
+     "page": 6,
+     "withStatement": true
+    }
+   ]
+  }
+ ],
+ "transcription": {
+  "copied": "2026-12-06",
+  "pages": 7,
+  "how": "Pages 1-6 are phone photos of a printed form; page 7 is a scan. No text layer. Copied word for word from the page images, including the member's own spelling.",
+  "checked": "Each page read at full resolution, then every typed word checked against a separate machine reading (Tesseract OCR) of the same page. Handwriting and hand-drawn lines checked by eye at high zoom.",
+  "notes": [
+   "Pages 1-6 are the 47th Parliament form (it asks for interests as at the 21 May 2022 election). On page 1 '47th' is changed to '48th' by hand, initialled and dated 19/8/2025.",
+   "Page 4, item 12: the three typed entries (Supercars VIP; Brewers Association Lunch; Excellence in Building and Construction Awards) have hand-drawn lines through them. They are shown crossed out, as on the form, and not counted. The flights entry beside them is handwritten.",
+   "Page 6 was lodged with the statement (same date, 19/08/2025). CPSU is not on the page 5 list, so its removal doesn't lower the count. Page 6: the typed date 22/08/2022 is crossed out and 19/08/2025 written in by hand. The page also lists '14. Other interests' under ADDITION with nothing written in the details box, so nothing is shown for it.",
+   "Page 1: the Registry's 'PROCESSED' stamp date can't be read in the photo."
+  ],
+  "copiedFrom": "https://static.aph.gov.au/-/media/03_Senators_and_Members/32_Members/Register/48p/GJ/Gosling_48P.pdf?rev=ddfb21f111ee479e8a5c4a7dd6626524&hash=2390DE68517173F8F93C6FF96C395BAF",
+  "formChanged": false,
+  "copyFile": "config/transcriptions/gosling.json"
+ },
+ "warnings": []
+}

@@ -1,0 +1,196 @@
+{
+ "name": "Zoe McKenzie",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/124514/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Sorrento, Victoria — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Savings — NAB",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — HSBC",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 11,
+   "others": [],
+   "entries": [
+    {
+     "t": "Name of organisation: McKinnon Institute for Political Leadership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Name of program: Advanced Political Leadership 2025",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Cost: The total cost of the program is $32,000 (plus GST).",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "BACKGROUND: Participants are provided with a full scholarship funded by the McKinnon Institute, covering the costs of tuition, induction, residential intensive and workshop (accommodation for 7-9 nights) and all meals and refreshments.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Advanced Political Leadership is a cohort based, face-to-face program designed to help MPs prepare for ministerial life, and enhance impact and influence through their career. The curriculum is practical and applied, and challenges participants to prepare for their future roles through a combination of self-reflection, structured small group work and whole-of-cohort dialogues.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "APL is a non-partisan program bringing together MPs from the federal, state and territory parliaments. It is expected that participants will have had no or minimal ministerial experience and have reasonable prospects for a ministerial career.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Ongoing membership of Qantas Chairman's Lounge and Virgin Beyond.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-17",
+     "unsure": false
+    },
+    {
+     "t": "Complimentary Foxtel subscription for Electorate Office and Foxtel Go from Foxtel.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-17",
+     "unsure": false
+    },
+    {
+     "t": "Ticket for self and guest to attend Bell Shakespeare at Canberra Theatre on 4 September 2025.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-23",
+     "unsure": false
+    },
+    {
+     "t": "Balnarring Race Course complimentary membership 2026 x 2",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-12",
+     "unsure": false
+    },
+    {
+     "t": "Participation at Centre for Independent Studies Consilium 2026, 16 - 18 October 2026.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-28",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 8,
+   "others": [],
+   "entries": [
+    {
+     "t": "Guest of Richmond Football Club President’s Lunch and Game at Melbourne Cricket Ground: Richmond v Geelong, 23 August 2025.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-28",
+     "unsure": false
+    },
+    {
+     "t": "Guest of NewsCorp at MidWinter Ball 2025, 27 August 2025.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-28",
+     "unsure": false
+    },
+    {
+     "t": "Denmark Offshore Wind Delegation 6 - 13 September 2025: Partial coverage of international flights and all in-country costs provided by the Royal Danish Embassy and Danish Ministry of Foreign Affairs, with visits to onshore and offshore wind and Renewable Energy Terminal / port interests in Copenhagen, Allborg, Osterlid, Hvide Sande, Give, Billund and Esbjerg.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-23",
+     "unsure": false
+    },
+    {
+     "t": "Hospitality and ticket to attend Australia v England 27 December 2025 from Cricket Australia.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-03",
+     "unsure": false
+    },
+    {
+     "t": "Accommodation, flights and hospitality to attend and address the Political Tech Summit in Germany (Berlin) 21 - 25 January 2026, hosted by the Meliore Foundation.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-02-04",
+     "unsure": false
+    },
+    {
+     "t": "Hospitality - 2 x guest tickets for Melbourne Grand Prix - Suncorp Insurance\n- Albert Park - 8 March 2026.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-09",
+     "unsure": false
+    },
+    {
+     "t": "Travel to Germany, Belgium and France 13 - 28 February 2026 (France component self-funded), and transport, meals and accommodation 19-28 February in Brussels and Berlin provided by the Konrad Adenauer Stiftung Regional Programme - Australia and the Pacific.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-09",
+     "unsure": false
+    },
+    {
+     "t": "Member of a bipartisan Australian Parliamentary delegation to Taiwan between 20 September - 27 September 2026 including sponsored international travel, accommodation and meals organised by the Taipei Economic and Cultural Office in Australia.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-29",
+     "unsure": false
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

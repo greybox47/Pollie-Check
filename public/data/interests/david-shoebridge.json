@@ -1,0 +1,154 @@
+{
+ "name": "David Shoebridge",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/169119",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Commonwealth bank — Credit Card",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Macquarie bank — Car loan",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Commonwealth Bank — Savings accounts personal",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Commonwealth Bank — Savings accounts with spouse",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "BT Panorama Investment Account",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Ethical Managed Funds",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Two tickets to the Oz Arab Gala dinner 23 May 2025 total value$550 inc GST, gifted by Oz Arab Media",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Chess board given by the Australian Syrian Business Network",
+     "who": null,
+     "src": "added",
+     "date": "2025-09-18",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Accommodation, food and transport for me and one staff member for three nights provided by the Democratic Autonomous Administration of North East Syria",
+     "who": null,
+     "src": "added",
+     "date": "2025-10-21",
+     "unsure": false
+    },
+    {
+     "t": "Aerial viewing of Takanya by helicopter sponsored by the Bob Brown Foundation",
+     "who": null,
+     "src": "added",
+     "date": "2026-11-25",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "officeHolderDonating",
+   "label": "Groups they hold office in or donate to",
+   "one": "group",
+   "many": "groups",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Member of Australian Greens - Tithe of 15% of gross income",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Virgin Australia Beyond Lounge Membership",
+     "who": null,
+     "src": "added",
+     "date": "2025-09-01",
+     "unsure": false
+    },
+    {
+     "t": "Chairman's Lounge Membership with Qantas",
+     "who": null,
+     "src": "added",
+     "date": "2025-09-01",
+     "unsure": false
+    }
+   ]
+  }
+ ]
+}

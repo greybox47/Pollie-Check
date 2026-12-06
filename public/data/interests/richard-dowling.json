@@ -1,0 +1,211 @@
+{
+ "name": "Richard Dowling",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/55842",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 0,
+   "others": [],
+   "entries": [
+    {
+     "t": "Sydney, NSW — Residential (Spouse Commuting Residence)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Sydney property sold.",
+     "who": null,
+     "src": "removal",
+     "removed": "2026-01-20",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "ASX: FND",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "ASX: RUL",
+     "who": null,
+     "src": "statement",
+     "removed": "2026-02-19"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 0,
+   "others": [],
+   "entries": [
+    {
+     "t": "ING — Mortgage on Residential Property",
+     "who": null,
+     "src": "statement",
+     "removed": "2026-07-13"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "ING — Mortgage Offset\nSavings",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Swyftx — Investment",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "CommSec — Investment",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Superannuation (Australian Retirement Trust)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Bitcoin",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Qantas Chairman's Membership",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Beyond Membership",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "2 tickets and hospitality to the Victoria Derby Day race meeting in Melbourne on 1 November 2025 as a guest of Lion.",
+     "who": null,
+     "src": "added",
+     "date": "2025-11-09",
+     "unsure": false
+    },
+    {
+     "t": "2 tickets and hospitality to the Billie Jean King Cup tennis in Hobart on 16 November 2025 as a guest of Tennis Australia.",
+     "who": null,
+     "src": "added",
+     "date": "2025-11-17",
+     "unsure": false
+    },
+    {
+     "t": "Ticket and hospitality to the NBL game in Hobart on 18 February 2026 as a guest of the University of Tasmania.",
+     "who": null,
+     "src": "added",
+     "date": "2026-02-19",
+     "unsure": false
+    },
+    {
+     "t": "20/09/26 - 27/09/26: Flights, accommodation and hospitality in Taiwan - Taipei Economic & Cultural Office in Australia",
+     "who": null,
+     "src": "added",
+     "date": "2026-09-29",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "officeHolderDonating",
+   "label": "Groups they hold office in or donate to",
+   "one": "group",
+   "many": "groups",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Australian Labor Party (TAS)",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Australian Workers Union TAS (Member)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "BUPA - Health Insurance Policy",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Tasmania Devils Football Club (Member)",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  }
+ ]
+}

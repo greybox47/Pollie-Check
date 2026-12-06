@@ -1,0 +1,367 @@
+{
+ "name": "Matt Burnell",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/300129/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Willaston, South Austalia\nPrincipal Place of Residence (Jointly owned with spouse)",
+     "who": "self",
+     "src": "added",
+     "date": "2026-02-04",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "investments",
+   "label": "Investments",
+   "one": "investment",
+   "many": "investments",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Cryptocurrency — Pi Network (Pi)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Cryptocurrency — Pi Network (Pi)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Mortgage on principal place of residence (Jointly held with spouse)\nUnity Bank",
+     "who": "self",
+     "src": "added",
+     "date": "2026-02-04",
+     "unsure": false
+    },
+    {
+     "t": "Personal Loan (Jointly held with spouse)\nUnity Bank",
+     "who": "self",
+     "src": "added",
+     "date": "2026-02-13",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 4,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings Account (Held jointly with spouse) — ANZ Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Account — ANZ Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation — Team Super",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — ANZ Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation — Commonwealth Superannuation Corporation (Public Sector Superannuation accumulation plan)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation — Super SA (Triple S Scheme)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Offset Account (Jointly held with spouse)\nUnity Bank",
+     "who": "self",
+     "src": "added",
+     "date": "2026-02-04",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Employment - Department of Treasury and Finance, Government of South Australia",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 5,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Qantas - Chairman's Lounge Membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Australia - Beyond Club Membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Australia - Beyond Club Membership",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "5 x Tickets to Australian Diamonds v South African Proteas netball on 12 October 2025 provided by Suncorp Group Ltd. Comparable tickets valued at approximately $60 each. Tickets were received on 30 September 2025. All 5 tickets were donated to the Northern Bombers Netball Club Inc.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-21",
+     "unsure": false
+    },
+    {
+     "t": "Kangaroo Plaited Stockwhip from R.M. Williams Pty Ltd",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-19",
+     "unsure": false
+    },
+    {
+     "t": "2 x Tickets to Comwire IT Club hospitality at Adelaide United Football Club v Wellington Phoenix on Friday 6 March 2026. Supplied by: Adelaide United Football Club. Value: Approximately $310 per ticket.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-31",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 21,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Member, Australian Labor Party (South Australian Branch)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member, Transport Workers’ Union of Australia (SA/NT Branch)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member, Shop Distributive & Allied Employees Association (SA/NT Branch)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Associate Member, Maritime Union of Australia (SA Branch)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member, Labor Unity SA Inc",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Patron, Gawler Agricultural, Horticultural & Floricultural Society Inc",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member, Royal Victoria Regiment Association",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Patron, Salisbury Bowling Club Inc",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member, Central Districts Football Club Inc",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member, Air Force Association (South Australia) Inc",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member, Returned Services’ League (Gawler Sub Branch) Inc",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member, Salisbury North Football Club Inc",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member, The Lions Club of Paralowie Inc",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member, Gawler Central Football Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member, Australian Parliament Sports Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member, Salisbury Business Association Inc",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member, Australian Labor Party (South Australian Branch)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member, Australian Services Union (SA/NT Branch)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member, Returned Services’ League (Gawler Sub Branch) Inc",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member, Australian Conservation Foundation Inc",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member, National Press Club of Australia",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-31",
+     "unsure": false
+    },
+    {
+     "t": "Member, Playford City Soccer and Community Club Inc (Playford Patriots)",
+     "who": "self",
+     "src": "added",
+     "date": "2026-02-04",
+     "unsure": false
+    },
+    {
+     "t": "Member, Willaston 'Donnybrooks' Football Club",
+     "who": "self",
+     "src": "added",
+     "date": "2026-04-08",
+     "unsure": false
+    },
+    {
+     "t": "Patron, Women in Government Relations Australia",
+     "who": "self",
+     "src": "added",
+     "date": "2026-04-11",
+     "unsure": false
+    },
+    {
+     "t": "Lifetime Member, Defence Reserves Association",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-24",
+     "unsure": false
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

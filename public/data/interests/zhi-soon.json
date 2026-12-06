@@ -1,0 +1,346 @@
+{
+ "name": "Zhi Soon",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/298618/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Padstow — Residential (joint with partner)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Padstow — Residential (joint with partner)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "registeredDirectorshipsOfCompanies",
+   "label": "Company directorships",
+   "one": "directorship",
+   "many": "directorships",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "System 2: Centre for Behavioural and System Change — System 2 is a registered charity that aims to solve complex social problems by bringing together behavioural science, systems thinking and insights from deep collaboration with those with lived experience, to co-design, test and scale practical solutions.\nSystem 2 is also an Approved Research Institute with Deductible Gift Recipient (DGR) status.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 3,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mortgage on Residential Property — Commonwealth Bank of Australia",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Credit Cards (Mastercard) — Commonwealth Bank of Australia",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Credit Card — American Express",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on Residential Property — Commonwealth Bank of Australia",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Credit Cards (Mastercard) — Commonwealth Bank of Australia",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 2,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings / Offset Accounts — Commonwealth Bank of Australia",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Everyday / Current Account — HSBC UK",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings / Offset Accounts — Commonwealth Bank of Australia",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Everyday / Current Account — HSBC UK",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Account — Commonwealth Bank of Australia",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 3,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Car",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation (Aware Super)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation (Commonwealth Superannuation Corporation - Public Sector Superannuation accumulation plan)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation (HESTA Super Fund)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Employment Income - ICON Network",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 6,
+   "others": [],
+   "entries": [
+    {
+     "t": "Giants Netball Hospitality Tickets x 2 (self and staff member) as guest of Netball NSW - 12 July 2025",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-01",
+     "unsure": false
+    },
+    {
+     "t": "Event partly hosted by Anacta - 23 July 2025",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-01",
+     "unsure": false
+    },
+    {
+     "t": "Ticket to Australia vs India T20 provided by Future Group",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-06",
+     "unsure": false
+    },
+    {
+     "t": "Cricket Ashes Pink Test (Australia vs England) SCG - Day 2 - Hospitality Tickets x 2 (self and staff member) as guest of Cricket NSW - 5 Jan 2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-13",
+     "unsure": false
+    },
+    {
+     "t": "NRL - St George Illawarra Dragons vs Canberra Raiders - 3 x Hospitality Tickets as guest of St George Venues - 28 June 2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-13",
+     "unsure": false
+    },
+    {
+     "t": "Wallaroos vs Scotland and Wallabies vs All Blacks - 2 x Hospitality Tickets as guest of Rugby Australia - 17 October 2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-03",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 13,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Member - Australian Labor Party",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member - Rotary Club of Padstow",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member - Lugarno Lions Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member - Community and Public Sector Union",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member - United Workers Union",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member - Revesby Workers' Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2025-11-06"
+    },
+    {
+     "t": "Member - Panania Diggers Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member - Bankstown Sports Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member - Club Rivers",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member - South Hurstville RSL Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Patron - New South Wales Justices Association (Canterbury Bankstown Branch)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Patron - Canterbury Bankstown Tennis Association",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Patron - Chinese Gold Miners Memorial",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member - Health Services Union",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member - Revesby Workers' Club (including Education Committee and Light on the Hill Society sub-club)",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-06",
+     "unsure": false
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

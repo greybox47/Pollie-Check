@@ -1,0 +1,222 @@
+{
+ "name": "Matthew Canavan",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/245212",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Yeppoon, QLD — Principal residence",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Commonwealth Bank — Mortgage on principal residence",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Commonwealth Bank — Savings",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Coin Spot — Savings",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Superannuation - Australian Super; SmartMonday PRIME TESF",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "10 x mounted pieces of coal provided by Bravus Mining and Resources",
+     "who": null,
+     "src": "added",
+     "date": "2025-12-22",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 8,
+   "others": [],
+   "entries": [
+    {
+     "t": "Two corporate and two general admission tickets were provided by the Brisbane Broncos to attend the 2025 NRLW and NRL preliminary final at Suncorp Stadium on 28 September 2025",
+     "who": null,
+     "src": "added",
+     "date": "2025-10-10",
+     "unsure": false
+    },
+    {
+     "t": "One night's accommodation in Dubbo on 29 November 2025 was provided by Jamie Chaffey MP",
+     "who": null,
+     "src": "added",
+     "date": "2025-12-22",
+     "unsure": false
+    },
+    {
+     "t": "One night's accommodation in Wauchope on 6 December 2025 was provided by Alison Penfold MP",
+     "who": null,
+     "src": "added",
+     "date": "2025-12-22",
+     "unsure": false
+    },
+    {
+     "t": "Two night's accommodation in Adelaide on 15 and 16 December 2025 was provided by the South Australian Liberal Party",
+     "who": null,
+     "src": "added",
+     "date": "2025-12-22",
+     "unsure": false
+    },
+    {
+     "t": "Cricket Australia provided two (2) B Reserve tickets to Day 1 (Sunday 4 January 2026) of the Fifth Ashes Test between Australia and England in Sydney",
+     "who": null,
+     "src": "added",
+     "date": "2026-01-16",
+     "unsure": false
+    },
+    {
+     "t": "Two tickets provided by FIFA to attend a Quarter Finals Game in Los Angeles on 10th July 2026",
+     "who": null,
+     "src": "added",
+     "date": "2026-08-04",
+     "unsure": false
+    },
+    {
+     "t": "Two tickets provided by Brisbane Broncos to attend Broncos v Dolphins at Suncorp Stadium, Brisbane 8th August 2026",
+     "who": null,
+     "src": "added",
+     "date": "2026-09-06",
+     "unsure": false
+    },
+    {
+     "t": "Four (4) tickets to Australia v Brazil at Suncorp Stadium in Brisbane on 29 September 2026 were provided by Football Australia",
+     "who": null,
+     "src": "added",
+     "date": "2026-10-08",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "officeHolderDonating",
+   "label": "Groups they hold office in or donate to",
+   "one": "group",
+   "many": "groups",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Private donation - Capricorn Coast Football Club",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 8,
+   "others": [],
+   "entries": [
+    {
+     "t": "Member - Liberal National Party (LNP) Queensland",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member - Institute of Public Affairs (IPA)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member - Cherish Life QLD",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member - Australian Parliament Sports Club",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member - Parliamentary Branch, Commonwealth Parliamentary Association",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Chairman's Lounge membership provided by Qantas",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Beyond Lounge membership provided by Virgin Australia",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Complimentary annual subscription provided by Foxtel for Electorate Office",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  }
+ ]
+}

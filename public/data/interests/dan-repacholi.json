@@ -1,0 +1,411 @@
+{
+ "name": "Dan Repacholi",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/298840/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Nulkaba, NSW — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Nulkaba, NSW — Residential",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "trusts",
+   "label": "Trusts",
+   "one": "trust",
+   "many": "trusts",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "DNA Operations Australia Pty Ltd — Manufacturing — Joint beneficiary",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "DNA Operations Australia Pty Ltd — Manufacturing — Joint beneficiary",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mortgage on residential home — St George",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on home — St George",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings — Westpac",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — St George",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — Westpac",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — St George",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Purchased a 5% stake in a racehorse named Twenty-One Guns",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-19",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 18,
+   "others": [],
+   "entries": [
+    {
+     "t": "7 June 2025 - Ticket from the Smoke in Broke Festival to attend the festival and participate in the judging of the BBQ competition",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "5 June 2-25 - 1 ticket from Hunter Valley Wine and Tourism Association to attend the 2-25 Hunter Valley Legends Awards at Rydges Resort Pokolbin to present awards",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "29 May 2025 - 2 tickets and hospitality from the NRL to attend the Women's State of Origin in Newcastle at Hunter Stadium",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "12/04/2025 - 2 tickets from the Newcastle Jets including hospitality to attend the Jets versus Mariners game at Hunter Stadium",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "11 April 2025 - 1 ticket from HunterNet to attend the HunterNet Industry Excellence Awards dinner to present awards at Newcastle City Hall",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "28 March 2025 - 1 ticket from Lake Macquarie City Council to attend the 2025 Lake Mac Awards Dinner and present awards at the Belmont 16's Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "3 April 2025 - 2 tickets to attend the Mining and Energy Union Northern 2025 Annual Delegates Meeting Dinner at Rydges Resort Pokolbin",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "7 April 2025 - 4 tickets and hospitality from Football Australia to attend the Matildas v Korea Republic game at Hunter Stadium",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "3 July 2025 - 2 tickets from the AFL to attend the North Melbourne v Western Bulldogs game at Marvel Stadium",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "4 July 2025 - 5 tickets from the AFL to attend the Carlton v Collingwood game at the MCG",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "9 July 2025 - 3 tickets from the NRL to attend Game 3 of the State of Origin at Accor Stadium",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "2 August 2025 - 4 tickets from Sportsbet including hospitality to attend the Wallabies v Lions Rugby Test Match at Accor Stadium",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Membership of the QANTAS Chairman's Lounge",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-08",
+     "unsure": false
+    },
+    {
+     "t": "Membership of the Virgin Australia Beyond Club",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-08",
+     "unsure": false
+    },
+    {
+     "t": "Received a Virgin Australia Beyond membership for 12 months valid through to 17 October 2026",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-09",
+     "unsure": false
+    },
+    {
+     "t": "Received a bottle of Sullivan Cove Double Cask single malt whisky from Sullivan Cove on 13 March 2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-04-07",
+     "unsure": false
+    },
+    {
+     "t": "McKinnon Institute for Political Leadership (MKI)\nName of the Program: Advanced Political Leadership 2026\nDates:\nInduction, 12 – 13 June 2026, Victoria\nResidential Intensive, 12 – 17 July 2026, South Australia\nWorkshop & Graduation, 11 – 12 September 2026, Australian Capital Territory\nScholarship Value: $32,000.00 (excluding GST)\nWhat this Scholarship covers: The nine-day professional development program for successful applicants of MKI's Advanced Political Leadership 2026 program. The scholarship covers the cost of program tuition, including international and domestic subject matter experts, accommodation and catering.\nSummary of the program: In its sixth year, the Advanced Political Leadership program is a practical and cohort-based, non-partisan program purpose designed to prepare MPs to be effective ministers. Developed by experienced political leaders, shaped by detailed feedback from past participants and grounded in applied research and contemporary insights, the program translates leadership theory into practical ministerial capability. Participants build the judgement, discipline and strategic skill required to govern effectively, with a clear understanding of their democratic stewardship responsibilities.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-06",
+     "unsure": false
+    },
+    {
+     "t": "Received a bottle of 2024 Black Shiraz from Garth Eather at Meerea Park Vineyard valued at $350",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-11",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 7,
+   "others": [],
+   "entries": [
+    {
+     "t": "2 tickets to the 2026 Midwinter Ball on 1 July 2026 from Sportsbet",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-10",
+     "unsure": false
+    },
+    {
+     "t": "3 General Tickets to the NRL grand final Knight versus Roosters Game on 4 October 2026 from the NRL. No hospitality or travel, just tickets to the game.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-06",
+     "unsure": false
+    },
+    {
+     "t": "Chartered Flight from Perth to Kalgoorlie on 29 September and a tour of the Black Cat Syndicate Lakewood Operations",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-16",
+     "unsure": false
+    },
+    {
+     "t": "1 nights accommodation in the Plaza Hotel, Kalgoorlie and dinner on 29 September.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-16",
+     "unsure": false
+    },
+    {
+     "t": "Chartered flight from Kalgoorlie to Ginbata on 30 September - tour of the Roy Hill Mine site",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-16",
+     "unsure": false
+    },
+    {
+     "t": "Chartered flight from Ginbata to Perth on 30 September",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-16",
+     "unsure": false
+    },
+    {
+     "t": "These flights and accommodation were provided by the Minerals Council of Australia as part of a tour of mine sites by a group of MPs as part of the Parliamentary Friends of Resources.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-16",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 8,
+   "others": [
+    "children"
+   ],
+   "entries": [
+    {
+     "t": "Life Member of Cessnock Pistol Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member of the NSW Amateur Pistol Association",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member of the Mining and Energy Union",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member of the NSW Labor Party",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member of the Wine Country Lions Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member of Pistol Australia",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Cessnock Netball Club",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Cessnock Swimming Club",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Cessnock PCYC Gymnastics",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Singleton Little Athletics Club",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Cessnock Basketball Association",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Joined the Harmonie German Club as a full member",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-08",
+     "unsure": false
+    },
+    {
+     "t": "Joined the Cessnock League Club as a full member",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-08",
+     "unsure": false
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

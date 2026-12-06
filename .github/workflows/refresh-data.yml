@@ -1,0 +1,86 @@
+name: Weekly data refresh
+
+# Every Monday 9:00 am Perth time (01:00 UTC), plus a "Run workflow" button.
+# 1. Read every official source again and save a copy (evidence/).
+# 2. Rebuild the site data from those copies.
+# 3. Gatekeeper checks, including opening every link. Any failure stops here:
+#    nothing is saved or published and GitHub emails the repo owner.
+# 4. Save the new data to the repo (so every past version can be proven), then publish.
+on:
+  schedule:
+    - cron: "0 1 * * 1"
+  workflow_dispatch:
+    inputs:
+      allow_big_change:
+        description: "Allow a big change (only after checking it's real, e.g. after an election)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install tools
+        run: pip install beautifulsoup4 lxml pdfplumber pytest
+
+      - name: Self-test the page and form readers
+        run: python -m pytest -q tests
+
+      - name: Members and roles (Parliament)
+        run: python pipeline/collect/aph_members.py
+
+      - name: Votes (They Vote For You / Hansard)
+        run: python pipeline/collect/votes.py
+
+      - name: Spending (IPEA)
+        run: python pipeline/collect/ipea.py
+
+      - name: Registers of interests
+        run: python pipeline/collect/registers.py
+
+      - name: House members' statements (read from each form)
+        run: python pipeline/collect/house_register.py
+
+      - name: Build the site data
+        run: python pipeline/build.py
+
+      - name: Gatekeeper - every check, every link
+        run: python pipeline/check.py --links ${{ inputs.allow_big_change && '--allow-big-change' || '' }}
+
+      - name: Save the new data and evidence
+        run: |
+          git config user.name "pollie-check-bot"
+          git config user.email "pollie-check-bot@users.noreply.github.com"
+          git add evidence src/data public/data build-report.json check-report.json
+          if git diff --cached --quiet; then
+            echo "Nothing changed this week."
+          else
+            git commit -m "Weekly data refresh $(date -u +%Y-%m-%d)"
+            git push
+          fi
+
+  publish:
+    needs: refresh
+    uses: ./.github/workflows/deploy-pages.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

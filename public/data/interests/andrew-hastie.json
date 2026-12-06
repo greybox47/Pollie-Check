@@ -1,0 +1,511 @@
+{
+ "name": "Andrew Hastie",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/260805/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mandurah, WA — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mandurah, WA — Residential",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mortgage on Residential Property (joint with spouse) — National Australia Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on Residential Property (joint with spouse) — National Australia Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Joint Everyday Account (with spouse) — National Australia Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Individual Everyday Account — National Australia Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Joint Everyday Account (with spouse) — National Australia Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 3,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Life insurance with ALI Group (including trauma cover) (joint with spouse)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Military Super (MSBS)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Super Fund",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Life insurance with ALI Group (joint with spouse)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Super Fund",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Payments related to writing project with Allen & Unwin.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-10",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 5,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Complimentary Foxtel subscription in Electorate Office",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Honorarium for participation as a guest speaker at the Melbourne Conversazioni in 2018",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Tickets to Coldplay concert (Perth - Sunday, 19 Nov 2023) for Mr and Mrs Andrew and Ruth Hastie, provided by Racing and Wagering WA (RWWA).",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Tickets to WACA (Perth - Saturday, 15 Dec 2023 - Australia v. Pakistan)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "for Mr Hastie and guest (son Jonathan Hastie), provided by Cricket WA",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Tickets to Coldplay concert (Perth - Sunday, 19 Nov 2023) for Mr and Mrs Andrew and Ruth Hastie, provided by Racing and Wagering WA (RWWA).",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 25,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Virgin Membership- The Club (including platinum status)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Qantas Chairman's Lounge Membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "2022: Return flights and accommodation from Dr Alan Mendoza and Henry Jackson Society to participate in their London conference on \"Securing the Taiwan Strait with Indo-Pacific Tilt\"",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "2019: Return flights and accommodation from the Konrad-Adenauer Siftung and Henry Jackson Society to participate in their London conference on Chinese and Russian hybrid Warfare.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "2019: Hospitality at the Australian American Leadership Dialogue (AALD) Forum in Perth.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "2019: Hospitality at the Australian Leadership Dialogue (AALD) Honolulu Leadership Dialogue. 2019: Return flights, accommodation and registration from the Australian Strategic Policy Institute for the ASPI-BESA Beersheba Dialogue in Israel.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "2018: Return flights to Sydney, accommodation and transport for the purpose of the Pacific Equity Partners Annual Investor Meeting. Participated in a forum with Jennifer Hewitt and Former DPM John",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Anderson.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "2017: Flights, accommodation, transport and meals for a member of staff to participate in the Joshua Berger Family Fellowship program, conducted jointly by the NSW Jewish Board of Deputies and the Executive Council of Australian Jewry Inc.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "2017: Flights, accommodation, consumables and transport form Australia/Israel and Jewish Affairs Council through the Rambam Israel Fellowship program to attend the Coalition MP Study Group visit to Israel.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "2017: Reimbursement of flight costs from Soldier On Australia in order to fundraiser and take part in Pollie Pedal.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "2016: Complimentary Airport Parking from Perth Airport.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "2016: Economy flights from Perth to Honolulu from the Australian American Leadership Dialogue to attend their Honolulu Dialogue",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "2022: Return flights from IPAC (Inter-Parliamentary Alliance on China) to participate in their Washington DC conference.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "2023: 9- 19th January 2023 Return economy flights Perth to Singapore, accommodation and incidental expenses for myself, wife and children to attend the Lee Kwan Yew Exchange Fellowship at the invitation of Lee",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Tzu Yang, Chairman of the LKY Exchange Fellowship. Commemorative",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "gifts were provided by the host and dignitaries.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "2023: 28th October - 4th November 2023 Return business flights Perth - London, accommodation and incidentals for myself to attend the ARC",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Conference as a member of the ARC Organising Committee Advisory",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Board.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "2024: 19-26 September 2024- Return economy flights Perth -Washington DC, accommodation and incidentals for myself to attend a national security conference sponsored by the Jamestown Foundation.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "2024: 19-26 September 2024- Return economy flights Sydney- Washington DC, accommodation and incidentals for a staff member to attend a national security conference sponsored by the Jamestown Foundation.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Membership- The Club (including platinum status)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Qantas Chairman's Lounge Membership",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Four tickets to 2025 Ampol State of Origin Perth (Wednesday 16 June 2025), provided by National Rugby Leauge (NRL)",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-18",
+     "unsure": false
+    },
+    {
+     "t": "Two tickets to Romeo and Juliet (23 September 2025), provided by Bell Shakespeare.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-03",
+     "unsure": false
+    },
+    {
+     "t": "7-10 December 2025: Return Economy flights Perth-Sydney and accommodation provided by The Scots College to speak at the Preparatory, Middle and Senior School Speech Days.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-11",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 15,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Liberal Party of Australia (Western Australia Division)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Port Bouvard Surf Life Saving Club: Honorary Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2025-10-22"
+    },
+    {
+     "t": "Peel Thunderbirds: Number 3 Ticket Holder",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rotary Club of Mandurah: Honorary Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mandurah Offshore Fishing and Sailing Club: Patron",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Gloucester Park Harness Racing Club: Honorary Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Port Bouvard Pistol and Small Bore Rifle Club: Patron",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Surf Life Saving WA: Vice Patron",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mandurah Presbyterian Church",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mandurah Country Club: Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Pinjarra Race Club: Honorary Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Peel and District Gun Club: Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rotary Club of Pinjarra: Honorary Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "25/03/2023 Member of the Organisation Committee ARC (Alliance for Responsible Citizenship) nominated by Gerard Holland",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Commonwealth Club: Membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rats of Tobruk Association: Patron",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mandurah Presbyterian Church",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2025-10-22"
+    },
+    {
+     "t": "Liberal Party of Australia (Western Australia Division)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Firearms Licence holder (category A & B)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

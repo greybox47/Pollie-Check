@@ -1,0 +1,436 @@
+{
+ "name": "Chris Bowen",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/DZS/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Smithfield NSW — Residence",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Bawley Point NSW — Holiday/Investment",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Half share in spouse's",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mortgage on residence — Australian Mutual Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on holiday home — Australian Mutual Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Car Loan — Macquarie Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2025-09-05"
+    },
+    {
+     "t": "Half share of spouse's debts — AMB",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "My wife is no longer employed at Sydney Water.",
+     "who": "self",
+     "src": "removal",
+     "removed": "2025-09-05",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 1,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings Offset Account — Australian Mutual Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Half Share of spouses savings account (joint) — Australian Mutual Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Account — Commonwealth Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — Commonwealth Bank",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — Australian Mutual Bank",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Superannuation, Vanguard",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation, Australian Retirement Trust",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Daughter: Superannuation, TWU Super",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Son: Superannuation, Hostplus",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Salary, House of Representatives and Department of Climate Change, Energy and Water",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Salary, Sydney Water",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "My daughter is a part time employee of the Transport Workers Union (NSW)",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "My son is a part time waiter in a local cafe.",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-02-18"
+    },
+    {
+     "t": "My son is a part time Electorate Officer in the employ of Hon. Anoulack Chanthivong MP.",
+     "who": "children",
+     "src": "added",
+     "date": "2026-02-18",
+     "unsure": false
+    },
+    {
+     "t": "My wife has been employed by Liebherr Australia",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-06-24",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 12,
+   "others": [],
+   "entries": [
+    {
+     "t": "Since my last return I have received a signed cricket bat from Pat Cummins and a Taiaha from the Sydney Maere Collective.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "1) I have been conferred First Class Order of Zayed ll by the President of the United Arab Emirates. The citation reads: \"in recognition of his outstanding contributions and dedicated efforts toward the success of the 28th Conference of the Parties to the United Nations Framework Convention on Climate Change (COP28)\".",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-12",
+     "unsure": false
+    },
+    {
+     "t": "2) I have received a bottle of Amrut Whiskey from the Indian High Commissioner to Australia, His Excellency Gopal Baglay",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-12",
+     "unsure": false
+    },
+    {
+     "t": "3) I have received a bottle of Penfolds \"Rare Find\" red wine from the Assyrian Australian Association",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-12",
+     "unsure": false
+    },
+    {
+     "t": "4) I have received a pair of cuff links from the Mandaean Cultural Club",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-12",
+     "unsure": false
+    },
+    {
+     "t": "I received 2 complimentary tickets to the 2025 AFL Finals Series game between GWS Giants and Hawthorn on Saturday 6 September at the Engie Stadium in Sydney.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-12",
+     "unsure": false
+    },
+    {
+     "t": "I received two Turkish football jerseys, a tin of baclava and tin of pistachio nuts from the Minister for Climate of Turkiye, Murat Kurum.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-24",
+     "unsure": false
+    },
+    {
+     "t": "On Wednesday 5 August, I received a decorative vase, a box of sweets and two ties from the Deputy Climate Minister of Turkiye, Fatma Varank",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-13",
+     "unsure": false
+    },
+    {
+     "t": "On August 5, following a tour of carbon farming initiatives I stayed as guest of Mr Alasdair MacLeod at his home.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-13",
+     "unsure": false
+    },
+    {
+     "t": "I received a framed edition of Time Magazine, 24 April 1944 from the John Curtin Research Institute",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-07",
+     "unsure": false
+    },
+    {
+     "t": "I purchased two tickets to the John Farnham Tribute concert for Neck and Head Cancer Australia. On arrival at the concert we received an unsolicited upgrade in the tickets.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-07",
+     "unsure": false
+    },
+    {
+     "t": "I received office ornaments and mementos from Hon. Bhupinder Yadav, Minister for Environment and Climate Change of India, Hon. Pralhad Joshi, Minister for New and Renewable Energy of India, from Reliance Petroleum and from His Royal Highness Prince Abdulaziz, Minister of Energy of Saudi Arabia",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-07",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "On 26 and 27 September 2026 I was a guest of the government of the Kingdom of Saudi Arabia and my accommodation in Jeddah was provided by the Government of KSA.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-07",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 8,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Member, Australian Labor Party (NSW)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member, Australian Fabians",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member Fairfield RSL Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member Smithfield RSL Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member Blacktown Workers Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member Ulladulla/Shoalhaven Returned Ex-Services Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Patron, Matlese Community of NSW",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member, GWS Giants",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member, GWS Giants",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Members, GWS Giants",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Member, Qantas Chairmans Lounge",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member, Virgin Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member, Qantas Chairmans Lounge",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member, Virgin Club",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

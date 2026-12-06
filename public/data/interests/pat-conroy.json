@@ -1,0 +1,485 @@
+{
+ "name": "Pat Conroy",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/249127/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Warners Bay (owned 77.5 per cent by myself and my spouse with remaining 22.5 per cent owned by another relative) — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Kingston ACT — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Warners Bay (owned 77.5 per cent by my spouse and myself with remaining 22.5 per cent owned by another relative) — Residential",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mortgage on Warners Bay residential property (joint with spouse and relative who owns remaining share) — Greater Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on residential property, Kingston ACT — Greater Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on Warners Bay residential property (joint with myself and relative who owns remaining share) — Greater Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 3,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Transaction account - Electorate Office Account — Greater Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Offset accounts — Greater Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Transaction accounts — ME Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Offset account — Greater Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Transaction accounts — Greater Bank",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Account, Commonwealth Bank of Australia",
+     "who": "children",
+     "src": "added",
+     "date": "2026-03-12",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Superannuation - Australian Super",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Car",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation - Australian Super",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Food and board payments from lodger at Kingston residence",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Income as Lake Macquarie City Councillor",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 3,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Foxtel service provided in electorate office",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Complimentary Virgin and Qantas lounge memberships",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Complimentary Virgin and Qantas lounge memberships",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Received a decanter set and bourbon from US Secretary of Army.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-09",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 10,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Accepted tickets from the NRL to the Women's State of Origin at Newcastle Stadium, 29 May 2025. Accepted tickets for Australia vs Fiji at Newcastle Stadium, 6 July 2025, to support visit by Fiji Prime Minister Rabuka's attendance.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Accepted tickets for Australia vs British and Irish Lions at Stadium Australia, 2 August 2025",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Tickets to events as noted against 'Self' entries",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Tickets to events as noted against 'Self' entries",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Accepted tickets from the Sydney Roosters to the NRLW Preliminary Final, Gosford, 27 September 2025.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-09",
+     "unsure": false
+    },
+    {
+     "t": "Accepted tickets from the NRL to the NRL and NRLW Grand Finals, Sydney, 5 October 2025, to support visit by PNG PM Marape's and PNG Ministers' attendance.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-09",
+     "unsure": false
+    },
+    {
+     "t": "Tickets to events as noted against 'Self' entries.",
+     "who": "children",
+     "src": "added",
+     "date": "2025-10-09",
+     "unsure": false
+    },
+    {
+     "t": "Accepted tickets from the NRL to the Women's State of Origin, Newcastle, 30 April 2026.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-25",
+     "unsure": false
+    },
+    {
+     "t": "Tickets to the 30 April 2026 event as noted against 'Self' entry.",
+     "who": "children",
+     "src": "added",
+     "date": "2026-05-25",
+     "unsure": false
+    },
+    {
+     "t": "Accepted an invitation from the NRL for myself and guests to attend the NRL Magic Round at Suncorp Stadium in Brisbane in May 2026, attending with Ministers from PNG.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-29",
+     "unsure": false
+    },
+    {
+     "t": "Accepted tickets from Rugby Australia for myself and guests to attend the Ireland-Japan Nations Championship game in Newcastle on 11 July 2026.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-07",
+     "unsure": false
+    },
+    {
+     "t": "Qantas provided an upgrade on a flight from Los Angeles to Sydney on 1 August 2026.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-07",
+     "unsure": false
+    },
+    {
+     "t": "Tickets as noted against 'Self' to the Ireland-Japan game on 11 July 2026.",
+     "who": "children",
+     "src": "added",
+     "date": "2026-08-07",
+     "unsure": false
+    },
+    {
+     "t": "Accepted tickets from the ARLC for myself and guests to attend the NRLW and NRL Grand Finals in Sydney on 4 October, meeting with the ARLC on the Pacific Pathways program, and meeting with the visiting PNG delegation including Trade Minister Maru.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-03",
+     "unsure": false
+    },
+    {
+     "t": "Accepted tickets from the Australian Rugby Union for myself and a guest to attend the Wallabies vs All Blacks game (Bledisloe Cup) in Sydney on 17 October.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-03",
+     "unsure": false
+    },
+    {
+     "t": "Tickets for 4 October events, as noted against \"Self\".",
+     "who": "children",
+     "src": "added",
+     "date": "2026-11-03",
+     "unsure": false
+    },
+    {
+     "t": "Ticket for 17 October event, as noted against \"Self\".",
+     "who": "children",
+     "src": "added",
+     "date": "2026-11-03",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 14,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Australian Labor Party (Cardiff Branch)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "BHP Rifle Club – Honorary Vice President",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Filipino-Australian Society of the Hunter Valley – Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Redhead Surf Life Saving Club – Patron",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Speers Point Amateur Sailing Club – Patron",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Westlakes Access and Support – Patron",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Eastlakes U3A – Patron",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rotary Club of Belmont – Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Manufacturing Workers’ Union – Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Belmont RSL Sub Branch – Patron",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Southern Beaches Rugby Club – Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Belmont 16s – Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Cardiff RSL club – member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Doyalson RSL club – Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Labor Party (Cardiff Branch)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "NSW Nurses and Midwives’ Association",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Biddabah School P&C",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Lake Macquarie City Council",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Cardiff RSL club – member",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Club Macquarie – member",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Southern Beaches Rugby Club – Member",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Regals Hockey Club",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

@@ -1,0 +1,113 @@
+{
+  "_about": "Rules for the Super section. Every number here comes from the source named next to it. Update when the Remuneration Tribunal, Finance or the ATO change a figure; check.py re-checks the sums.",
+  "sources": {
+    "psa2004": {
+      "label": "Department of Finance - Overview of the Parliamentary Superannuation Act 2004",
+      "url": "https://www.finance.gov.au/government/superannuation/parliamentary-superannuation/overview-parliamentary-superannuation-act-2004"
+    },
+    "pcss_handbook": {
+      "label": "Department of Finance - PCSS Handbook (April 2026)",
+      "url": "https://www.finance.gov.au/sites/default/files/2026-04/pcss-handbook.pdf"
+    },
+    "determination": {
+      "label": "Remuneration Tribunal (Members of Parliament) Determination 2026, Part 6 (from 30 August 2026)",
+      "url": "https://www.remtribunal.gov.au/sites/default/files/2026-08/RT%20Members%20of%20Parliament%20determination%202026.PDF"
+    },
+    "sg": {
+      "label": "ATO - super guarantee rates (12% from 1 July 2025)",
+      "url": "https://www.ato.gov.au/tax-rates-and-codes/key-superannuation-rates-and-thresholds/super-guarantee"
+    },
+    "pcss_act": {
+      "label": "Parliamentary Contributory Superannuation Act 1948",
+      "url": "https://www.legislation.gov.au/C1948A00089/latest"
+    },
+    "psa_act": {
+      "label": "Parliamentary Superannuation Act 2004",
+      "url": "https://www.legislation.gov.au/C2004A01315/latest"
+    },
+    "pssap": {
+      "label": "CSC - PSSap: government employers pay at least 15.4% of super salary",
+      "url": "https://www.csc.gov.au/aboutpssap"
+    }
+  },
+  "psa2004": {
+    "rate_pct": 15.4,
+    "on": "total parliamentary salary (base salary plus any extra salary for a ministry or other paid office; not the electorate allowance)",
+    "source": "psa2004"
+  },
+  "sg": {
+    "rate_pct": 12,
+    "from": "2025-07-01",
+    "source": "sg"
+  },
+  "public_service": {
+    "rate_pct": 15.4,
+    "who": "federal public servants in PSSap",
+    "source": "pssap"
+  },
+  "pcss": {
+    "closed": "2004-10-09",
+    "excluded_portion_of_base": {
+      "amount": 49970,
+      "clause": "s 29",
+      "source": "determination"
+    },
+    "excluded_portion_of_office_salary_pct": {
+      "pct": 20,
+      "clause": "s 30 and s 31",
+      "source": "determination"
+    },
+    "pension_pct": {
+      "at_8_years": 50,
+      "per_extra_year": 2.5,
+      "max": 75,
+      "max_at_years": 18,
+      "para": "28",
+      "source": "pcss_handbook"
+    },
+    "qualifies": {
+      "text": "12 or more years' service, or forced out (lost preselection or their seat) after 8 years or three terms",
+      "para": "22",
+      "source": "pcss_handbook"
+    },
+    "office_pension": {
+      "pct_per_year": 6.25,
+      "cap_pct": 75,
+      "para": "31",
+      "source": "pcss_handbook"
+    },
+    "member_contribution_pct": {
+      "first_18_years": 11.5,
+      "after_18_years": 5.75,
+      "para": "11-12",
+      "source": "pcss_handbook"
+    },
+    "any_age_if_joined_before": {
+      "date": "2001-11-10",
+      "otherwise_age": 55,
+      "para": "73",
+      "source": "pcss_handbook"
+    },
+    "lump_sum": {
+      "max_share_pct": 50,
+      "factor_to_65": 10,
+      "less_per_month_over_65": "1/24",
+      "para": "59-60, Table 3",
+      "source": "pcss_handbook"
+    },
+    "spouse_share": {
+      "fraction": "five-sixths",
+      "para": "84, 89",
+      "source": "pcss_handbook"
+    },
+    "indexed": {
+      "text": "Rises whenever the scheme's salary rises (it is a percentage of that salary)",
+      "para": "106",
+      "source": "pcss_handbook"
+    },
+    "returning_member": {
+      "text": "A former member who comes back joins the 2004 scheme, and any old-scheme pension is paused while they sit",
+      "source": "psa2004"
+    }
+  }
+}

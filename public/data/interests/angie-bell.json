@@ -1,0 +1,447 @@
+{
+ "name": "Angie Bell",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/282981/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Miami Queensland — Residence",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "trusts",
+   "label": "Trusts",
+   "one": "trust",
+   "many": "trusts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Not appilcable",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Superannuation — Uni Super",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — Bank of Queensland",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation — Uni Super",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — Bank of Queensland",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Tenor Saxophone Selmer Mark VI",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Motor Vehicle",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 5,
+   "others": [],
+   "entries": [
+    {
+     "t": "Complimentary Foxtel services in Electorate Office",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Gold Coast Women in Business Ambassador Lapel Pin",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-17",
+     "unsure": false
+    },
+    {
+     "t": "FIFA World Cup Soccer Ball signed by goal keeper gifted by Football Australia\nSydney Swans signed 2026 Home Guernsey gifted by Sydney Swans\nSydney Premiere of Anastasia tickets x 2 - tickets provided by Crossroads Live\nAustralian Premiere of Sting in the Last Ship Musical tickets x 2 - tickets provided by QPAC\n2026 Australian Open Swimming Championships Gold Coast ticket x 1 and hospitality -tickets provided by Swimming Australia",
+     "who": "self",
+     "src": "added",
+     "date": "2026-04-22",
+     "unsure": false
+    },
+    {
+     "t": "Entry tickets to Movie World 4 Adults 2 children - gifted by Village Roadshow Theme Parks\n4 adults and 1 child Titans vs Raiders Game tickets including inner sanctum tour.",
+     "who": "self",
+     "src": "removal",
+     "removed": "2026-05-13",
+     "unsure": false
+    },
+    {
+     "t": "Entry tickets to Movie World 4 Adults 2 children 13 April - gifted by Village Roadshow Theme Parks\n4 adults and 1 child Titans vs Raiders Game 2 May 2026 tickets including inner sanctum tour gifted by Titans",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-13",
+     "unsure": false
+    },
+    {
+     "t": "28.08.2026 2 x tickets to GC Chinatown Year of the Horse Night Race gifted by GC Chinatown Association Inc\n19.09.2026 1 x ticket to The 2026 Gold Coast SUNS AFL Club Champion invited by Gold Coast SUNS\n29.09.2026 1 x ticket to Gold Coast Titans 2026 Club Awards. Invited by Gold Coast Titans",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-18",
+     "unsure": false
+    },
+    {
+     "t": "18/11/2026 - 1 x Ticket to Aria Awards\n21/11/2026 - 1 x Ticket to Gold Coast Business Excellence Awards",
+     "who": "self",
+     "src": "added",
+     "date": "2026-12-02",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 14,
+   "others": [],
+   "entries": [
+    {
+     "t": "Serving Our People Kollosche People's Ball",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "ACA Gala Dinner",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Titans vs Cowboys match and hospitality guest of Queensland Airports",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "12 April 2025 Australian Boardriders Battle 4 tickets and hospitality provided by Surfing Australia",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "27 April 2025 Gold Coast Suns match ticket and hospitality guest of Queensland Airports",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "31 May Serving our People Kollosche People's Ball. Guest of Serving Our People",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "7 June ACA Gala Dinner guest of ACA",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Accommodation upgrade The Star Sydney 1 night 10 April 2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-13",
+     "unsure": false
+    },
+    {
+     "t": "21.5.2026 Accommodation upgrade at Shangri-La Sydney",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-16",
+     "unsure": false
+    },
+    {
+     "t": "21.5.2026 Commonwealth Games Australia President’s dinner 2 tickets. Invited by Commonwealth Games Australia",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-16",
+     "unsure": false
+    },
+    {
+     "t": "22.5.2026 Victory in Business Luncheon 1 ticket. Invited by Melbourne Victory directors",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-16",
+     "unsure": false
+    },
+    {
+     "t": "23.5.2026 Tyrepower Tasmania Super 440 at Symmons Plains Raceway Launceston 2 tickets. Invited by V8 Supercars.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-16",
+     "unsure": false
+    },
+    {
+     "t": "5.6.2026 Gold Coast Suns lunch 1 ticket. Invited by Gold Coast Suns.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-16",
+     "unsure": false
+    },
+    {
+     "t": "17.5. 2026 Blues on Broadbeach tickets x 4 adults to Teskey Brothers. Tickets provided by Experience Gold Coast.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-16",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 20,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mermaid Beach Surf Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "North Burleigh Surf Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Golden Key Society",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Goodlife Health Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Southport Chamber of Commerce",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Gold Coast Central Chamber of Commerce",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "BMD Northcliffe Surf Club Vice Patron",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Southport Surf Life Saving Club Honorary Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Nobby Beach Surf Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Beyond Lounge",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Qantas Chairman's Lounge",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Impact Gold Coast Patron",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "SLSQ South Coast Branch Patron 2024-2025 Season",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "BMD Northcliffe Surf Life Saving Club Vice Patron",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Nerang RSL & Memorial Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Gold Coast Jazz & Blues Club Patron",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Broadbeach Surf Life Saving Club Vice President",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mermaid Beach Surf Club",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "North Burleigh Surf Club",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Burleigh Surf Club",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Tallebudgera Surf Club",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The National Trust",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Burleigh Golf Club Board of Directors member",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Beyond Lounge",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Goodlife Health Club",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Patron of the Surfers Paradise Rugby Union Club",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-01",
+     "unsure": false
+    },
+    {
+     "t": "Patron of the Gold Coast Women in Business",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-01",
+     "unsure": false
+    },
+    {
+     "t": "Honorary Vice President of Kurrawa SLSC",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-18",
+     "unsure": false
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

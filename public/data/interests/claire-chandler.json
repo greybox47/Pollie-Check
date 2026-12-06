@@ -1,0 +1,270 @@
+{
+ "name": "Claire Chandler",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/264449",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Residential property in Seven Mile Beach",
+     "who": null,
+     "src": "added",
+     "date": "2026-08-18",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 6,
+   "others": [],
+   "entries": [
+    {
+     "t": "National Australia Bank",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Telstra Corporation",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "BHP",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "South32",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Woodside",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Qantas Airways",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Mortgage on residential property, Commonwealth Bank of Australia",
+     "who": null,
+     "src": "added",
+     "date": "2026-08-18",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "National Australia Bank — Savings accounts x2",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Commonwealth Bank of Australia — Savings accounts x2",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Vanguard Investment Account",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation maintained with AustralianSuper",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Life and TPD insurance maintained with AustralianSuper",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Chairmans Lounge membership from Qantas",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Beyond Lounge membership from Virgin Australia",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Foxtel subscription for electorate office",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "1x ticket to the Press Gallery Midwinter Ball, provided by NewsCorp",
+     "who": null,
+     "src": "added",
+     "date": "2025-09-30",
+     "unsure": false
+    },
+    {
+     "t": "2x tickets to the Press Gallery Midwinter Ball, provided by Macquarie Bank",
+     "who": null,
+     "src": "added",
+     "date": "2026-08-18",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "officeHolderDonating",
+   "label": "Groups they hold office in or donate to",
+   "one": "group",
+   "many": "groups",
+   "count": 8,
+   "others": [],
+   "entries": [
+    {
+     "t": "Liberal Party of Australia Tasmanian Division (donation)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "CanTeen Australia (donation)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Female Football Initiative (donation)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "McGrath Foundation (donation)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Cremorne Bowls Club (sponsor and member)",
+     "who": null,
+     "src": "added",
+     "date": "2026-02-18",
+     "unsure": false
+    },
+    {
+     "t": "Dunalley Golf Club (sponsor)",
+     "who": null,
+     "src": "added",
+     "date": "2026-08-18",
+     "unsure": false
+    },
+    {
+     "t": "Tasmanian Youth Parliament (sponsor)",
+     "who": null,
+     "src": "added",
+     "date": "2026-08-18",
+     "unsure": false
+    },
+    {
+     "t": "City of Hobart Eisteddfod (sponsor)",
+     "who": null,
+     "src": "added",
+     "date": "2026-08-18",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 5,
+   "others": [],
+   "entries": [
+    {
+     "t": "Member, Royal Automobile Club of Tasmania",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member, Tasmania Devils Football Club",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member, Institute of Public Affairs",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member, Samuel Griffith Society",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member, Australian Monarchists League",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  }
+ ]
+}

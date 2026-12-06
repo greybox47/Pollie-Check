@@ -1,0 +1,396 @@
+{
+ "name": "Tom Venning",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/315434/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "South Melbourne — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Hawthorn — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Magil — Residential",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "FMG Fortescue",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2025-08-18"
+    },
+    {
+     "t": "VAS Vanguard Australian Shares",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2025-08-18"
+    },
+    {
+     "t": "F100 Betashares FTSE 100 ETF",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2025-08-18"
+    },
+    {
+     "t": "IVV Ishares S&P 500 ETF",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2025-08-18"
+    },
+    {
+     "t": "JBH JB HiFi",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2025-08-18"
+    },
+    {
+     "t": "WES Wesfarmers",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2025-08-18"
+    },
+    {
+     "t": "Media Sociale",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "2/6/26 - ETF, VAS.ASX purchased",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-09",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "registeredDirectorshipsOfCompanies",
+   "label": "Company directorships",
+   "one": "directorship",
+   "many": "directorships",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Media Sociale — Digital Marketing Services",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mortgage on property — National Australia Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on property — UBank (Part of National Australia Bank)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on property — Commonwealth Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 3,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings — NAB",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — HSBC Australia",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — CBA",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — CBA",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 3,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Income from investments - Investment property",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Income from investments - Investment property",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Shareholdings",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Income from investments - Investment property",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 15,
+   "others": [],
+   "entries": [
+    {
+     "t": "Access to Chairmans Lounge - QANTAS",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Access to Beyond Lounge - Virgin Australia",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "3 x cartons of beer from the Brewers Association - 09/10/2025",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-09",
+     "unsure": false
+    },
+    {
+     "t": "Invitation and tickets from Cricket Australia for the 3rd Day of Ashes Test at Adelaide Oval on Friday 19/12/2025",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-09",
+     "unsure": false
+    },
+    {
+     "t": "Invitation and tickets from Meat and Livestock Australia and Livestock SA for the Annual Industry Dinner at the Adelaide Convention Centre on Wednesday 19/11/2025",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-09",
+     "unsure": false
+    },
+    {
+     "t": "Invitation and tickets from The Spencer Gulf and West Coast Prawn Association for the Annual Industry Dinner at Victoria Park Social Club, Adelaide on Friday 07/11/2025",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-09",
+     "unsure": false
+    },
+    {
+     "t": "Invitation and tickets from BHP for their 140th Anniversary Dinner at The Edge, Federation Square, Melbourne on Wednesday 22/10/2025",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-09",
+     "unsure": false
+    },
+    {
+     "t": "Football Australia - World Cup ticket - MD2 Australia Vs United States 19/6/26",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-09",
+     "unsure": false
+    },
+    {
+     "t": "SANTOS Suite tickets - Adelaide v Carlton AFL 9/4/26",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-09",
+     "unsure": false
+    },
+    {
+     "t": "Crows Vs Richmond Chairman's Club, with Vincent Tarzia - 8/8/26",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-09",
+     "unsure": false
+    },
+    {
+     "t": "Spencer Gulf and West Coast Prawn Association Annual Dinner tickets x 2 (Member and Spouse), 23/10/2026, Port Lincoln",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-20",
+     "unsure": false
+    },
+    {
+     "t": "2026 Melbourne Cup (Member and Spouse)",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-20",
+     "unsure": false
+    },
+    {
+     "t": "2026 Whyalla Business and Tourism Awards Dinner, 1 ticket 30/10/2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-20",
+     "unsure": false
+    },
+    {
+     "t": "AHA National Board Luncheon presented by Treasury Wine Estates, 2/11/2026.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-20",
+     "unsure": false
+    },
+    {
+     "t": "AHA / SA Regional Luncheon 17/11/26",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-20",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "South Australian Cricket Association",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-20",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "Patron of the Wallaroo Pistol Club",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-20",
+     "unsure": false
+    },
+    {
+     "t": "Patron of the Maitland Rifle Club",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-20",
+     "unsure": false
+    },
+    {
+     "t": "Patron of the Wilmington Show",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-20",
+     "unsure": false
+    },
+    {
+     "t": "Patron of the Copper Coast Show",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-20",
+     "unsure": false
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

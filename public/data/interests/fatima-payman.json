@@ -1,0 +1,193 @@
+{
+ "name": "Fatima Payman",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/300707",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Nollamara, WA — Residential",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Gungahlin, ACT — Residential",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Landsdale - Residential",
+     "who": null,
+     "src": "added",
+     "date": "2026-07-28",
+     "unsure": false
+    },
+    {
+     "t": "Nollamara - Residential",
+     "who": null,
+     "src": "removal",
+     "removed": "2026-07-28",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Macquarie Bank — Mortgage on 2 Residential Properties",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "ANZ — Savings",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Australian Super",
+     "who": null,
+     "src": "added",
+     "date": "2026-03-24",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "Qantas Chairmans Lounge Membership - provider Qantas",
+     "who": null,
+     "src": "statement",
+     "removed": "2026-10-28"
+    },
+    {
+     "t": "Virgin Club Membership - provider Virgin",
+     "who": null,
+     "src": "statement",
+     "removed": "2026-10-28"
+    },
+    {
+     "t": "Triple J One Night Stand concert Busselton and backstage tour - provider Triple J radio station",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "2 tickets to Opening Night of Never Have I Ever - provider Black Swan State Theatre Company",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "2x Tickets to the Ashes West Test Day 2 - Cricket Australia",
+     "who": null,
+     "src": "added",
+     "date": "2025-12-04",
+     "unsure": false
+    },
+    {
+     "t": "Perth Airport parking card",
+     "who": null,
+     "src": "added",
+     "date": "2026-03-24",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "officeHolderDonating",
+   "label": "Groups they hold office in or donate to",
+   "one": "group",
+   "many": "groups",
+   "count": 9,
+   "others": [],
+   "entries": [
+    {
+     "t": "Bravehearts Foundation Ltd - Donation",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Punters Politics - Donation",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "United Workers Union - Membership",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Australia's Voice - Membership",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Muslims Women Support Centre - Donation",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "OnePath Network - Donation",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Safe Steps Family Violence Response Centre - Donation",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "MUA Youth Charity Event for APHEDA - Donation",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Phoenix Support & Advocacy Service Inc. - Donation \nTogether for Treaty - Donation \nCollective Shout - Donation",
+     "who": null,
+     "src": "added",
+     "date": "2026-03-24",
+     "unsure": false
+    }
+   ]
+  }
+ ]
+}

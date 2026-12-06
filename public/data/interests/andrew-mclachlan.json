@@ -1,0 +1,444 @@
+{
+ "name": "Andrew McLachlan",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/287062",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 22,
+   "others": [],
+   "entries": [
+    {
+     "t": "BetaShares NASDAQ 100 ETF- Currency Hedged",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "IHVV – Ishares S&P 500 AUD Hedged ETF",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Betashares Australia 200 ETF",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Resources Fund and Betashares Wisdomtree Japan ETF",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "WAM Microcap Listed Investment Company",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Vanguard MSCI Index International Shares (Hedged) ETF",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Global X Artificial Intelligence ETF",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "SPDR 200 Resources ETF",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "VanEck Australian Floating Rate ETF",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "BetaShares Australian",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Apostle Dundas Global Equity Fund",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "JPMorgan Equity Premium",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "L1 Long Short Fund Limited",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "BetaShares Australian Bank Senior Floating Rate Bond ETF",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "VanEck Vectors Aus Subordinated",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Vanguard Australian Corporate",
+     "who": null,
+     "src": "statement",
+     "removed": "2025-09-29"
+    },
+    {
+     "t": "Vanguard Australian Property Securities",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Vanguard Australian Government",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Vanguard MSCI Australian Small Companies",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "WCM Quality Global Growth Fund",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "WAM Leaders Limited",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "SFIF  - Seed Financial Income Fund Active ETF",
+     "who": null,
+     "src": "added",
+     "date": "2025-10-28",
+     "unsure": false
+    },
+    {
+     "t": "HJPN   - Betashares Japan Currency Hedged ETF",
+     "who": null,
+     "src": "removal",
+     "removed": "2025-10-28",
+     "unsure": false
+    },
+    {
+     "t": "LGF - L1 GOLD FUND LIMITED",
+     "who": null,
+     "src": "added",
+     "date": "2026-07-06",
+     "unsure": false
+    },
+    {
+     "t": "L1 Global Long Short Fund (GLS)",
+     "who": null,
+     "src": "added",
+     "date": "2026-10-19",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "trusts",
+   "label": "Trusts",
+   "one": "trust",
+   "many": "trusts",
+   "count": 5,
+   "others": [],
+   "entries": [
+    {
+     "t": "Beneficiary and spouse — Lockhart Superannuation Fund — Superannuation (as trustee)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "In beneficiary class — Michielin Family Trust — Superannuation (as trustee)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "In beneficiary class — Michielin Family Trust — Family Investment",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "In beneficiary class — McLachlan Family Trust — Family Investment",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Beneficiary — Lockhart Superannuation Fund — Superannuation",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 6,
+   "others": [],
+   "entries": [
+    {
+     "t": "Bank SA — Credit Card",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "NAB — Credit Card",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "AMEX — Credit Card",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "NAB — Personal guarantee",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Bank SA — Personal loan",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Bank SA — Personal guarantee",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "Macquarie — Macquarie Cash Management Account",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "ANZ — Term Deposit",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "NAB — Bank Account",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Bank SA — Bank Account",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Life Insurance",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Motor Vehicles",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Business Income",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Rug - Afghan Community Leaders",
+     "who": null,
+     "src": "added",
+     "date": "2025-09-09",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "Virgin Australia Lounge Membership",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Qantas Lounge Membership",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Cricket Australia - Ticket & Hospitality",
+     "who": null,
+     "src": "added",
+     "date": "2025-12-15",
+     "unsure": false
+    },
+    {
+     "t": "The Guardian - Mid-Winter Ball Ticket",
+     "who": null,
+     "src": "added",
+     "date": "2026-07-06",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "officeHolderDonating",
+   "label": "Groups they hold office in or donate to",
+   "one": "group",
+   "many": "groups",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "Legacy Australia",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Walk for a Veteran",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Adelaide University Rugby Club",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Liberal Party SA",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 11,
+   "others": [],
+   "entries": [
+    {
+     "t": "WRP Legal & Advisory",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Law Foundation of SA",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "St Peter's College",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "RSL",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "The Tax Institute",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "FINSIA",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "The Law Society of South Australia",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "St John Ambulance",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Legacy",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Scottish Associations of South Australia",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Walk for a Veteran",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  }
+ ]
+}

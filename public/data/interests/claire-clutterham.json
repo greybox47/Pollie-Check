@@ -1,0 +1,377 @@
+{
+ "name": "Claire Clutterham",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/316101/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 3,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Grange, SA — Investment",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Joslin, SA — Residential",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Investment property in the suburb of Millswood - Adelaide, South Australia purchased on 13 November 2025.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-14",
+     "unsure": false
+    },
+    {
+     "t": "Residential property at Barton, purchased on 16 March 2026.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-17",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "SMSF",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "trusts",
+   "label": "Trusts",
+   "one": "trust",
+   "many": "trusts",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Pudney Family Superannuation Fund — Superannuation — Beneficiary",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "registeredDirectorshipsOfCompanies",
+   "label": "Company directorships",
+   "one": "directorship",
+   "many": "directorships",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Non-Executive Director of the Royal Flying Doctor Service (SA/NT). — Aero-medical retrieval and primary healthcare services",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2025-08-08"
+    },
+    {
+     "t": "Non-Executive Director of the East Waste Management Authority. — Waste management & collection",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2025-08-08"
+    },
+    {
+     "t": "Non-Executive Director of South Australia Little Athletics Association — Facilitation of junior athletics training and competitions",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Non-Executive Director of the Wilderness School Council of Governors — School management",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "investments",
+   "label": "Investments",
+   "one": "investment",
+   "many": "investments",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "High Conviction Fund — Magellan",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "High Conviction Fund — Magellan",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mortgage on residential property — Macquarie Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 3,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings accounts — Macquarie Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings accounts — Bendigo Adelaide Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Inactive savings accounts — ING",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings accounts — Macquarie Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings accounts — National Australia Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Rental income",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Income from investments set out above",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Income from investments set out above",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Income from employment",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 8,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Two tickets to the Suncorp Superleague Netball Grand Final including two tickets to the pre-game function on 2 August 2025",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "QANTAS Chairman's Club membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Australia Beyond membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Australia Beyond membership",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Ticket to the Mid Winter Ball (Endeavour Group)",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-15",
+     "unsure": false
+    },
+    {
+     "t": "Ticket to the Mid Winter Ball (Endeavour Group)",
+     "who": "partner",
+     "src": "added",
+     "date": "2025-09-15",
+     "unsure": false,
+     "removed": "2025-09-15"
+    },
+    {
+     "t": "Ticket to The Hospital Research Foundation 60th Anniversary Celebration",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-15",
+     "unsure": false
+    },
+    {
+     "t": "Ticket to The Hospital Research Foundation 60th Anniversary Celebration",
+     "who": "partner",
+     "src": "added",
+     "date": "2025-09-15",
+     "unsure": false,
+     "removed": "2025-09-15"
+    },
+    {
+     "t": "Two bottles of perfume / cologne gifted by a constituent on 13 October 2025",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-14",
+     "unsure": false
+    },
+    {
+     "t": "Two tickets to the pre-game function and then the match between Adelaide Thunderbirds v Queensland Firebirds on Saturday, 2 May 2026, through Netball SA.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-05",
+     "unsure": false
+    },
+    {
+     "t": "Two tickets to the Gather Round Long Lunch, held on Saturday, 11 April 2026, through the Norwood, Payneham and St Peters Council",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-05",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "One ticket to Mid-Winter Ball 2026 from the ABC",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-03",
+     "unsure": false
+    },
+    {
+     "t": "One ticket to the SANFL Grand Final pre-game function and game (20 September 2026)",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-16",
+     "unsure": false
+    },
+    {
+     "t": "One ticket to the SANFL Grand Final pre-game function and game (20 September 2026)",
+     "who": "partner",
+     "src": "removal",
+     "removed": "2026-10-16",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Constitutional Member of the Royal Flying Doctor Service (SA/NT)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

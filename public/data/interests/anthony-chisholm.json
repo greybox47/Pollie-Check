@@ -1,0 +1,329 @@
+{
+ "name": "Anthony Chisholm",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/39801",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Wavell Heights — Residential joint with spouse",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "NAB — Mortgage on residential property joint with spouse",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Commonwealth Bank — Credit cards x 2 joint with spouse",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "Commonwealth Bank — Savings account joint with spouse",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Commonwealth Bank — Savings account joint with spouse",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "NAB — Savings account joint with spouse",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Macquarie Bank — Savings account joint with spouse",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Aust Retirement Trust Superannuation account",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage Insurance joint with spouse - Australian Life",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "2022 Toyota Rav 4 joint with spouse",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Foxtel subscription - Electorate Office",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 22,
+   "others": [],
+   "entries": [
+    {
+     "t": "Virgin Australia Beyond Membership",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Qantas Chairmans Lounge membership",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "2 x tickets and hospitality at Queensland Cricket Foundation Race Day, Eagle Farm, Brisbane on Saturday 19 July 2025, guest of Queensland Cricket",
+     "who": null,
+     "src": "added",
+     "date": "2025-08-19",
+     "unsure": false
+    },
+    {
+     "t": "2 x tickets and hospitality for Brisbane Broncos vs Parramatta Eels at Suncorp Stadium, Brisbane on Friday 25 July 2025, guest of Brisbane Broncos",
+     "who": null,
+     "src": "added",
+     "date": "2025-08-19",
+     "unsure": false
+    },
+    {
+     "t": "2 x tickets and hospitality for British & Irish Lions tour match against the Wallabies at Suncorp Stadium, Brisbane on 19 July 2025, guest of Diageo Australia",
+     "who": null,
+     "src": "added",
+     "date": "2025-08-19",
+     "unsure": false
+    },
+    {
+     "t": "1 x ticket and hospitality to Federal Press Gallery Mid-Winter Ball, APH Canberra on Wednesday 27 August 2025, guest of Lion",
+     "who": null,
+     "src": "added",
+     "date": "2025-09-22",
+     "unsure": false
+    },
+    {
+     "t": "2 x tickets and hospitality to the AFL Second Semi Final Brisbane Lions vs Gold Coast Suns on Saturday 13 September 2025 at The Gabba, Brisbane, QLD, guest of AFL",
+     "who": null,
+     "src": "added",
+     "date": "2025-10-23",
+     "unsure": false
+    },
+    {
+     "t": "2 x tickets and hospitality to the NRL Final Series - NRLW Brisbane Broncos vs Newcastle Knights and NRL Brisbane Broncos vs Penrith Panthers on Sunday 28 September 2025 at Suncorp Stadium, Brisbane, QLD, guest of NRL",
+     "who": null,
+     "src": "added",
+     "date": "2025-10-23",
+     "unsure": false
+    },
+    {
+     "t": "4 x tickets and hospitality at Victoria Derby Day on Saturday 1 November 2025 at Flemington Racecourse, Melbourne, guest of Tabcorp",
+     "who": null,
+     "src": "added",
+     "date": "2025-12-01",
+     "unsure": false
+    },
+    {
+     "t": "2 x ticket and hospitality at Day 3 of the NRMA Insurance Ashes Day-Night Test between Australia and England at The Gabba, Brisbane, Queensland on Saturday 6 December 2025, guest of Cricket Australia",
+     "who": null,
+     "src": "added",
+     "date": "2025-12-19",
+     "unsure": false
+    },
+    {
+     "t": "1 x ticket and hospitality to AC/DC Concert on 14 December 2025 at Suncorp Stadium, Brisbane, Queensland, guest of Anacta",
+     "who": null,
+     "src": "added",
+     "date": "2026-01-13",
+     "unsure": false
+    },
+    {
+     "t": "4 x tickets and hospitality to TAB Magic Millions Race Day on 17 January 2026, Gold Coast, Queensland, guest of Tabcorp",
+     "who": null,
+     "src": "added",
+     "date": "2026-02-03",
+     "unsure": false
+    },
+    {
+     "t": "2 x tickets and hospitality to AFL March, Brisbane Lions vs Western Bulldogs, on Saturday 7 March 2026 at The Gabba, Brisbane, courtesy of Brisbane Lions",
+     "who": null,
+     "src": "added",
+     "date": "2026-03-27",
+     "unsure": false
+    },
+    {
+     "t": "2 x tickets and hospitality for Round 5 of the 2026 Telstra NRL Premiership Season, Gold Coast Titans vs Brisbane Broncos, on Saturday 4 April 2026 at Robina, QLD, guest of Gold Coast Titans",
+     "who": null,
+     "src": "added",
+     "date": "2026-04-20",
+     "unsure": false
+    },
+    {
+     "t": "2 x tickets and hospitality at AFL Round 9, Brisbane Lions vs Carlton on Saturday 8 May 2026 at the Gabba, Brisbane, courtesy of Brisbane Lions",
+     "who": null,
+     "src": "added",
+     "date": "2026-05-29",
+     "unsure": false
+    },
+    {
+     "t": "4 x tickets and hospitality to NRL Magic Round Day 2 on Saturday 16 May 2026, Suncorp Stadium, Brisbane, Queensland courtesy of NRL",
+     "who": null,
+     "src": "added",
+     "date": "2026-06-03",
+     "unsure": false
+    },
+    {
+     "t": "2 x tickets and hospitality to Ladbrokes Stradbroke Day Committee Function on Saturday 13 June 2026 at Eagle Farm Racecourse, Brisbane, QLD, guest of Brisbane Racing Club",
+     "who": null,
+     "src": "added",
+     "date": "2026-07-03",
+     "unsure": false
+    },
+    {
+     "t": "6 x Tickets and Hospitality to AFL Round 20, Adelaide Crows vs Collingwood on Thursday 23 July 2026 at The Adelaide Oval, Adelaide - Courtesy of the Adelaide Crows.",
+     "who": null,
+     "src": "added",
+     "date": "2026-08-29",
+     "unsure": false
+    },
+    {
+     "t": "2 x Tickets and Hospitality to NRL Round 26, Broncos vs Storm on Thursday 27 August 2026 at Suncorp Stadium Brisbane - Courtesy of The Brisbane Broncos.",
+     "who": null,
+     "src": "added",
+     "date": "2026-08-29",
+     "unsure": false
+    },
+    {
+     "t": "Tickets and hospitality to the 2026 AFL Grand Final, Brisbane Lions vs Fremantle Dockers, 26 September 2026, MCG Melbourne, courtesy of AFL.",
+     "who": null,
+     "src": "added",
+     "date": "2026-10-16",
+     "unsure": false
+    },
+    {
+     "t": "Feedlot Tour with Stanbroke - visiting Bottle Tree Feedlot and Rangers Feedlot on private plane with hospitality.",
+     "who": null,
+     "src": "added",
+     "date": "2026-10-16",
+     "unsure": false
+    },
+    {
+     "t": "Ticket to the Foo Fighters Concert, Thursday 05 November 2026, Suncorp Stadium, Brisbane courtesy of ANACTA",
+     "who": null,
+     "src": "added",
+     "date": "2026-11-09",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "officeHolderDonating",
+   "label": "Groups they hold office in or donate to",
+   "one": "group",
+   "many": "groups",
+   "count": 6,
+   "others": [],
+   "entries": [
+    {
+     "t": "Membership Australian Workers Union",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Membership Australian Labor Party",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member & doner - NIRAN",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member & Doner - St Vincent de Paul",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member - Brisbane Broncos",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member - Carlton Football Club",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Medibank Policy Holder",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  }
+ ]
+}

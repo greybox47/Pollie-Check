@@ -1,0 +1,203 @@
+{
+ "name": "Malarndirri McCarthy",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/122087",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 8,
+   "others": [],
+   "entries": [
+    {
+     "t": "Nightcliff, NT (Co-owned with spouse) — Residential",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Larrakeyah, NT (Co-owned with spouse) — Investment",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Claimant for land claims in progress under the Aboriginal Land Rights (Northern Territory) Act 1976. Claims relate to all or part of the claim areas in the following reports by the Aboriginal Land Commissioner: McArthur River Region Land Claim (No. 184) and part of Manangoora Region Land Claim (No. 185); and Lorella Region Land Claim (No. 199) and part of Maria Island Region Land Claim (No. 198). In these reports, the Commissioner made recommendations to the Minister to grant the land claimed. — Traditional Owner",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Traditional Aboriginal Owner (as defined in the ALRA) for Vanderlin Island (Wurralibi Aboriginal Land Trust), as recorded by the Northern Land Council, NT. — Traditional Owner",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Holder of beneficial interest in the Narwinbi Aboriginal Land Trust (‘Borroloola Commons’), as recorded by the Northern Land Council, NT. — Traditional Owner",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Second Generation Jungkayi (‘custodian’ for mother’s country), for Wuyaliya Country, Southwest Island, NT (Wurrabili Aboriginal Land Trust) — Traditional Owner",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Jungkayi (‘custodian’) for the Emu Dreaming and country called Ngalamja. This country is on 7 Emu Station, NT. — Traditional Owner",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Location: Russell Lea, NSW 2046\nPurpose for which owned: Inheritance",
+     "who": null,
+     "src": "added",
+     "date": "2026-10-30",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Commonwealth Bank — Mortgage on investment property - Larrakeyah, NT (Co-owned with spouse)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Commonwealth Bank — Mortgage on residence - Nightcliff, NT (Co-owned with spouse)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Commonwealth Bank — Personal loan",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Commonwealth Bank — Savings account - Declared on original statement lodged by Senator McCarthy on 19 August 2025. This was not published due to technical issues in the APH Register system.",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "ANZ — Savings account (3) - Declared on original statement lodged by Senator McCarthy on 19 August 2025. This was not published due to technical issues in the APH Register system.",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Club Wyndham South Pacific - vacation credits",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation - Public Sector Superannuation Accumulation Plan",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Rent from investment property (Larrakeyah, NT)",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "McKinnon Institute Leadership course at Adelaide Hills (previously declared)",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Qantas Chairman's Lounge membership - Declared on original statement lodged by Senator McCarthy on 19 August 2025. This was not published due to technical issues in the APH Register system.",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Australia's The Club membership - Declared on original statement lodged by Senator McCarthy on 19 August 2025. This was not published due to technical issues in the APH Register system.",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "4 x tickets to the Country to Couture show on 2/8/2026 guest of Darwin Aboriginal Art Fair",
+     "who": null,
+     "src": "added",
+     "date": "2026-09-04",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "officeHolderDonating",
+   "label": "Groups they hold office in or donate to",
+   "one": "group",
+   "many": "groups",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Australian Labor Party NT Branch",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Emily's List Australia",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  }
+ ]
+}

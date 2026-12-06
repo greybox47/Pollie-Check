@@ -1,0 +1,191 @@
+{
+ "name": "Michelle Ananda-Rajah",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/290544",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 6,
+   "others": [],
+   "entries": [
+    {
+     "t": "Indi, Vic — Residential/investment",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Beaumaris, Tas — Residential/investment",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "North Melbourne, Vic — Residential/investment",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Melbourne, VIC — Residential/investment",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Carlton, VIC — Residential/investment",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Brisbane, QLD — Residential/investment",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "ANZ, Arena REIT, Beta shares Asia ETF, BHP. CBA, Cochlear, CSL. Vaneck Vectors MSCI Multi emerging markets, Vaneck Vectors Inter sustainable, Beta shares Glb Sustainability Ldrs ETF, Beta shares Aus Pot Diversifier ETF, Fidelity Global Emerging Markets Fund, GWA Group Ltd, Betashares Japan ETF/ Global Qlty Leaders ETF, Magellan Infra Fund ETF, NAB, Vaneck Vectors MSCI World Ex Aus ETF/ Int Small Comp Qty ETF,",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Betashares S7P 500 Equal Weight ETF, ramsay Healthcare Ltd, Resmed Inc, VanEck Vectors Aus Subordinated Debt ETF, Gloabl X Morningstar Global Tech ETF, Vanguard Eth Consc Int Shares Index ET, Vanguard Eth Consc Int Shares Index ETF/ All world Ex-US Shares Index ETF, VanEck Vecotrs MSCI Int Value ETF, Westpac, Wesfarmers Ltd, Woolworths, Broadcom",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "trusts",
+   "label": "Trusts",
+   "one": "trust",
+   "many": "trusts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Joint beneficiary — Justice Family Trust — Discretionary trust associated with spouse's work",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Joint beneficiary — Hugo Ash Pty Ltd — Corporate trustee for Justice Family Trust",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "investments",
+   "label": "Investments",
+   "one": "investment",
+   "many": "investments",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Managed Investments in SMSF: Dimensional global bond trust, Dimensional Glb  Sustainability Hedge/ Global Small Company Trust/Aust Sustainability Trust; Neuberger Berman Global High Yield Fund, Vanguard Australian Share Index Fund, Vanguard Emerg Market Shares Index Fund — Managed Investments",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Westpac, NAB — Mortgage",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "CBA — Savings",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Macquarie CMA — Superannuation (SMSF)",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "rental income",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Outbound flight from Melbourne, internal travel within UK and Europe, accommodation and hospitality for an industry delegation on digital and AI sovereignty approaches across Europe from 1 to 14 November 2026, courtesy of Commpete.",
+     "who": null,
+     "src": "added",
+     "date": "2026-11-17",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Member Chairman's Lounge Qantas",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "APHRA paying member",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  }
+ ]
+}

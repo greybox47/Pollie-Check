@@ -1,0 +1,503 @@
+{
+ "name": "Tim Wilson",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/IMW/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "City of Melbourne — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mornington Peninsula Shire — Investment",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "City of Melbourne — Residential",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mornington Peninsula Shire — Investment",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "VGS, VBS, BBOZ, RAIZ Aggressive, Dynamic Sunrise Pty Ltd, Bolger-Wilson Investments Pty Ltd (investment trust).",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-03-05"
+    },
+    {
+     "t": "Dynamic Sunrise Pty Ltd, Bolger-Wilson Investments Pty Ltd (investment trust).",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "ASX: GLDN, IOO, NDQ, NUGG, WLE",
+     "who": "self",
+     "src": "added",
+     "date": "2026-02-15",
+     "unsure": false
+    },
+    {
+     "t": "GWTH",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-05",
+     "unsure": false
+    },
+    {
+     "t": "BGBL",
+     "who": "self",
+     "src": "removal",
+     "removed": "2026-04-16",
+     "unsure": false
+    },
+    {
+     "t": "VTS",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-23",
+     "unsure": false
+    },
+    {
+     "t": "VBS",
+     "who": "self",
+     "src": "removal",
+     "removed": "2026-08-06",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "trusts",
+   "label": "Trusts",
+   "one": "trust",
+   "many": "trusts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Bolger-Wilson Investments Pty Ltd — Investment Trust — 50 per cent",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Wilson-Bolger Superannuation — SMSF — 50 per cent",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Bolger-Wilson Investments Pty Ltd — Investment Trust — 50 per cent",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Wilson-Bolger Superannuation — SMSF — 50 per cent",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "registeredDirectorshipsOfCompanies",
+   "label": "Company directorships",
+   "one": "directorship",
+   "many": "directorships",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Dynamic Sunrise Pty Ltd — Holding company",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Bolger-Wilson Investments Pty Ltd — Investment Trust",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Dynamic Sunrise Pty Ltd — Holding company",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Bolger-Wilson Investments Pty Ltd — Investment Trust",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mortgage — Commonwealth Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Credit card — Commonwealth Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage — Commonwealth Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Credit card — Commonwealth Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings accounts — Bank of Melbourne",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings accounts — Commonwealth Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings accounts — Bank of Melbourne",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings accounts — Commonwealth Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "2 x motor vehicles",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "2 x paintings",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "1 x photograph",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "1 motor vehicle",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "1 x motor vehicle",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-02-15",
+     "unsure": false
+    },
+    {
+     "t": "1 x motor vehicle",
+     "who": "self",
+     "src": "removal",
+     "removed": "2026-02-15",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Payments and royalties from copyrighted works",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Salary",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 9,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Virgin Beyond Lounge, Gin from DIAGEO, Wine from Endeavour for office opening.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Beyond Lounge",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "1. Attendance at Caulfield Guineas, Sportsbet\n2. Attendance at Caulfield Cup, Melbourne Racing Club\n3. Attendance at Derby Day, Asahi & Nine\n4. McKinnon Institute International Scholarship to attend Executive Program: Leading in Artificial Intelligence: Exploring Technology and Policy at Harvard Kennedy School July 2026",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-10",
+     "unsure": false
+    },
+    {
+     "t": "1. Attendance at Caulfield Guineas, Sportsbet\n2. Attendance at Caulfield Cup, Melbourne Racing Club\n3. Attendance at Derby Day, Asahi & Nine",
+     "who": "partner",
+     "src": "added",
+     "date": "2025-11-10",
+     "unsure": false,
+     "removed": "2025-11-10"
+    },
+    {
+     "t": "Tickets to to Sammy J's 'Hero Complex' at Melbourne Comedy Festival",
+     "who": "self",
+     "src": "added",
+     "date": "2026-04-16",
+     "unsure": false
+    },
+    {
+     "t": "Ticket to President's Club for Melbourne v St Kilda from Driver's Depot",
+     "who": "self",
+     "src": "added",
+     "date": "2026-04-16",
+     "unsure": false
+    },
+    {
+     "t": "Ticket to to Sammy J's 'Hero Complex' at Melbourne Comedy Festival",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-04-16",
+     "unsure": false
+    },
+    {
+     "t": "Ticket to President's Club for Melbourne v St Kilda from Driver's Depot",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-04-16",
+     "unsure": false
+    },
+    {
+     "t": "Guest Speaker membership: National Press Club",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-23",
+     "unsure": false,
+     "removed": "2026-06-23"
+    },
+    {
+     "t": "Ticket to Midwinter Ball from FreeTV Australia",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-06",
+     "unsure": false
+    },
+    {
+     "t": "Framed David Rowe AFR cartoon from John Short",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-14",
+     "unsure": false
+    },
+    {
+     "t": "Attendance at President's dinner courtesy of the AFL to watch the tragic end to the Mighty Melbourne Demon's 2026 season.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-09",
+     "unsure": false
+    },
+    {
+     "t": "Attendance at President's dinner courtesy of the AFL to watch the tragic end to the Mighty Melbourne Demon's 2026 season.",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-09-09",
+     "unsure": false
+    },
+    {
+     "t": "Entry and attendance at Derby Day for the Melbourne Cup Carnival courtesy of Don Julio, Mumm, TAB and Asahi",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-30",
+     "unsure": false
+    },
+    {
+     "t": "Attendance at the Melbourne Racing Club Committee Room for Caulfield Cup",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-30",
+     "unsure": false
+    },
+    {
+     "t": "Entry and attendance at Derby Day for the Melbourne Cup Carnival courtesy of Don Julio, Mumm, TAB and Asahi",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-10-30",
+     "unsure": false
+    },
+    {
+     "t": "Attendance at the Melbourne Racing Club Committee Room for Caulfield Cup",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-10-30",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Liberal Party of Australia (Victorian Division), Melbourne Cricket Club, Melbourne Football Club, Sandringham Yacht Club, RACV Club, Royal Brighton Yacht Club, Royal South Yarra Tennis Club, Sorrento Sailing Couta Boat Club.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Liberal Party of Australia (Victorian Division), Melbourne Cricket Club, Melbourne Football Club, RACV Club, Royal South Yarra Tennis Club, Sorrento Sailing Couta Boat Club and Victorian Institute of Teaching.",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Berrima District Credit Union (BDCU) Limited",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-30",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "PhD scholarship, RMIT University (expires November 2025)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

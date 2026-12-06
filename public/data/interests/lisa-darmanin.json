@@ -1,0 +1,181 @@
+{
+ "name": "Lisa Darmanin",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/301128",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Geelong, VIC — Investment",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Glenroy, VIC — Residential",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Kingston, ACT — Residential",
+     "who": null,
+     "src": "statement",
+     "removed": "2025-11-18"
+    },
+    {
+     "t": "Kingston, ACT - purpose investment",
+     "who": null,
+     "src": "added",
+     "date": "2025-11-18",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Bendigo Bank — Mortgage offset account",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Vision Super — Superannuation",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Rental from investment property",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Qantas Chairmans Lounge membership",
+     "who": null,
+     "src": "added",
+     "date": "2025-08-12",
+     "unsure": false
+    },
+    {
+     "t": "Registration for Women Deliver 2026 from Australian Parliamentary Friends of Population and Development (APGPD) Family Planning Australia, value $950 USD",
+     "who": null,
+     "src": "added",
+     "date": "2026-04-14",
+     "unsure": false
+    },
+    {
+     "t": "15 November 2026 - economy ticket on QF1560 Canberra to Melbourne was upgraded to business seat at the gate, due to airline having oversold economy fares. The upgrade was unsolicited.",
+     "who": null,
+     "src": "added",
+     "date": "2026-11-15",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Return flights, accommodation and some hospitality to participate in the Fourth Berlin Forum on Political Communication, 29 June to 1 July 2025 in Berlin, Germany, courtesy of Friedrich Ebert Stiftung (foundation).",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "On 31 August 2025, I boarded Qantas flight QF1278 Canberra to Melbourne, booked as an economy fare. Prior to boarding, my seat was upgraded to business fare. The upgrade was unsolicited.",
+     "who": null,
+     "src": "added",
+     "date": "2025-09-01",
+     "unsure": false
+    },
+    {
+     "t": "Self - Airfares and accommodation to participate in ICA US/UK/EU Study Tour  (29 September – 7 October 2026) provided by the Insurance Council of Australia (ICA).",
+     "who": null,
+     "src": "added",
+     "date": "2026-10-19",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "officeHolderDonating",
+   "label": "Groups they hold office in or donate to",
+   "one": "group",
+   "many": "groups",
+   "count": 6,
+   "others": [],
+   "entries": [
+    {
+     "t": "Australian Services Union - Vic/Tas Authorities & Services Branch Member",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "EMILY's List Australia - Angel Member",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "APHEDA - Union Aid Abroad Donor",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Labor Party - Donor",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "VTHC Choir",
+     "who": null,
+     "src": "added",
+     "date": "2025-11-18",
+     "unsure": false
+    },
+    {
+     "t": "Bakehouse Studios",
+     "who": null,
+     "src": "added",
+     "date": "2025-11-18",
+     "unsure": false
+    }
+   ]
+  }
+ ]
+}

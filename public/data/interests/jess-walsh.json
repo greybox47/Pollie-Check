@@ -1,0 +1,174 @@
+{
+ "name": "Jess Walsh",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/252157",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "South Gippsland, Victoria — Residential",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Melbourne, Victoria — Residential",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Byron Bay, NSW — Investment",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Bendigo Bank — Mortgage - Investment Property",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Bendigo Bank — Mortgage - Residential Property",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Bendigo Bank — Mortgage offset accounts (2)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Bankfirst — Transactions",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Bendigo Bank — Transactions",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Superannuation",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Rent - investment property",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "The Pharmacy Guild giftbag including a first aid kit, notebook, bag of jelly beans, lip balms, ballpoint pens, a 285mL glass keep cup - Cost unknown",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Airline Lounge Memberships (Qantas, Virgin, Rex)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "National Press Club Address - Guest of Moderna - Treasurer Jim Chalmers, 26 March 2025",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "officeHolderDonating",
+   "label": "Groups they hold office in or donate to",
+   "one": "group",
+   "many": "groups",
+   "count": 6,
+   "others": [],
+   "entries": [
+    {
+     "t": "Member - United Workers Union",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member and Donor - Australian Labor Party",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member - Emilys List",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Donor - Asylum Seekers Resource Centre",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Donor - Lost Dogs Home",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member - Women in Super",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  }
+ ]
+}

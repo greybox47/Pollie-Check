@@ -1,0 +1,217 @@
+{
+ "name": "Charlotte Walker",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/316818",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "HECS debt",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "BankSA — Savings",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Westpac — Savings",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Industry superannuation",
+     "who": null,
+     "src": "statement",
+     "removed": "2026-06-09"
+    },
+    {
+     "t": "Super-HESTA",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "An Automated External Defibrillator courtesy of St John. The defibrillator was donated to the South Australian Country Women's Association Ligurian Ladies on Kangaroo Island.",
+     "who": null,
+     "src": "added",
+     "date": "2026-10-26",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 8,
+   "others": [],
+   "entries": [
+    {
+     "t": "2 tickets to One Day International Cricket Match - Australia v India - on 23/10/2025 courtesy of Westpac.",
+     "who": null,
+     "src": "added",
+     "date": "2025-10-27",
+     "unsure": false
+    },
+    {
+     "t": "2 x tickets to the FIVB Beach Volleyball World Championships Quarter Finals on 21 November 2025, courtesy of Volleyball South Australia.",
+     "who": null,
+     "src": "added",
+     "date": "2025-11-19",
+     "unsure": false
+    },
+    {
+     "t": "8 x tickets to the Diamonds v Jamaica netball game on 5 February 2026 at the Adelaide Entertainment Centre courtesy of Suncorp. All 8 tickets were donated to the Mount Compass Netball Club whose community was impacted by recent bushfires on the Fleurieu Peninsula.",
+     "who": null,
+     "src": "added",
+     "date": "2026-02-26",
+     "unsure": false
+    },
+    {
+     "t": "2 x tickets and hospitality to Cinderella La Cenerentola State Opera performance on 7 May 2026 courtesy of State Opera South Australia",
+     "who": null,
+     "src": "added",
+     "date": "2026-05-10",
+     "unsure": false
+    },
+    {
+     "t": "Ticket to the Midwinter Ball on 1 July 2026, courtesy of News Corp Australia.",
+     "who": null,
+     "src": "added",
+     "date": "2026-07-29",
+     "unsure": false
+    },
+    {
+     "t": "2 tickets to The Nutcracker Act II and Other Works courtesy of The Australian Ballet on 7 August 2026.",
+     "who": null,
+     "src": "added",
+     "date": "2026-08-09",
+     "unsure": false
+    },
+    {
+     "t": "2 tickets to Hansel and Gretel courtesy of State Opera South Australia on 21 August 2026.",
+     "who": null,
+     "src": "added",
+     "date": "2026-08-24",
+     "unsure": false
+    },
+    {
+     "t": "Flights, accommodation, ground transportation, and hospitality while on the Australian Political Exchange Council’s 31st delegation to Japan from 6 to 14 November 2026.",
+     "who": null,
+     "src": "added",
+     "date": "2026-11-25",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "officeHolderDonating",
+   "label": "Groups they hold office in or donate to",
+   "one": "group",
+   "many": "groups",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "South Australian Young Labor President",
+     "who": null,
+     "src": "statement",
+     "removed": "2026-06-22"
+    },
+    {
+     "t": "Australian Labor Party donor",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 6,
+   "others": [],
+   "entries": [
+    {
+     "t": "Australian Labor Party (SA Branch) - member",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Services Union - member",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Progressive Left Unions and Sub-branches - member",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "South Australian Young Labor - president and member",
+     "who": null,
+     "src": "statement",
+     "removed": "2026-06-22"
+    },
+    {
+     "t": "Qantas Chairman's Lounge - member",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Republican Movement - member",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Australia Beyond Lounge Membership",
+     "who": null,
+     "src": "added",
+     "date": "2025-12-03",
+     "unsure": false
+    }
+   ]
+  }
+ ]
+}

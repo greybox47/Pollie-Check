@@ -1,0 +1,169 @@
+{
+ "name": "Tammy Tyrrell",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/300639",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Legana, TAS — Residential",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "investments",
+   "label": "Investments",
+   "one": "investment",
+   "many": "investments",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "PSSAP — Superannuation",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Commonwealth Bank — Mortgage on residential property",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Commonwealth Bank — Personal loan on vehicle",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Commonwealth Bank — Savings",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Commonwealth Bank — Mortgage Offset",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Complimentary annual Foxtel subscription from Australian Subscription Television and Radio Association (ASTRA). For access to news services in Electorate Office.",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Distillers Association Lark Distillery 2022 Australian Blended Malt Whisky 100ml (limited).",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Huon Salmon Hampers (Easter and Christmas).",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "Virgin Beyond Lounge Guest",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Qantas Chairman's Lounge Guest",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Save the Children Study Tour in Honiara, Solomon Islands",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "WA accommodation on trip with Minerals Council of Australia.",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "officeHolderDonating",
+   "label": "Groups they hold office in or donate to",
+   "one": "group",
+   "many": "groups",
+   "count": 5,
+   "others": [],
+   "entries": [
+    {
+     "t": "Monthly donations to National Breast Cancer Foundation (NBCF)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Financial donations to City Mission Launceston to support local events",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Financial donations to Shekinah House Launceston to support local events",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Financial donations to RFDS Tasmania to support local events",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Financial donations to various Tasmanian schools through Department of Education for end of year awards",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  }
+ ]
+}

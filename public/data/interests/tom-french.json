@@ -1,0 +1,602 @@
+{
+ "name": "Tom French",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/316550/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mosman Park, WA — Residential property",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-01-26"
+    },
+    {
+     "t": "Residential property in Duncraig, WA",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-26",
+     "unsure": false
+    },
+    {
+     "t": "Residential property in Duncraig, WA",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-01-26",
+     "unsure": false
+    },
+    {
+     "t": "Investment property in Mosman Park, WA",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-01-26",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 6,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Valkyrie Bitcoin Fund (BRRR)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Ishares Bitcoin Trust Fund (IBIT)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "JP Morgan Equity Premium Income ETF (JEPI)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Nano Dimension Ltd (NNDM)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "SoFi Technologies Incorporated (SOFI)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Legend Mining (LEG)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Pilbara Minerals Limited",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-01-26"
+    },
+    {
+     "t": "Macquarie Group Limited",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Fortescue Limited",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "PLS Group Limited",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-01-26",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "trusts",
+   "label": "Trusts",
+   "one": "trust",
+   "many": "trusts",
+   "count": 2,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "McNeill French Family Trust — Discretionary Family Trust — Beneficiary",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "McNeill French Family Trust — Discretionary Family Trust — Beneficiary",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "McNeill French Family Trust",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-01-26"
+    },
+    {
+     "t": "McNeill French Family Trust — Trustee of Discretionary Family Trust — Beneficiary (as trustee)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "McNeill French Family Trust — Trustee of Discretionary Family Trust — Beneficiary (as trustee)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "McNeill French Family Trust (as trustee)",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "registeredDirectorshipsOfCompanies",
+   "label": "Company directorships",
+   "one": "directorship",
+   "many": "directorships",
+   "count": 0,
+   "others": [],
+   "entries": [
+    {
+     "t": "The Corporate GP Hub Pty Ltd — General practice services",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-01-26"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Credit Card — NAB",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "3x Home Loan — Ubank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-01-26"
+    },
+    {
+     "t": "NAB mortgage",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-26",
+     "unsure": false
+    },
+    {
+     "t": "2 x Home Loan with Ubank",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-01-26",
+     "unsure": false
+    },
+    {
+     "t": "NAB mortgage",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-01-26",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 7,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "1x Transaction Account — ING",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "1x joint transaction action with partner — ING",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "2x Saving Accounts — ING",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "2x transaction accounts — NAB",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "1x transaction accounts — UBank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "4x savings accounts — Ubank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "3 x saving/offset accounts — Ubank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "3 x saving/transactional accounts — ING",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "1 x jointly held transactional account with Partner — ING",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Share trading and cash account — Macquarie",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "NAB offset/transaction accounts",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-26",
+     "unsure": false
+    },
+    {
+     "t": "NAB offset/transaction accounts",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-01-26",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "CBUS Super",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Bitcoin",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Superannuation Fund",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "UK Pension Fund",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Employment at Pilbara Minerals Limited",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-01-26"
+    },
+    {
+     "t": "Employment at PLS Group Limited",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-01-26",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "1 x ticket to the Midwinter Charity Ball 2026, sponsored by Endeavour Group",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-02",
+     "unsure": false
+    },
+    {
+     "t": "1 x ticket to the Midwinter Charity Ball 2026, sponsored by Endeavour Group",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-09-02",
+     "unsure": false
+    },
+    {
+     "t": "1 x ticket to post-Budget Press Club lunch, Great Hall, Parliament House, 13 May 2026, from Eli Lilly Australia, valued at $450",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-16",
+     "unsure": false
+    },
+    {
+     "t": "1 x ticket to the 2026 Women in Mining WA Summit, sponsored by Hamilton Locke",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-09-24",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 7,
+   "others": [],
+   "entries": [
+    {
+     "t": "2x tickets to Lions v Western Force at Optus Stadium (Lion Nathan)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "2x tickets to Socceroos v Japan (Optus)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "2x tickets to Business News Post Budget Breakfast (Woodside)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Qantas Chairmans Lounge membership",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-19",
+     "unsure": false
+    },
+    {
+     "t": "Virgin Australia Beyond membership",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-19",
+     "unsure": false
+    },
+    {
+     "t": "Ticket to the Business Leaders’ Summit and Gala Dinner, Parliament House, Canberra, 13 October 2026. Provided by the Australian Chamber of Commerce and Industry.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-21",
+     "unsure": false
+    },
+    {
+     "t": "3x Perth wildcat tickets from Optus",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-20",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 14,
+   "others": [],
+   "entries": [
+    {
+     "t": "Member, WA Labor",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member, Electrical Trades Union",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Social Member, Joondalup Sports Association",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Vice Patron, Mullaloo Surf Life Saving Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Vice Patron, Sorrento Surf Life Saving Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Vice Patron, North Shore Community Hub",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Vice Patron, Hillarys Yacht Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Hillarys Yacht Club - Vice Patron",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-30",
+     "unsure": false
+    },
+    {
+     "t": "Joondalup Sports Association (includes Joondalup Districts Cricket Club, Joondalup Bowling Club, Joondalup Football Club) - Social Member",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-30",
+     "unsure": false
+    },
+    {
+     "t": "Joondalup Business Association - Member",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-30",
+     "unsure": false
+    },
+    {
+     "t": "Sorrento Surf Life Saving Club - Vice Patron",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-30",
+     "unsure": false
+    },
+    {
+     "t": "North Shore Community Hub - Vice Patron",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-30",
+     "unsure": false
+    },
+    {
+     "t": "Sorrento Bowling Club",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-30",
+     "unsure": false
+    },
+    {
+     "t": "Sorrento Tennis Club - Vice Patron",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-30",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Supporter of the Art Gallery of Western Australia through the Next Collective donor program.",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-02-19",
+     "unsure": false
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

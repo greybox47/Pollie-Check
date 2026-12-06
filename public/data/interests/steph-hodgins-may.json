@@ -1,0 +1,201 @@
+{
+ "name": "Steph Hodgins-May",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/310860",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "St Kilda, VIC — Residential",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Blampied — Family farm - jointly held with sibling",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "trusts",
+   "label": "Trusts",
+   "one": "trust",
+   "many": "trusts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Joint Beneficiary — The Rodney May Family Trust — Family Trust",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Commonwealth Bank — Mortgage on residence",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Commonwealth Bank — Mortgage on family farm",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Taxation Office — Higher education loan program",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Bendigo Bank — Joint Farm Business Account",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Bank of Australia — Everyday Account",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Commonwealth Bank — Mortgage Offset Account",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Superannuation - Future Super",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Family farm income",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Membership Qantas Chairman's Lounge",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Membership Virgin Lounge",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "August 2025: Australasian Emissions Reductions Summit Ticket for Policy Adviser",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "2024: Parliamentary climate delegation to Vanuatu, sponsored by Save the Children Australia. Includes flights, accommodation, ground transport and most meals",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "officeHolderDonating",
+   "label": "Groups they hold office in or donate to",
+   "one": "group",
+   "many": "groups",
+   "count": 5,
+   "others": [],
+   "entries": [
+    {
+     "t": "Victorian Greens",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "First Step",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Southside Justice",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Greens",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Harcourt Bushfire Relief Fund",
+     "who": null,
+     "src": "added",
+     "date": "2026-05-20",
+     "unsure": false
+    }
+   ]
+  }
+ ]
+}

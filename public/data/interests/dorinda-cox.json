@@ -1,0 +1,124 @@
+{
+ "name": "Dorinda Cox",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/296215",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Westpac — Savings",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Westpac — Electorate Allowance Account",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Superannuation - GESB",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation - Australian Super",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Qantas Club Chairman's Lounge membership",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "officeHolderDonating",
+   "label": "Groups they hold office in or donate to",
+   "one": "group",
+   "many": "groups",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "United Workers Union - membership",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Fremantle Football Club - membership",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 6,
+   "others": [],
+   "entries": [
+    {
+     "t": "Bangarra Tickets x 5 Illume Tickets - 10th July 2025 - provider: Arts & Culture Trust WA",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "National NAIDOC Tickets x 2 - provided by Minister McCarthy",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Garma Festival NT - provided by Minister McCarthy",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "IWD Breakfast x 2  - provided by UN Women Australia",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Tourism Awards tickets x 2 - provided by WA Tourism Council",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "NRL State of Origin tickets x 2 - provided by Deadly Choices program",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  }
+ ]
+}

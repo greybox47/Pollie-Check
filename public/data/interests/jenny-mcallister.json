@@ -1,0 +1,374 @@
+{
+ "name": "Jenny McAllister",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/121628",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Alexandria, NSW — Primary residence. Held jointly with spouse.",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Redfern, NSW — Investment. Held jointly with spouse.",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Wentworth Falls, NSW — Rural property managed for environmental conservation and recreation. Interest held via Project Tableland Environment Trust (shown at 2). Held jointly with spouse.",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Shareholder - Project Tableland Pty\nThis company is the trustee of the Project Tableland Environment Trust, listed at (2).\nShares constitute a minority holding, and are held jointly with spouse.",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "trusts",
+   "label": "Trusts",
+   "one": "trust",
+   "many": "trusts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Shares and units in trustee and trust respectively constitute a minority position, and are held jointly with spouse. — Shareholder - Project Tableland Pty Ltd as indicated at (1) — This company is the trustee of the Project Tableland Environment Trust, listed above. (as trustee)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Unit holder\nUnits held constitute a minority position, and are held jointly with spouse. — Project Tableland Environment Trust (Unit Trust - fixed) — This trust exists to facilitate the shared ownership between unitholders of a single property, managed for the purposes of environment conservation and recreation. This property is listed at (3)",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 5,
+   "others": [],
+   "entries": [
+    {
+     "t": "ME Bank — Mortgage on residential property. Held jointly with spouse.",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "ME Bank — Mortgage on investment property. Held jointly with spouse.",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "ME Bank — Credit Card\nHeld jointly with spouse.",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "ANZ — Credit Card",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "ME Bank — Credit Card",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "ME Bank — Savings Held jointly with spouse.",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Superannuation - Aware Super & life insurance",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Rental income from investment property listed at (3)",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Samples delivered to Parliament House Suite by Pharmaceutical Society Australia and Consumer Healthcare Products Australia.",
+     "who": null,
+     "src": "added",
+     "date": "2025-11-11",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 13,
+   "others": [],
+   "entries": [
+    {
+     "t": "Qantas Chairmans Lounge Membership",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Beyond Club Membership",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "1 ticket to the Support Act: Music in the House provided by ARIA",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "1 x ticket to the Sydney Film Festival opening night provided by Sydney Film Festival",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "A ticket to each of the following events:\n- Midwinter Ball 2025, provided by the Pharmacy Guild\n- Talented Mr Ripley, provided by Sydney Theatre Company",
+     "who": null,
+     "src": "added",
+     "date": "2025-09-19",
+     "unsure": false
+    },
+    {
+     "t": "Upgrade, QF1456 ,Canberra to Sydney, Qantas, 28 August 2025.",
+     "who": null,
+     "src": "added",
+     "date": "2025-09-19",
+     "unsure": false
+    },
+    {
+     "t": "One ticket to each of the following events:\nRandwick Races, provided by Australian Turf Club\nNRL Grand Final, provided by the NRL",
+     "who": null,
+     "src": "added",
+     "date": "2025-11-11",
+     "unsure": false
+    },
+    {
+     "t": "A ticket to the Aria Awards provided by ARIA.",
+     "who": null,
+     "src": "added",
+     "date": "2025-12-05",
+     "unsure": false
+    },
+    {
+     "t": "One ticket to Madame Butterfly provided by Opera Australia",
+     "who": null,
+     "src": "added",
+     "date": "2026-02-18",
+     "unsure": false
+    },
+    {
+     "t": "One ticket to Ashes provided by Venues NSW",
+     "who": null,
+     "src": "added",
+     "date": "2026-02-18",
+     "unsure": false
+    },
+    {
+     "t": "Three tickets to Sydney Festival events provided by Sydney Festival.",
+     "who": null,
+     "src": "added",
+     "date": "2026-02-18",
+     "unsure": false
+    },
+    {
+     "t": "A ticket to Anastasia the Musical provided by Foundation Theatres.",
+     "who": null,
+     "src": "added",
+     "date": "2026-05-07",
+     "unsure": false
+    },
+    {
+     "t": "One ticket to the NRL Grand Final provided by National Rugby League.",
+     "who": null,
+     "src": "added",
+     "date": "2026-11-05",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "officeHolderDonating",
+   "label": "Groups they hold office in or donate to",
+   "one": "group",
+   "many": "groups",
+   "count": 21,
+   "others": [],
+   "entries": [
+    {
+     "t": "Office Holder - Australian Labor Party,  National (Deputy Chair, ALP National Policy Forum, occasional proxy National Executive)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Office Holder - Australian Labor Party, NSW Branch (occasional proxy to the NSW Administrative Committee)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member - Australian Manufacturers Workers Union (AMWU)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member & Donor - Australian Labor Party, NSW Branch",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member - NSW Left",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member (gifted) - Virgin Beyond Club",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member (gifted) - Qantas Chairmans",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member - Evatt Foundation",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member - Chifley Forum",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member - Australian Republic Movement",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member - Women's Electoral Lobby",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member - Jessie Street National Women's Library (Lifetime Member)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member - Australian National Group of Inter-Parliamentary Union",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member - Emily's List",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member - Fabian Society",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Alumni - Eisenhower Fellowship",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Alumni - McKinnon Advanced Political Leadership",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Donor - Australian Labor Party",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Donor - NSW Labor",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Donor - Rainbow Labor NSW",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Donor - APHEDA",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  }
+ ]
+}

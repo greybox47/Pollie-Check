@@ -1,0 +1,245 @@
+{
+ "name": "Katy Gallagher",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/ING",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Lyneham, ACT — Residential",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Tomakin, NSW — Holiday",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Beyond Bank — Mortgage on residential property",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Beyond Bank — Mortgage on holiday home",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Beyond Bank — Savings",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "MLC Income Protection Insurance",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Care Super",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Australian Olympic Committee - Karbon winter jacket and Australian Olympic branded scarf",
+     "who": null,
+     "src": "added",
+     "date": "2025-11-19",
+     "unsure": false
+    },
+    {
+     "t": "Karbon winter jacket and scarf - Australian Paralympics Team - valued at $350",
+     "who": null,
+     "src": "added",
+     "date": "2026-03-12",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "Attendance at UC Capitals v Townsville game - 2 tickets - 25 October 2025 - AIS Arena Canberra - Tickets provided by CEO of Canberra Capitals",
+     "who": null,
+     "src": "added",
+     "date": "2025-12-15",
+     "unsure": false
+    },
+    {
+     "t": "2 x Raiders v Panthers Game tickets - Guests of Raiders Canberra - 10 May 2026",
+     "who": null,
+     "src": "added",
+     "date": "2026-05-26",
+     "unsure": false
+    },
+    {
+     "t": "2 x tickets to Steel Magnolias Performance at the Canberra Theatre 18 June 2026 - gifted by The Canberra Theatre",
+     "who": null,
+     "src": "added",
+     "date": "2026-06-22",
+     "unsure": false
+    },
+    {
+     "t": "2 x tickets to Mid Winter Ball 2026 - The Canberra Times",
+     "who": null,
+     "src": "added",
+     "date": "2026-07-01",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "officeHolderDonating",
+   "label": "Groups they hold office in or donate to",
+   "one": "group",
+   "many": "groups",
+   "count": 10,
+   "others": [],
+   "entries": [
+    {
+     "t": "Australian Labor Party - ACT Branch",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "ACT Rescue and Foster",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Dogs 4 Jobs",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Donation to Wildcare Queanbeyan Inc",
+     "who": null,
+     "src": "added",
+     "date": "2025-10-11",
+     "unsure": false
+    },
+    {
+     "t": "Canberra Pet Rescue Incorporated",
+     "who": null,
+     "src": "added",
+     "date": "2026-02-17",
+     "unsure": false
+    },
+    {
+     "t": "Donation to Go Fund Me for Call for Compassion to help the parents who lost their son",
+     "who": null,
+     "src": "added",
+     "date": "2026-02-17",
+     "unsure": false
+    },
+    {
+     "t": "Donation to RSPCA Canberra",
+     "who": null,
+     "src": "added",
+     "date": "2026-07-01",
+     "unsure": false
+    },
+    {
+     "t": "Donation to Prostate Cancer Foundation of Australia",
+     "who": null,
+     "src": "added",
+     "date": "2026-09-29",
+     "unsure": false
+    },
+    {
+     "t": "Donation to Save the Children Australia",
+     "who": null,
+     "src": "added",
+     "date": "2026-10-26",
+     "unsure": false
+    },
+    {
+     "t": "Donation to Menslink Great Walk 2026",
+     "who": null,
+     "src": "added",
+     "date": "2026-11-15",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Membership CPSU",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Qantas Chairman's Lounge",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin - The Club",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  }
+ ]
+}

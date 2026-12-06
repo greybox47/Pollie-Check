@@ -1,0 +1,51 @@
+{
+  "name": "Bob Katter",
+  "mpid": "HX4",
+  "source": "https://static.aph.gov.au/-/media/03_Senators_and_Members/32_Members/Register/48p/KN/Katter_48P.pdf?rev=f4c0af70059e4f12ad239ee385296746&hash=F4C4AD0016530BF8EE16F56EE7DD1C28",
+  "pages": 6,
+  "transcribed": "2026-12-06",
+  "how": "Typed form, printed and scanned (no text layer). Copied word for word from the page images, including the member's own spelling.",
+  "checked": "Each page read at 200-300 dpi, then every typed word checked against a separate machine reading (Tesseract OCR) of the same page. Hand-drawn marks checked by eye at high zoom.",
+  "sections": {
+    "1": [
+      {"who": "self", "page": 2, "fields": [["Name of company", "A number of AMP shares"]]},
+      {"who": "partner", "page": 2, "fields": [["Name of company", "She does not provide me with this information – regards this as personal business and I respect her wishes in these matters"]]}
+    ],
+    "2i": [
+      {"who": "self", "page": 2, "crossed": true, "fields": [["Nature of its operation", "I may have some interest in cattle operations in the gulf. Also I have close friends and relatives that will benefit directly and indirectly with the creation and opening up of the beef highway into Indonesia and China."]]},
+      {"who": "self", "page": 2, "fields": [["Nature of its operation", "And in mining nothing definite at this stage but I intend to take up old mining tenements discovered by myself prior to going into Parliament and involve myself in other mining activities but there are no specifics at this stage."]]},
+      {"who": "partner", "page": 2, "crossed": true, "fields": [["Nature of its operation", "My wife has an interest in a trust that has interests in some cattle operations in Cape York."]]}
+    ],
+    "6": [
+      {"who": "self", "page": 3, "fields": [["Nature of liability", "Loans"], ["Creditor", "ANZ, Commonwealth, NAB, Metway and others"]]},
+      {"who": "partner", "page": 3, "fields": [["Nature of liability", "I assume that my wife has property loans and other loans"], ["Creditor", "She does business with the above and other banks from time to time"]]}
+    ],
+    "8": [
+      {"who": "self", "page": 4, "fields": [["Nature of account", "The usual saving and cheque accounts"], ["Name of bank/institution", "ANZ, Commonwealth, Westpac etc."]]}
+    ],
+    "9": [
+      {"who": "self", "page": 4, "fields": [["Nature of any other assets", "Part ownership of a rental property in Charters Towers"]]},
+      {"who": "partner", "page": 4, "fields": [["Nature of any other assets", "None of the present that I can think of"]]}
+    ],
+    "10": [
+      {"who": "self", "page": 4, "fields": [["Nature of income", "Refer to page 2,2 (I) \"Family and business trust and nominee companies\""]]},
+      {"who": "self", "page": 4, "fields": [["Nature of income", "I may from time to time get royalties from book sales."]]},
+      {"who": "partner", "page": 4, "fields": [["Nature of income", "Income from investment properties"]]}
+    ],
+    "12": [
+      {"who": "self", "page": 5, "fields": [["Details of travel/hospitality", "Use of a private aircraft from time to time, sometimes during election campaigns – probably not happening these days."]]}
+    ],
+    "13": [
+      {"who": "self", "page": 5, "fields": [["Name of organisation", "I have in-laws that have extensive dealings with Government."]]}
+    ],
+    "14": [
+      {"who": "self", "page": 5, "fields": [["Nature of interests", "Some members of my family have interests in cattle"]]}
+    ]
+  },
+  "alterations": [],
+  "notes": [
+    "Page 2: the two cattle paragraphs (the member's and his wife's) have a hand-drawn line through them on the form. They are shown crossed out, as on the form, and not counted.",
+    "Page 6: the alterations page says N/A for additions and deletions, dated 26/08/25.",
+    "Section 3 (property), spouse row: left blank on the form."
+  ]
+}

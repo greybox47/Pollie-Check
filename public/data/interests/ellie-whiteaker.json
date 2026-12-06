@@ -1,0 +1,164 @@
+{
+ "name": "Ellie Whiteaker",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/316555",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Beeliar, Western Australia — Residential",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Canberra residence, Griffith ACT",
+     "who": null,
+     "src": "added",
+     "date": "2026-04-24",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Beyond Bank Australia — Mortgage on residential property",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on Canberra residence, Beyond Bank",
+     "who": null,
+     "src": "added",
+     "date": "2026-04-24",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Beyond Bank Australia — Transaction and Savings Accounts x 5",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Arrowstreet Global Equity Fund - Macquarie Investment Management Australia Limited",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation, life insurance and TPD insurance - Australian Super",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Occasional rental income",
+     "who": null,
+     "src": "added",
+     "date": "2026-10-20",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Pilbara Familiarisation Tour, accomodation, flights and meals - Chamber of Minerals and Energy WA.",
+     "who": null,
+     "src": "added",
+     "date": "2026-04-24",
+     "unsure": false
+    },
+    {
+     "t": "Sponsored economy flights, accomodation and travel allowance paid by European Union Visitor Program September 2026",
+     "who": null,
+     "src": "added",
+     "date": "2026-10-20",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "officeHolderDonating",
+   "label": "Groups they hold office in or donate to",
+   "one": "group",
+   "many": "groups",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Member and Donor - Australian Labor Party (Western Australian Branch)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member - Australian Manufacturing Workers Union",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Qantas Chairman's Lounge Membership",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  }
+ ]
+}

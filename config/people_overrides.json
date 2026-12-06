@@ -1,0 +1,10 @@
+{
+  "_about": "Facts missing from a person's Parliament page, filled in by hand with the official source that shows them. Only used when the page itself has nothing. Keyed by MPID.",
+  "279991": {
+    "name": "Pat Conaghan",
+    "firstElected": 2019,
+    "why": "His Parliament page has no 'Parliamentary service' section. The same page lists 'The Nationals. Served: 18.05.2019 to present' (18 May 2019 was the federal election) and committee service from 4.7.2019.",
+    "source": "https://www.aph.gov.au/Senators_and_Members/Parliamentarian?MPID=279991",
+    "checked": "2026-12-05"
+  }
+}

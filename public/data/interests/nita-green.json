@@ -1,0 +1,184 @@
+{
+ "name": "Nita Green",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/259819",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Trinity Beach, QLD — Residential",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Mermaid Beach, QLD — Investment",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Commonwealth Bank — Mortgage on residential property",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Commonwealth Bank — Mortgage on investment property",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Commonwealth Bank — Savings Account",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "ME Bank — Savings Account",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Superannuation - Hostplus",
+     "who": null,
+     "src": "added",
+     "date": "2026-01-07",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 11,
+   "others": [],
+   "entries": [
+    {
+     "t": "Qantas Club Chairman's Lounge Membership",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Club Beyond Membership",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Great Barrier Reef Foundation - Lady Elliot Island - Flight Tour and Hospitality",
+     "who": null,
+     "src": "added",
+     "date": "2025-11-06",
+     "unsure": false
+    },
+    {
+     "t": "Rugby Australia - Wallabies v Argentina Tickets and Hospitality",
+     "who": null,
+     "src": "added",
+     "date": "2025-11-06",
+     "unsure": false
+    },
+    {
+     "t": "Australian Open tickets courtesy of Tennis Australia",
+     "who": null,
+     "src": "added",
+     "date": "2026-02-16",
+     "unsure": false
+    },
+    {
+     "t": "Japan v India - Football Australia",
+     "who": null,
+     "src": "added",
+     "date": "2026-03-11",
+     "unsure": false
+    },
+    {
+     "t": "Matildas v Korea - Football Australia",
+     "who": null,
+     "src": "added",
+     "date": "2026-03-11",
+     "unsure": false
+    },
+    {
+     "t": "Rottnest Island Visit, Tickets and Hospitality - Rottnest Authority",
+     "who": null,
+     "src": "added",
+     "date": "2026-03-11",
+     "unsure": false
+    },
+    {
+     "t": "NRL tickets (Canberra Raiders vs North Queensland Cowboys on 31 May 2026), sponsored by Maurice Blackburn",
+     "who": null,
+     "src": "added",
+     "date": "2026-07-13",
+     "unsure": false
+    },
+    {
+     "t": "Mid-Winter Ball ticket (1 July 2026), sponsored by Qantas",
+     "who": null,
+     "src": "added",
+     "date": "2026-07-13",
+     "unsure": false
+    },
+    {
+     "t": "NRL ticket (State of Origin, 8 July 2026), sponsored by the NRL",
+     "who": null,
+     "src": "added",
+     "date": "2026-07-13",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "officeHolderDonating",
+   "label": "Groups they hold office in or donate to",
+   "one": "group",
+   "many": "groups",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Member of Australian Manufacturing Workers Union (QLD & NT Branch)",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  }
+ ]
+}

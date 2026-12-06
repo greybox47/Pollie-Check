@@ -1,0 +1,325 @@
+{
+ "name": "Cassandra Fernando",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/299964/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Dandenong North Victoria — Previous family residence",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Narre Warren South Victoria — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "St Albans Victoria — Residential",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Braybrook Victoria — Residential",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Woolworths and Crypto Currency",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Afterpay, Can Group, Myer and Pin Bella Mines",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 3,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mortgage on residential property — Commonwealth Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on previous family property — Commonwealth Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Credit card — Commonwealth Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on residential properties — ANZ",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "2 x everyday offset accounts — Commonwealth Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings account — ANZ",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Closed complete access account, Smart access account and Netbank saver Commonwealth Bank",
+     "who": "self",
+     "src": "removal",
+     "removed": "2025-08-18",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "REST Superannuation fund",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "REST Superannuation fund",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Trade Union Organiser income",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2025-09-11"
+    },
+    {
+     "t": "Minor income from accounts/investments listed",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Minor income from accounts/investments listed",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Trade Union Organiser Income",
+     "who": "partner",
+     "src": "added",
+     "date": "2025-09-11",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 11,
+   "others": [],
+   "entries": [
+    {
+     "t": "2 x Chairman's tickets to Melbourne City FC V Melbourne Victory FC on 31 May 2025 from Melbourne City FC",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-18",
+     "unsure": false
+    },
+    {
+     "t": "Baby gift received from UAE Ambassador, His Excellency Dr. Fahad Obaid Mohamed Altaffag Almarashda, value unknown",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-17",
+     "unsure": false
+    },
+    {
+     "t": "Baby Gift received from Representative of the Taipei Economic and Cultural Office in Australia, Douglas Hsu, value unknown",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-17",
+     "unsure": false
+    },
+    {
+     "t": "Baby gift received from Mayor of Grater Dandenong, Cr Jim Memeti, value unknown",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-17",
+     "unsure": false
+    },
+    {
+     "t": "2 x Chairman's Room tickets to the Cranbourne Cup at Sandown Greyhounds.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-24",
+     "unsure": false
+    },
+    {
+     "t": "Baby gift-gold pendant from constituent, value unknown.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-05",
+     "unsure": false
+    },
+    {
+     "t": "2 x tickets to day 2 Ashes Boxing Day Test between Australia and England from Cricket Australia.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-22",
+     "unsure": false
+    },
+    {
+     "t": "1 x 100ml bottle of perfume from constituent, value unknown.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-02-24",
+     "unsure": false
+    },
+    {
+     "t": "2 x $200 gift hampers from Lim's Pharmacy for fundraiser auction",
+     "who": "self",
+     "src": "added",
+     "date": "2026-04-20",
+     "unsure": false
+    },
+    {
+     "t": "6 x 350gram gift boxes of Dubai chocolates for fundraiser auction From AusFood Gobal",
+     "who": "self",
+     "src": "added",
+     "date": "2026-04-20",
+     "unsure": false
+    },
+    {
+     "t": "Canberra accommodation, petrol, etags and dinner donated for fundraiser - total $1200 courtesy of Cr Jim Memeti",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-09",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Hospitality / membership of Qantas and Virgin lounges",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Accor Hotels Gold Membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "SDA membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

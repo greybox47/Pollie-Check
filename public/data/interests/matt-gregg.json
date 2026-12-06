@@ -1,0 +1,192 @@
+{
+ "name": "Matt Gregg",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/315154/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Ringwood, VIC — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Mortgage — Australia and New Zealand Banking Group Limited (ANZ)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Loan — Australia and New Zealand Banking Group Limited (ANZ)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-06-05"
+    },
+    {
+     "t": "Higher Education Loan Program (HELP) debt — Commonwealth of Australia",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-05-13"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Car",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Aware Super Account",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Employment at Slater & Gordon Ltd (last date of employment: 8 May 2025)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "Virgin Australia Airlines Pty Ltd - 'Beyond' Lounge Membership",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-05",
+     "unsure": false
+    },
+    {
+     "t": "Qantas Airways Limited - Chairman's Lounge Membership",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-05",
+     "unsure": false
+    },
+    {
+     "t": "Foxtel Cable Television Pty Ltd - Cable TV subscription for Electorate Office",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-05",
+     "unsure": false
+    },
+    {
+     "t": "2026 Season Pass - Eastern Football Netball League",
+     "who": "self",
+     "src": "added",
+     "date": "2026-04-02",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Upgrade from economy to business class on QF1565 from Canberra to Melbourne on 19/11/2025.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-03",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "The Australian Labor Party, Victorian Branch.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Services Union, Private Sector Branch",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2025-08-05"
+    },
+    {
+     "t": "Honorary Life Membership, Deakin University Student Association Incorporated",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Dispute Resolution Association (ADRA)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Law Institute of Victoria (LIV)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2025-08-05"
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

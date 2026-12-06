@@ -1,0 +1,538 @@
+{
+ "name": "Tim Watts",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/193430/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Footscray, Victoria — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Kingston, ACT — Investment",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Footscray, Victoria — Residential",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Residential Apartment.\nLocation: Footscray, Victoria",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-08-17",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Watts Kwok Pty Ltd acts solely as trustee for Watts Kwok Family Trust ACN 169 429 369",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Watts Kwok Pty Ltd acts solely as trustee for Watts Kwok Family Trust ACN 169 429 369",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Bright Smart Media Services PL ACN 139 408 601",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "ISHARES CORE COMPOSITE BOND ETF IAF",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "ISHARES CORE MSCI WORLD EX AUS ESG LEADERS (AUD HEDGED) ETF IHWL",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "VANGUARD ETHICALLY CONSCIOUS INTERNATIONAL SHARES",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "INDEX ETF VESG",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "ISHARES CORE MSCI AUSTRALIA ESG LEADERS ETF IESG",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "SPDR DOW JONES GLOBAL REAL ESTATE ESG FUND",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "VanEck FTSE Global Infrastructure (Hedged)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "TELSTRA CORPORATION LTD",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "trusts",
+   "label": "Trusts",
+   "one": "trust",
+   "many": "trusts",
+   "count": 2,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Watts Kwok Family Trust\nWatts Kwok Pty Ltd as trustee\nfor Watts Kwok Family Trust — Property holdings — Joint beneficiary",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Watts Kwok Family Trust\nWatts Kwok Pty Ltd as trustee\nfor Watts Kwok Family Trust\nBright Smart Media Services — Property Holdings\nConsultancy Services — Joint beneficiary\nSole interest",
+     "who": "partner",
+     "asWritten": true,
+     "src": "statement"
+    },
+    {
+     "t": "Watts Kwok Family Trust — Property holdings — Joint beneficiary",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Watts Kwok Family Trust — Property Holdings — Children (as trustee)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Watts Kwok Family Trust — Property Holdings — Children (as trustee)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "registeredDirectorshipsOfCompanies",
+   "label": "Company directorships",
+   "one": "directorship",
+   "many": "directorships",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Watts Kwok Pty Ltd — Property Services",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Watts Kwok Pty Ltd — Property Services",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Bright Smart Media Services Pty Ltd — Consultancy",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "investments",
+   "label": "Investments",
+   "one": "investment",
+   "many": "investments",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Superannuation — Telstra Superannuation Scheme",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-05-13"
+    },
+    {
+     "t": "Superannuation — AMP",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation — BT",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation — Australian Super",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation - Aware Super",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-13",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "Home Loan — Bank of Melbourne",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Credit Card — CBA",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Credit Card — Westpac",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Credit Card — Amex",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 3,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings Account — CBA",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Smart Access Account — CBA",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Offset Account — Bank of Melbourne",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Account — ING Direct",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Account — UP Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Offset Account — Bank of Melbourne",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Smart Access Account — CBA",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Telstra Life Insurance",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 5,
+   "others": [],
+   "entries": [
+    {
+     "t": "Pay TV subscription in Melbourne electorate office from Foxtel.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "2 x jerseys from Football Australia",
+     "who": "self",
+     "src": "added",
+     "date": "2026-02-13",
+     "unsure": false
+    },
+    {
+     "t": "1 x bottle of whisky from the Ambassador of Bhutan, Sonam Tobgay",
+     "who": "self",
+     "src": "added",
+     "date": "2026-02-13",
+     "unsure": false
+    },
+    {
+     "t": "1 x bottle of vodka from the Ambassador of Mongolia.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-02-13",
+     "unsure": false
+    },
+    {
+     "t": "McKinnon Institute International Scholarship to attend the Executive Program: Cambridge and NUS Global Leadership Programme : Navigating Future Trends at National University of Singapore, from 14 to 17 September 2026.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-28",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 10,
+   "others": [],
+   "entries": [
+    {
+     "t": "Complementary membership of QANTAS Chairman's Lounge",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Complementary membership of Virgin Australia The Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "2 x Tickets to AFL match and hospitality at President's function from\nWestern Bulldogs",
+     "who": "self",
+     "src": "added",
+     "date": "2025-07-31",
+     "unsure": false
+    },
+    {
+     "t": "1 night accommodation in Mumbai, India provided by Australia India Youth Dialogue",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-30",
+     "unsure": false
+    },
+    {
+     "t": "One ticket to AFL Grand Final and Hospitality from Foxtel",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-06",
+     "unsure": false
+    },
+    {
+     "t": "2 x tickets to tennis match and hospitality from Tennis Australia",
+     "who": "self",
+     "src": "added",
+     "date": "2026-02-13",
+     "unsure": false
+    },
+    {
+     "t": "2 x tickets to tennis match and hospitality from Nine Entertainment Co Ltd",
+     "who": "self",
+     "src": "added",
+     "date": "2026-02-13",
+     "unsure": false
+    },
+    {
+     "t": "Flights, accommodation and hospitality provided by the Indonesian Government for travel to Solo, Indonesia from 19-23 May, in role as Chair of the Australia- Indonesia Parliamentary Country Group.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-05",
+     "unsure": false
+    },
+    {
+     "t": "I accepted an invitation from Singapore’s Minister for Foreign Affairs, Dr Vivian Balakrishnan to participate in the S R Nathan Fellowship from 18 to 23 September 2026.\nThe Ministry of Foreign Affairs Singapore provided flights, accommodation, ground transport and hospitality.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-28",
+     "unsure": false
+    },
+    {
+     "t": "2 x tickets to cricket match and hospitality from Cricket Australia.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-30",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 4,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Member of Western Bulldogs FC",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member of Williamstown Lifesaving Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member of ALP, Williamstown Branch (Vic)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member of Western United FC",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member of Footscray Traders Association",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member of ALP, Footscray Branch (Vic)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member of Victorian Tourism Industry Council",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member of Australian Society of Travel Writers",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member of Footscray Community Arts Centre",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  }
+ ],
+ "warnings": [
+  "section 2i (partner): columns have different numbers of entries; kept as one combined entry"
+ ]
+}

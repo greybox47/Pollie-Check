@@ -1,0 +1,204 @@
+{
+ "name": "Mehreen Faruqi",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/250362",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Sydney, NSW — Place of residence - joint owned with spouse",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Sydney, NSW — Investment - joint owned with spouse",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "registeredDirectorshipsOfCompanies",
+   "label": "Company directorships",
+   "one": "directorship",
+   "many": "directorships",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Sole Trader (not currently trading) — Mehreen Faruqi Consulting",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Commonwealth Bank (joint with spouse) — Mortgage on investment property, Beaconsfield",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Commonwealth Bank (joint with spouse) — Co-guarantor of overdraft facility for partner's business",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Commonwealth Bank (joint with spouse) — Savings Account",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "ANZ (joint with spouse) — Savings Account",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Commonwealth Bank (joint with spouse) — Offset Account",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "UniSuper (includes life insurance)",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Income from rental property - Sydney NSW",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Chairman's Lounge Membership - QANTAS",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Beyond Lounge Membership - Virgin",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "officeHolderDonating",
+   "label": "Groups they hold office in or donate to",
+   "one": "group",
+   "many": "groups",
+   "count": 5,
+   "others": [],
+   "entries": [
+    {
+     "t": "Deputy Leader of the Australian Greens",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Monthly tithe from Salary to the NSW Greens",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Monthly tithe from Salary to Australian Greens",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Monthly tithe from Salary to Global Greens",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Donation to Greyhound Rescue",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "Membership, NSW Greens",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Membership, Australian Greens",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Membership, NTEU",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member (Fellow), Institution of Engineers Australia",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,231 @@
+{
+ "name": "Ali France",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/270198/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Arana Hills, Qld — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Gap. Qld — Investment",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Self Managed Super Fund - managed by Morgans",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Self Managed Super Fund, managed by Morgans, has shares in -\nAtlas Arteria\nCadence Capital Ltd\nClearview Wealth Ltd\nFlight Centre Travel Group\nHMC Capital Ltd\nMach7 Technologies Ltd\nNAB Ltd\nSouth32 Ltd\nSeek Ltd\nTransurban Group\nTelstra Ltd\nTreasury Wine Estates Ltd\nWAM Research Ltd\nWestpac Banking Corp\nXero Ltd\nBetashares ETF\nHyperion Global\nVanEck MSCI International ETF\nCenturia Industrial REIT\nDexus Industrial REIT\nGarda Property Group\nHomeco Daily Needs\nNational Storage REIT\nWaypoint REIT Ltd\nDigico Infrastructure REIT\nAustralian Unity MTIs\nANZ Capital Notes\nChallenger Capital Notes\nJudo Capital Notes\nMacquarie Capital Notes\nWestpac Capital Notes\nGriffin Capital Income Trust\nMetrics Master Income Trust\nPartners Group Global Income Fund",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-27",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "trusts",
+   "label": "Trusts",
+   "one": "trust",
+   "many": "trusts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Savute Family Trust — 1 property occupied by family, no rent paid. — Joint beneficiary.\nNo income is derived from the Trust.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "registeredDirectorshipsOfCompanies",
+   "label": "Company directorships",
+   "one": "directorship",
+   "many": "directorships",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "SMSF — Self Managed Super Fund managed by Morgans.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savute Family Trust — Director and dual beneficiary. 1 property, no income dervived.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Mortgage on residential property — AFG",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Savings — NAB",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Citibank — Credit card",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — ANZ Plus",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Car",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "2 x seat in Suncorp Corporate box Broncos on 7 June 2025.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Event hosted by Anacta 22 July 2025.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-15",
+     "unsure": false
+    },
+    {
+     "t": "2 tickets for Gabba cricket test on 5 Dec 2025 supplied by Cricket Australia.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-09",
+     "unsure": false
+    },
+    {
+     "t": "Qantas Chairman's Lounge membership",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-06",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 5,
+   "others": [],
+   "entries": [
+    {
+     "t": "Member, United Workers Union",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member, Electrical Trade Union",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member, Qantas Chairman's Lounge",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Club Membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member, ALP",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

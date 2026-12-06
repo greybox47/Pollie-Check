@@ -1,0 +1,278 @@
+{
+ "name": "Susan McDonald",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/123072",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Townsville, Qld — Residential",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Brisbane, Qld — Residential",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Iperionx Ltd",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Metallium Ltd",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "trusts",
+   "label": "Trusts",
+   "one": "trust",
+   "many": "trusts",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "Discretionary Beneficiary — OHG — Previously Consultancy - not currently active",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Discretionary beneficiary — Devonshire — Grazing operation",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Discretionary beneficiary — Glencoe Indicus — Property Management",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Discretionary beneficiary — Donald Francis McDonald TTE & Christine Ann McDonald TTE — Real Estate - Brisbane",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "registeredDirectorshipsOfCompanies",
+   "label": "Company directorships",
+   "one": "directorship",
+   "many": "directorships",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Trustee — O'Hara's Gap Pty Ltd",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Westpac — Home Loan",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Westpac — Savings",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "30 June, 2025 – Farm Her Hands Gloves - Farm Her Hands",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "6th October, 2025 - Boots - S. Kidman Australia",
+     "who": null,
+     "src": "added",
+     "date": "2025-10-21",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 11,
+   "others": [],
+   "entries": [
+    {
+     "t": "Qantas Chairmans Club Membership",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Beyond Club Membership",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "5th July, 2025 – tickets and hospitality to 2025 NRL Premiership North Qld Cowboys v Melbourne Storm game - courtesy of Townsville Bulletin.",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "19th July, 2025 – tickets and hospitality to Wallabies vs British Lions Rugby Test Match - courtesy of Clermont Group",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "25th July, 2025 – tickets and hospitality to 2025 NRL Premiership - North Qld Cowboys v St George Illawarra Dragons game - courtesy of Townsville Bulletin.",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "17th August, 2025 - tickets and hospitality to 2025 NRL Premiership - North Qld Cowboys v Newcastle Knights game - courtesy of Townsville Bulletin",
+     "who": null,
+     "src": "added",
+     "date": "2025-08-18",
+     "unsure": false
+    },
+    {
+     "t": "6th September, 2025 – ticket and hospitality to Wallabies vs Argentina Rugby Test Match, Townsville courtesy of Santos.",
+     "who": null,
+     "src": "added",
+     "date": "2025-09-14",
+     "unsure": false
+    },
+    {
+     "t": "5th December, 2025 – ticket and hospitality to NRMA Insurance Men's Ashes Day-Night Test, Australia v England, The Gabba, Brisbane, courtesy of Cricket Australia and Queensland Cricket.",
+     "who": null,
+     "src": "added",
+     "date": "2025-12-10",
+     "unsure": false
+    },
+    {
+     "t": "14th March, 2026 – ticket and hospitality to QLD Reds vs NSW Waratahs, Suncorp Stadium, courtesy of Initiative Capital.",
+     "who": null,
+     "src": "added",
+     "date": "2026-04-17",
+     "unsure": false
+    },
+    {
+     "t": "8th May, 2026 - tickets and hospitality to 2026 NRL Telstra Premiership - North Qld Cowboys v Parramatta Eels game - courtesy of Cowboys.",
+     "who": null,
+     "src": "added",
+     "date": "2026-05-15",
+     "unsure": false
+    },
+    {
+     "t": "25th July, 2026 - tickets and hospitality to 2026 NRL Telstra Premiership - North Qld Cowboys v Brisbane Broncos game - courtesy of Bravus Australia.",
+     "who": null,
+     "src": "added",
+     "date": "2026-09-02",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "officeHolderDonating",
+   "label": "Groups they hold office in or donate to",
+   "one": "group",
+   "many": "groups",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "Liberal National Party of Queensland",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Queensland Showgirls",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Queensland Rural Ambassadors",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "National Council of Woman - Queensland",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "The Royal National Agricultural and Industrial Association of Queensland (RNA) membership",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Beef Australia membership",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "RSL (Returned & Services League) membership",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  }
+ ]
+}

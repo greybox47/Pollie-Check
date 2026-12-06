@@ -1,0 +1,379 @@
+{
+ "name": "Rebecca White",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/224102/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Richmond, TAS — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "White Beach Tas (Investment)\nWarrane Tas (Investment)",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-05-21",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "South East Community Enterprises",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-05-21"
+    },
+    {
+     "t": "Break O'Day Community Financial Services",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Hydrowood Holdings Pty Ltd",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-05-21",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "investments",
+   "label": "Investments",
+   "one": "investment",
+   "many": "investments",
+   "count": 0,
+   "others": [
+    "children"
+   ],
+   "entries": [
+    {
+     "t": "Investment Bond — Generation Life",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Investment Bond — Generation Life",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mortgage on residential property — Bendigo Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "mortgage on investment properties\ncredit card liability",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-05-21",
+     "unsure": false
+    },
+    {
+     "t": "Mortgage with ANZ\nCredit card with ANZ",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-05-27",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings — Bendigo Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — Bendigo Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "ANZ Bank cash accounts (multiple), RAIZ Invest Australia Fund",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-05-21",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 3,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Life insurance",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Horse float",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Farm machinery",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Life Insurance, Vehicle",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-05-21",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Rent income from investment properties",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-05-21",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Virgin Lounge membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Qantas Chairmans Lounge membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Membership Lounge",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-05-21",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 5,
+   "others": [],
+   "entries": [
+    {
+     "t": "17.1.26 Ticket to the Jack Jumpers basketball game x 1\n3.1.26 Ticket to the Jack Jumpers basketball game x 1\n29.12.25 Ticket to the Jack Jumpers basketball game x 1\n8.11.25 Ticket to the Jack Jumpers basketball game x 3\n1.11.25 Ticket to the Jack Jumpers basketball game x 3",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-18",
+     "unsure": false
+    },
+    {
+     "t": "30.12.25 Ticket to the Taste of Summer x 5",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-18",
+     "unsure": false
+    },
+    {
+     "t": "1/2/2026 Tickets to the Jack Jumpers basketball game x 3",
+     "who": "self",
+     "src": "added",
+     "date": "2026-02-04",
+     "unsure": false
+    },
+    {
+     "t": "Women Deliver Conference 2026 admission paid for by Asian Forum of Parliamentarians on Population and Development",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-21",
+     "unsure": false
+    },
+    {
+     "t": "1 X ticket to the MidWinter Ball sponsored by the Endeavour Group",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-09",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 7,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Patron, Sorell Football Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member CPSU",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member UWU",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member of Equestrian Australia",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member of Emily's List Australia",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member of Coal River Products Association",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member of AICD",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "AICD\nChartered Accountants",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-05-21",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Patron - Sorell Football Club\nPatron - Carlton Park Surf Life Saving Club",
+     "who": "self",
+     "src": "added",
+     "date": "2026-02-12",
+     "unsure": false
+    },
+    {
+     "t": "Patron of the Sorell Bowls Club",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-09",
+     "unsure": false
+    },
+    {
+     "t": "Patron Northern Magpies\nPatron Westbury Cricket Club\nPatron Prospect Junior FC",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-04",
+     "unsure": false
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

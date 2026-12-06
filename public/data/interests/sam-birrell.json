@@ -1,0 +1,325 @@
+{
+ "name": "Sam Birrell",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/288713/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Shepparton, Victoria — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Shepparton, Victoria — Residential",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Part ownership of rural property in Toolamba, Vic, for farming purposes, including 18 ML High Reliability and 8.2 ML Low Reliability of 1A Greater Goulburn water right.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-06",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Telstra shares",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mortgage on Residential Property — ANZ",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Home Loan — ANZ",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on Residential Property — ANZ",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Home Loan — ANZ",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings account — ING",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings account — ANZ",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings account — ING",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings account — ANZ",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Investment Bond — Generation Life",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Car",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Employment - University of Melbourne",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 5,
+   "others": [],
+   "entries": [
+    {
+     "t": "McKinnon Institute for Political Leadership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Name of program: Advanced Political Leadership 2025",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Cost: The total cost of the program is $32,000 (plus GST).",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "What this cost covers: Successful applicants will be provided with a full scholarship funded by the McKinnon Institute, covering the costs of tuition, induction, residential intensive and workshop (accommodation for 7-9 nights) and all meals and refreshments.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Summary of the program: Advanced Political Leadership is a cohort based, face-to-face program designed to help you prepare for ministerial life, and enhance impact and influence through your career. This unique program challenges participants to lead effectively, legitimately and with an understanding of their democratic stewardship responsibilities. It has been developed with insights from experienced and successful political leaders, and evolved with detailed feedback from past participants. The curriculum is practical and applied, and challenges participants to prepare for their future roles through a combination of self-reflection, structured small group work and whole-of-cohort dialogues.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 7,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Endeavour Group ticket to APH Mid- Winter Ball",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-05",
+     "unsure": false
+    },
+    {
+     "t": "Endeavour Group ticket to APH Mid- Winter Ball",
+     "who": "partner",
+     "src": "added",
+     "date": "2025-09-05",
+     "unsure": false
+    },
+    {
+     "t": "Tennis Australia - Australian Open 2026 - 2 tickets\n25 January 2026\n5:00 pm - 11:30 pm\nSunday 25 January (Night Session)",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-30",
+     "unsure": false
+    },
+    {
+     "t": "Tennis Australia Invitation - Parliamentary Friends of Tennis\nRoyal South Yarra Tennis Club\nSaturday 31 January 2026 9.30am to 12.30pm\n2 Tickets",
+     "who": "self",
+     "src": "added",
+     "date": "2026-02-04",
+     "unsure": false
+    },
+    {
+     "t": "Trip to Papua New Guinea 14/02/2026 - 21/02/2026 as part of the Australian Regional Leadership Initiative to observe the impact of Australia's overseas development assistance. Travel, accommodation and meals paid for by the Gates Foundation.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-02",
+     "unsure": false
+    },
+    {
+     "t": "Accepted invitation for one from Crop Life Australia to attend the celebration of award winning wines from the National Wine Show of Australia.\nThe dinner was held on Wednesday 19 August 2026 at Louis Dining, the Realm Hotel, 18 National Circuit, Barton, ACT",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-04",
+     "unsure": false
+    },
+    {
+     "t": "Melbourne Cup Tuesday 3 November 2026\nAsahi Super Dry Birdcage Marquee*\nFlemington Racecourse\n448 Epsom Road, Flemington Vic 3031\nAttend Melbourne Cup- Invitation and 2 tickets with hospitality provided by Asashi Beverages in the Asashi Super Dry Birdcage Marquee.\nMr Sam Birrell MP and Mrs Lisa Birrell attended",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-16",
+     "unsure": false
+    },
+    {
+     "t": "Sam Birrell MP invited to attend the Asian Parliamentary Health and Finance Committee Chairpersons Meeting.\n3 - 5th November 2026\nMr Birrell provided flight from Melbourne to Bali on Tuesday 3 November 2026 to attend the forum by the Global Tuberculosis Caucus.\nConference sessions Wednesday 4 November and Thursday 5 November.\nAccommodation Provided at the Grand Palace Hotel Tuesday 3, Wednesday 4 and Thursday 5 November.\nReturn flight from Bali to Melbourne Friday 6 November.\nThe Global TB Caucus (GTBC) is a global network of parliamentarians uniting across borders\nand ideologies to drive political action, change policies, and secure funding – to protect the\nhealth of everyone, everywhere and end TB. With members in 44 out of 48 high TB burden\ncountries, 18 G20 nations, and national TB caucuses in 58 countries, we work alongside civil\nsociety and global partners to keep TB where it belongs – at the top of the political agenda.\nThe Global Health Caucus (GHC) is an umbrella organisation, bringing together existing\nparliamentary networks (including GTBC) and seeding new ones to keep health high on the\npolitical agenda and translate commitments into action.\nBoth GTBC and GHC are hosted by a UK registered charity, Campaigns in Global Health.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-16",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 4,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Melbourne Cricket Club, Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Alpine Club of Victoria, Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "RACV Club, Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Melbourne Cricket Club, member",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Qantas Chairman's Lounge membership",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-02",
+     "unsure": false
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

@@ -1,0 +1,399 @@
+{
+ "name": "Anne Urquhart",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/231199/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Gawler, Tasmania — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "West Ulverstone, Tasmania — Land",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Gawler, Tasmania — Residential",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "West Ulverstone, Tasmania — Land",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 3,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings — ME Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — My State",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — Bendigo Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — ME Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — My State",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Car",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Super account",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Car",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Spirit Super",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 4,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Foxtel - electorate office",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Chairmans Lounge membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Lounge membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Chairmans Lounge membership",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Lounge membership",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Fabrics gifted as part of overseas delegation",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-11",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 31,
+   "others": [],
+   "entries": [
+    {
+     "t": "Donor- Fred Hollows Foundation",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Leighlands Christian School - donation",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Membership AMWU\nMembership ALP Tas Branch\nBurnie Works sponsorship",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-05",
+     "unsure": false
+    },
+    {
+     "t": "Burnie Coast Art Group Sponsorship",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-26",
+     "unsure": false
+    },
+    {
+     "t": "Burnie Coastal Art Group\nTasmanian Women in Agriculture",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-01",
+     "unsure": false
+    },
+    {
+     "t": "Rotary Club of Ulverstone West\nBurnie Rotary West",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-30",
+     "unsure": false
+    },
+    {
+     "t": "Penguin in Pink",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-30",
+     "unsure": false
+    },
+    {
+     "t": "Wynyard Tigers Cricket Club sponsorship\nCircular Head Council - Day on the Duck sponsorship",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-10",
+     "unsure": false
+    },
+    {
+     "t": "Rosebery Athletic Club sponsorship\nThe Tasmanian Christmas party sponsorship\nRotary Club of Burnie Golf Day sponsorship\nUlverstone Rodeo Committee sponsorship",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-20",
+     "unsure": false
+    },
+    {
+     "t": "Phoenix Community House King Island - donation",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-12",
+     "unsure": false
+    },
+    {
+     "t": "ABC Giving tree donation\nMersey Colts Cricket Club sponsorship",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-19",
+     "unsure": false
+    },
+    {
+     "t": "Mt Lyell Strahan Picnic Committee Ltd sponsorship",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-19",
+     "unsure": false
+    },
+    {
+     "t": "Somerset Amateur Basketball Association Ltd sponsorship",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-22",
+     "unsure": false
+    },
+    {
+     "t": "Just Cats Tasmania donation",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-27",
+     "unsure": false
+    },
+    {
+     "t": "Smithton Basketball Club sponsorship",
+     "who": "self",
+     "src": "added",
+     "date": "2026-02-16",
+     "unsure": false
+    },
+    {
+     "t": "Tasmanian Speedway Motorcycle association sponsorship",
+     "who": "self",
+     "src": "added",
+     "date": "2026-02-17",
+     "unsure": false
+    },
+    {
+     "t": "Trans Tasman Indoor Bias Bowls series - sponsorship",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-02",
+     "unsure": false
+    },
+    {
+     "t": "Queenstown Child Care centre donation",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-27",
+     "unsure": false
+    },
+    {
+     "t": "Vice President Tas ALP branch",
+     "who": "self",
+     "src": "added",
+     "date": "2026-04-29",
+     "unsure": false
+    },
+    {
+     "t": "Wynyard Tulip Festival sponsorship",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-04",
+     "unsure": false
+    },
+    {
+     "t": "Devonport Pickleball club sponsorship",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-13",
+     "unsure": false
+    },
+    {
+     "t": "Devonport Eisteddfod Society sponsorship\nBurnie Rotary West sponsorship Ferret races",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-18",
+     "unsure": false
+    },
+    {
+     "t": "Cameron Baird VC MG Foundation - donation\nCWA Ulverstone - donation",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-26",
+     "unsure": false
+    },
+    {
+     "t": "Penguin in Pink donation\nBurnie Musical Society sponsorship",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-03",
+     "unsure": false
+    },
+    {
+     "t": "GreenSTEM Education sponsorship",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-27",
+     "unsure": false
+    },
+    {
+     "t": "Loaves and Fishes donation\nLydia Sutton sponsorship",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-02",
+     "unsure": false
+    },
+    {
+     "t": "KI Community Radio sponsorship\nBurnie Indian Cultural Society sponsorship",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-09",
+     "unsure": false
+    },
+    {
+     "t": "Just Cats Tasmania donation",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-27",
+     "unsure": false
+    },
+    {
+     "t": "Rotary Club of Burnie sponsorship Golf Day",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-19",
+     "unsure": false
+    },
+    {
+     "t": "Mersey Colts Cricket club sponsorship",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-30",
+     "unsure": false
+    },
+    {
+     "t": "King Island Show Society sponsorship",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-30",
+     "unsure": false
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

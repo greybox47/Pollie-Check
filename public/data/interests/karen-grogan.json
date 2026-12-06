@@ -1,0 +1,213 @@
+{
+ "name": "Karen Grogan",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/296331",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Rosewater, South Australia — Residential",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Rosewater, South Australia — Investment",
+     "who": null,
+     "src": "statement",
+     "removed": "2025-11-13"
+    },
+    {
+     "t": "Ottoway, South Australia — Investment",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Westpac — Mortgage on residential property",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Westpac — Mortgage on Investment property",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Westpac — Mortgage on Investment property",
+     "who": null,
+     "src": "statement",
+     "removed": "2025-11-13"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Westpac — Savings Account",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Superannuation - Hostplus",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation - Commonwealth Government PSS",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Rental income",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Foxtel connection in electorate office provided free of charge by foxtel",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Qantas Chairman's Lounge Membership",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "officeHolderDonating",
+   "label": "Groups they hold office in or donate to",
+   "one": "group",
+   "many": "groups",
+   "count": 5,
+   "others": [],
+   "entries": [
+    {
+     "t": "ALP - member of state executive, member of rules committee, member of finance committee",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "PLUS - Convenor, member of executive committee",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "ALP Donor",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "PLUS Donor",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member - ALP National Executive",
+     "who": null,
+     "src": "added",
+     "date": "2026-05-22",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 5,
+   "others": [],
+   "entries": [
+    {
+     "t": "Member - United Workers Union",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member - Australian Services Union",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member - Emily List",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Member - Community & Public Sector Union",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Committee Member - Progressive Labour Education Association",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  }
+ ]
+}

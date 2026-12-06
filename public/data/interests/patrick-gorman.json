@@ -1,0 +1,532 @@
+{
+ "name": "Patrick Gorman",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/74519/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Home, North Perth. — Family home.",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Canberra residence in Kingston ACT.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-04",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "trusts",
+   "label": "Trusts",
+   "one": "trust",
+   "many": "trusts",
+   "count": 3,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Melo Pty. Ltd. — The trust set up by my grandmother and my late grandfather holds the assets of — Myself and my immediate family have no control over the trust but are listed as potential beneficiaries of the trust. We are not listed by name.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Trustee for the King — my grandmother’s farm and — Further, I advise that myself, my spouse and my dependent children cannot exercise control over the right to vote or dispose of any shares",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Family Trust. — garden supplies business. — held by this entity.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Melo Pty. Ltd.\nTrustee for the King\nFamily Trust — As above. — As above.",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Melo Pty. Ltd.\nTrustee for the King\nFamily Trust. — As above. — As above.",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "registeredDirectorshipsOfCompanies",
+   "label": "Company directorships",
+   "one": "directorship",
+   "many": "directorships",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "WA LABOR FOUNDATION — Holds long term assets and",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "INVESTMENT COMPANY PTY — investments for the WA Branch of",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "LTD — the Australian Labor Party.",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mortgage on residence owned by spouse. — NAB",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Credit cards. — NAB",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on residence. — NAB",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Credit cards. — NAB",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "HECS debt. — Australian Government.",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Loan for Canberra residence with Suncorp Bank.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-04",
+     "unsure": false
+    },
+    {
+     "t": "Home loan for family home In North Perth with Suncorp Bank.",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-08-04",
+     "unsure": false
+    },
+    {
+     "t": "Myself and my wife no longer have a home loan with the National Australia Bank.",
+     "who": "self",
+     "src": "removal",
+     "removed": "2026-08-04",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 4,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings and transaction accounts joint with spouse. — NAB",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings account joint with spouse. — Macquarie",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Nabtrade account joint with spouse. No assets held here. Retained for record keeping purposes only. — NAB",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings and transaction accounts joint with spouse. — NAB",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings account joint with spouse. — Macquarie",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Nabtrade account joint with spouse. No assets held here. Retained for record keeping purposes only. — NAB",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Business bank account. — NAB",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings. — NAB.",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Myself and my wife now have transaction accounts with Suncorp Bank.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-04",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Australian Super",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "ANZ Smart Choice Super",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Income as a consultant including work for the McKell Institute.",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "My wife no longer receives a consultancy income from the McKell Institute. She now receives employment income from them as their Executive Director, WA.",
+     "who": "partner",
+     "src": "added",
+     "date": "2025-08-08",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 20,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Qantas Chairman's Lounge access;",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Beyond Lounge access;",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Foxtel for my electorate office from Subscription Television Australia",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Myself and my wife accepted 2 tickets to the Rottnest After Dark event on Friday, 4 April\n2025, from the Rottnest Chamber and Commerce.\nMyself and my wife accepted 2 tickets to the West Coast Eagles v Fremantle Dockers Derby\non Sunday, 30 March 2025 from the West Australian\nFootball Commission.\nI received room upgrade at Shangri- La Sydney during my stay dated Saturday\n3 May to Sunday 4 May.\nMyself and my son accepted 2 tickets to the Socceroos v Japan match on Thursday 5 June\n2025 at Optus Stadium, from Optus.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-08",
+     "unsure": false
+    },
+    {
+     "t": "Myself and my wife accepted tickets to the Press Gallery Midwinter Ball on Wednesday 27 August 2025 provided by Qantas Airways Limited.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-01",
+     "unsure": false
+    },
+    {
+     "t": "I received an unsolicited room upgrade at Shangri-La Sydney during my stay dated Sunday\n21 September, 2025 to Tuesday 23 September, 2025.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-24",
+     "unsure": false
+    },
+    {
+     "t": "Myself and my wife accepted tickets to the 2025 Telethon Ball from Seven West Media.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-27",
+     "unsure": false
+    },
+    {
+     "t": "I received an unsolicited room upgrade at Shangri-La Sydney during my stay dated Wednesday 22 October, 2025 to Friday 24 October, 2025",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-27",
+     "unsure": false
+    },
+    {
+     "t": "Myself and my wife accepted tickets to The West Test, Ashes Day 1 on Friday, 21 November 2025 from Mike Baird, Chair at Cricket Australia.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-25",
+     "unsure": false
+    },
+    {
+     "t": "I received a room upgrade at Shangri-La Sydney during my stay 6 to 7 November and on 10 to 12 November 2025.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-25",
+     "unsure": false
+    },
+    {
+     "t": "My wife has been gifted a Virgin Beyond Membership from Virgin Australia.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-25",
+     "unsure": false
+    },
+    {
+     "t": "I received a room upgrade for my stay at the Shangri-La Sydney on the night of Sunday 8 February 2026.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-02-11",
+     "unsure": false
+    },
+    {
+     "t": "My wife accepted two tickets from Anacta to the 2026 AFL State of Origin match on Saturday 14 February 2026 at Optus Stadium. I attended with her as a guest.",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-02-23",
+     "unsure": false
+    },
+    {
+     "t": "Flight upgrade from Virgin Australia on 10 March 2026 flying from Perth to Adelaide.",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-03-11",
+     "unsure": false
+    },
+    {
+     "t": "My wife received tickets from Fortescue for herself and our son to the West Coast Fever game on 15 March 2026. These were provided to her in her professional capacity as Executive Director of McKell Western Australia.",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-03-23",
+     "unsure": false
+    },
+    {
+     "t": "I accepted two tickets to the West Coast Eagles vs Fremantle Dockers AFL game on Sunday 19 April 2026 from WA Football.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-04-24",
+     "unsure": false
+    },
+    {
+     "t": "Accommodation upgrades at the Shangri-La in Cairns 27-30 April and Shangri-La Sydney 30 April to 1 May.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-14",
+     "unsure": false
+    },
+    {
+     "t": "Myself and my wife accepted tickets to attend the Federal Parliamentary Press Gallery Midwinter Ball on Wednesday, 1 July 2026, from Sky News.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-02",
+     "unsure": false
+    },
+    {
+     "t": "Room upgrade at the Shangri La Sydney Hotel on Saturday 12 September.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-15",
+     "unsure": false
+    },
+    {
+     "t": "Room upgrade at the Shangri-La Hotel in Sydney for my stay on 18-20 October 2026.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-26",
+     "unsure": false
+    },
+    {
+     "t": "I received a room upgrade at Shangri-La Sydney during my stay dated Wednesday, 18 November 2026 to Thursday, 19 November 2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-25",
+     "unsure": false
+    },
+    {
+     "t": "I accepted tickets for myself and my wife to attend the 2026 Telethon Ball held on Saturday 17 October 2026 from Seven West Media.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-25",
+     "unsure": false
+    },
+    {
+     "t": "Room upgrade at Shangri-La Sydney during my stay dated Monday, 30 November 2026 to Wednesday, 2 December 2026.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-12-04",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 5,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Australian Labor Party (WA Branch) (Member)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "United Workers Union (Member)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Republican Movement (Member)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Fremantle Dockers (Member)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Labor Party (WA Branch) (Member)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "National Archives of Australia Member",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "I have paid for a membership of the Perth Bears Rugby League Club.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-19",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "My wife is completing a doctorate at Curtin University.",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

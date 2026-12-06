@@ -1,0 +1,302 @@
+{
+ "name": "Murray Watt",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/245759",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Ashgrove, Queensland — Residential",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "ME Bank — Mortgage on residential property",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "ME Bank — Credit Card",
+     "who": null,
+     "src": "statement",
+     "removed": "2026-02-03"
+    },
+    {
+     "t": "Credit Card | Bank of Queensland",
+     "who": null,
+     "src": "added",
+     "date": "2026-02-03",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "ME Bank — Savings x 4",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Superannuation",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Life Insurance",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 5,
+   "others": [],
+   "entries": [
+    {
+     "t": "Qantas Chairman's Lounge Membership",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Beyond Lounge Membership",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "2 x Socceroos Jerseys supplied by Football Australia at Parliament House Event, 26 November 2025",
+     "who": null,
+     "src": "added",
+     "date": "2025-12-01",
+     "unsure": false
+    },
+    {
+     "t": "Gifted Socceroos Jersey by Football Australia",
+     "who": null,
+     "src": "added",
+     "date": "2026-05-18",
+     "unsure": false
+    },
+    {
+     "t": "Gifted a signed book 'Antarctica: The Complete Story. David McGonigal, Lynn Woodworth Hardback - 2003', by David McGonigal at the National Museum opening of Antarctica Exhibit.  Museum provided additional gift bag and t-shirt.",
+     "who": null,
+     "src": "added",
+     "date": "2026-07-02",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 14,
+   "others": [],
+   "entries": [
+    {
+     "t": "2 x Corporate Tickets to Dolphins v Cowboys NRL Game at Suncorp Stadium 17/7/25 gifted by City of Moreton Bay.",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Gifted 2 x tickets to the 2025 Mid-Winter Ball on 27 August by The Guardian",
+     "who": null,
+     "src": "added",
+     "date": "2025-09-14",
+     "unsure": false
+    },
+    {
+     "t": "2 x corporate tickets to Brisbane Lions v Geelong AFL Grand Final in Melbourne on 27 September 2025, gifted by Asahi.",
+     "who": null,
+     "src": "added",
+     "date": "2025-09-30",
+     "unsure": false
+    },
+    {
+     "t": "2 x Corporate tickets from Cricket Australia to Day 2 Session of Australia v England Test Cricket at the Gabba - Friday 5 December 2025.",
+     "who": null,
+     "src": "added",
+     "date": "2025-12-14",
+     "unsure": false
+    },
+    {
+     "t": "2 x Corporate tickets from Anacta Strategies to Day 4 Session of Australia v England Test Cricket at the Gabba - Sunday 7 December 2025.",
+     "who": null,
+     "src": "added",
+     "date": "2025-12-14",
+     "unsure": false
+    },
+    {
+     "t": "4 x General Admission tickets to the Brisbane Roar FC v Auckland FC on Friday 9 January 2026 at Suncorp Stadium, gifted by Suncorp.",
+     "who": null,
+     "src": "added",
+     "date": "2026-01-12",
+     "unsure": false
+    },
+    {
+     "t": "1 x ticket to the World Surfing Conservation Conference in February 2026 held at the Gold Coast for staff member of Electorate Office who attended on my behalf. Ticket provided by the conference organisers.",
+     "who": null,
+     "src": "added",
+     "date": "2026-02-16",
+     "unsure": false
+    },
+    {
+     "t": "4 x corporate hospitality tickets to Melbourne F1 Grand Prix on Sunday 8 March 2026 - guest of Victorian Government.",
+     "who": null,
+     "src": "added",
+     "date": "2026-03-12",
+     "unsure": false
+    },
+    {
+     "t": "Great Barrier Reef Foundation hosted a one day visit, including return flights, to the Reef at Lady Elliot Island on 20 May 2026 ahead of UNESCO decision.",
+     "who": null,
+     "src": "added",
+     "date": "2026-05-26",
+     "unsure": false
+    },
+    {
+     "t": "Ticket for Minister and staff member to 2026 Mid-Winter Ball, gifted by Sky News.",
+     "who": null,
+     "src": "added",
+     "date": "2026-07-02",
+     "unsure": false
+    },
+    {
+     "t": "One night’s accommodation at Government House on Norfolk Island, as a guest of the Norfolk Island Administrator, during official visit in August 2026.",
+     "who": null,
+     "src": "added",
+     "date": "2026-08-07",
+     "unsure": false
+    },
+    {
+     "t": "AFL provided 2 x corporate tickets to Brisbane Lions v Adelaide Crows at the Gabba on 12 September 2026",
+     "who": null,
+     "src": "added",
+     "date": "2026-09-16",
+     "unsure": false
+    },
+    {
+     "t": "2 x corporate tickets gifted by Asahi to 2026 AFL Grand Final in Melbourne",
+     "who": null,
+     "src": "added",
+     "date": "2026-09-28",
+     "unsure": false
+    },
+    {
+     "t": "Football Australia gifted 4 x tickets to Socceroos v Brazil match at Suncorp Stadium Brisbane on 29 September 2026",
+     "who": null,
+     "src": "added",
+     "date": "2026-10-06",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "officeHolderDonating",
+   "label": "Groups they hold office in or donate to",
+   "one": "group",
+   "many": "groups",
+   "count": 6,
+   "others": [],
+   "entries": [
+    {
+     "t": "Australian Labor Party (Qld Branch)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Queensland Left (Labor Party)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Lawyers for Human Rights",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "United Workers Union",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Together Union",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "BUPA Health Insurance",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Australian Lawyers for Human Rights",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Patron of Friends of the ABC Queensland",
+     "who": null,
+     "src": "statement",
+     "removed": "2025-11-05"
+    },
+    {
+     "t": "Supporter Annual Membership to Emily's List (no voting rights)",
+     "who": null,
+     "src": "added",
+     "date": "2025-11-20",
+     "unsure": false
+    }
+   ]
+  }
+ ]
+}

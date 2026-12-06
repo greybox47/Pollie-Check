@@ -1,0 +1,163 @@
+{
+ "name": "Slade Brockman",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/30484",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "North Lake — Residential",
+     "who": null,
+     "src": "statement",
+     "removed": "2026-02-04"
+    },
+    {
+     "t": "Griffith — Residential",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Applecross - primary residence",
+     "who": null,
+     "src": "added",
+     "date": "2026-02-04",
+     "unsure": false
+    },
+    {
+     "t": "North Lake - investment",
+     "who": null,
+     "src": "added",
+     "date": "2026-02-04",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "P&N Bank — Mortgage on Griffiths property",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on Applecross Property - P&N Bank",
+     "who": null,
+     "src": "added",
+     "date": "2026-02-04",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "P&N Bank — Savings / Offset",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Life Insurance",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Foxtel subscription at Electorate Office",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "Perth Airport Parking Permit",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Qantas Chairman's Lounge Membership",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Australia Club Membership",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "September 20 - 27, 2026\nTaipei Economic & Cultural Office in Australia - flights, accommodation & hospitality in Taiwan",
+     "who": null,
+     "src": "added",
+     "date": "2026-11-03",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "officeHolderDonating",
+   "label": "Groups they hold office in or donate to",
+   "one": "group",
+   "many": "groups",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Liberal Party of WA",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  }
+ ]
+}

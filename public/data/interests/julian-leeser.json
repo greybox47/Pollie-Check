@@ -1,0 +1,833 @@
+{
+ "name": "Julian Leeser",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/109556/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Thornleigh — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Thornleigh — Residential",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Counsel's Chambers Limited",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "registeredDirectorshipsOfCompanies",
+   "label": "Company directorships",
+   "one": "directorship",
+   "many": "directorships",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Ramsay Centre for Western Civilisation — Education",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2025-10-24"
+    },
+    {
+     "t": "NSW Anti-Discrimination Board — NSW Government entity",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2025-10-24"
+    },
+    {
+     "t": "Council Member of the Council of Abbotsleigh School — Education",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Residential Mortgage — Adelaide Bendigo Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Residential Mortgage — Adelaide Bendigo Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 5,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Investment Account — Colonial First State",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Account — ANZ",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Account — ANZ",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Account — NAB",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Account — Adelaide Bendigo",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Investment Account — Colonial First State",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Account — ANZ",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Account — ANZ",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Account — NAB",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings Account — Adelaide Bendigo",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Superannuation Fund - Colonial First State",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Life Insurance Asterton",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Motor Vehicle - Mazda 3",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2025-10-24"
+    },
+    {
+     "t": "Superannuation Fund - Colonial First State",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation Fund - First State Super",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Life Insurance Asterton",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Motor Vehicle - Kia EV6",
+     "who": "partner",
+     "src": "added",
+     "date": "2025-10-24",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Directors' fees from Ramsay Centre for Western Civilisation Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Income from Investments as set out above",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Income from business as a barrister",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Board member fees from the NSW Anti-Discrimination Board",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Income from Investments as set out above",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 6,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Membership of the Qantas Chairman's Lounge",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Membership of Virgin The Club",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Foxtel Services at the Electorate Office",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Membership of the Qantas Chairman's Lounge",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Membership of Virgin The Club",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Painting - Biripi Billabongs - Registered Number A219 - Thomas Smith",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-12",
+     "unsure": false
+    },
+    {
+     "t": "July 30, 2026 - Garma Festival Tickets for Me & my family - Guests of Yothu Yindi Foundation",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-29",
+     "unsure": false
+    },
+    {
+     "t": "Artworks from Nina Sanadze",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-15",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 27,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "April 20, 2025 Attendance at Guys and Dolls Musical - Handa Opera, Sydney Harbour",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "June 25, 2025 National Press Club Lunch - Guest of Woolworths",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "July 2, 2025 Concert Live at the Great: Richard Tognetti x Konstantin Shamray",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "July 10, 2025 Attendance at Cairns Indigenous Arts Fair",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "August 1 - 3, 2025 Attendance at Yothu Yindi Foundation Garma Festival",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "August 5 - 6, 2025 Attendance at Philanthropy Australia Summit",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "August 7, 2025 Attendance at Darwin Aboriginal Art Fair Opening Ceremony",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "August 8, 2025 Attendance at Telstra NATSIAA Awards Ceremony, Darwin",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "August 13, 2025 Melbourne Symphony Orchestra Send Off Concert",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "April 20, 2025 Attendance at Guys and Dolls Musical - Handa Opera, Sydney Harbour",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "July 2, 2025, concert Live at the Great: Richard Tognetti x Konstantin Shamray",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Guest of News Limited to the Parliamentary Press Gallery Mid Winter Ball",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-24",
+     "unsure": false
+    },
+    {
+     "t": "Attendance at ABA Conference courtesy of the Australian Bar Association",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-24",
+     "unsure": false
+    },
+    {
+     "t": "Lifeline Harbour to Hawkesbury Sydney Gala Ball - Guest of Lifeline",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-24",
+     "unsure": false
+    },
+    {
+     "t": "Northern District Cricket Club Centenary Dinner - Guest of Northern District Cricket Club",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-24",
+     "unsure": false
+    },
+    {
+     "t": "Two tickets from the Sydney Theatre Company to attend the Sydney Theatre Company 2026 Season Launch.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-24",
+     "unsure": false
+    },
+    {
+     "t": "Two tickets from Alexis Fishman to attend a performance of Anne Being Frank.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-24",
+     "unsure": false
+    },
+    {
+     "t": "Two tickets from MOST to attend the IFAC Handa Australian Singing Competition Finals.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-24",
+     "unsure": false
+    },
+    {
+     "t": "Ticket from the Sydney Theatre Company to attend The Talented Mr Ripley",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-24",
+     "unsure": false
+    },
+    {
+     "t": "Lifeline Harbour to Hawkesbury Sydney Gala Ball - Guest of Lifeline",
+     "who": "partner",
+     "src": "added",
+     "date": "2025-10-24",
+     "unsure": false
+    },
+    {
+     "t": "Ticket from the Sydney Theatre Company to attend the Talented Mr Ripley",
+     "who": "partner",
+     "src": "added",
+     "date": "2025-10-24",
+     "unsure": false
+    },
+    {
+     "t": "Two tickets from Australian Chamber Orchestra to attend a performance of Mountain",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-24",
+     "unsure": false
+    },
+    {
+     "t": "November 11,2025 Attendance at Who's Afraid of Virginia Woolf - Roslyn Packer Theatre",
+     "who": "self",
+     "src": "added",
+     "date": "2026-04-20",
+     "unsure": false
+    },
+    {
+     "t": "November 19,2025 Attendance at ARIA Awards - Hordern Pavilion",
+     "who": "self",
+     "src": "added",
+     "date": "2026-04-20",
+     "unsure": false
+    },
+    {
+     "t": "January 27,2026 Attendance at Hansel & Gretel - Sydney Opera House",
+     "who": "self",
+     "src": "added",
+     "date": "2026-04-20",
+     "unsure": false
+    },
+    {
+     "t": "March 17, 2026 Attendance at Eugene Onegin - Sydney Opera House",
+     "who": "self",
+     "src": "added",
+     "date": "2026-04-20",
+     "unsure": false
+    },
+    {
+     "t": "April 7, 2026 Attendance at Flora - Sydney Opera House",
+     "who": "self",
+     "src": "added",
+     "date": "2026-04-20",
+     "unsure": false
+    },
+    {
+     "t": "July 1, 2026 - Press Gallery Mid Winter Ball - Guest of NITV",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-29",
+     "unsure": false
+    },
+    {
+     "t": "July 31 - August 1,2026 - Garma Festival Ticket - Guest of Yothu Yindi Foundation",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-29",
+     "unsure": false
+    },
+    {
+     "t": "July 31 - August 1,2026 - Garma Festival Ticket - Guest of Yothu Yindi Foundation",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-07-29",
+     "unsure": false
+    },
+    {
+     "t": "July 31 - August 1,2026 - Garma Festival Tickets - Guest of Yothu Yindi Foundation",
+     "who": "children",
+     "src": "added",
+     "date": "2026-07-29",
+     "unsure": false
+    },
+    {
+     "t": "August 8,2026 - Musica Viva - Nicolas Altstaedt and Thomas Dunford - Guests of Musica Viva Australia",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-15",
+     "unsure": false
+    },
+    {
+     "t": "August 20,2026 - Stravinsky, Mills & Shostakovich - Guests of Australian World Orchestra",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-15",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 35,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Australian Community Inspired Association Inc - Patron",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Jewish Historical Society - Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Monarchist League - Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Berowra Lions Club - Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Berowra Rotary Club - Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "B'nai B'rith - Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Cherrybrook Chinese Community Association - Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Chinese Australian Forum - Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Club Berowra - Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Dangar Island Bowling Club - Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Dural and District Business Chamber of Commerce - Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Emanuel Synagogue - Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Glenorie RSL - Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Hornsby Chamber of Commerce - Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Hornsby Connect - Patron",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Hornsby Gang Show - Patron",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Hornsby Kuring-gai and Hills District Cricket Association - Patron",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Hornsby Model Engineers - Patron",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Hornsby RSL - Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Liberal Party of Australia (NSW Division) - Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Life Education - Ambassador",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mentoring Men - Ambassador",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mooney Mooney Club on the Hawkesbury (Revesby Workers' Club & Revesby Workers' Sports Club) - Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Northside Montessori Society - Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "North West Sydney Tennis - Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "NSW Jewish Board of Deputies - Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Old Cranbrookians Association - Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Operation Food for Life - Patron",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Parents Beyond Breakup - Patron",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Parramatta and District Synagogue - Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Samuel Griffith Society - Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Sydney Cricket Ground - Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Teach for Australia - Ambassador",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Together for Humanity Foundation - Patron",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "West Pennant Hills Sports Club - Member",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "NSW Bar Association",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Northside Montessori Society - Member",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Sixth Floor Limited",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 0,
+   "others": [
+    "children"
+   ],
+   "entries": [
+    {
+     "t": "Not Applicabale",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

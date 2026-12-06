@@ -1,0 +1,487 @@
+{
+ "name": "Susan Templeman",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/181810/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 4,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Winmalee NSW — Primary residence",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Campbell ACT — Residence",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Wentworth Falls NSW — Rural property, managed for the purposes of environmental conservation and recreation. Interest held via unit holdings in Project Tableland Environment Trust",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Hazelbrook NSW — Part owner of family member's residence",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Winmalee NSW — Primary residence",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Wentworth Falls NSW — Rural property, managed for the purposes of environmental conservation and recreation. Interest held via unit holdings in Project Tableland Environment Trust",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Templeman-Fuller Superannuation Pty Ltd",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Templeman-Fuller Superannuation Pty Ltd",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "trusts",
+   "label": "Trusts",
+   "one": "trust",
+   "many": "trusts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "The Nirvana Trust — Family Trust — Yes",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Nirvana Trust — Family Trust — Yes",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Project Tableland Environment Trust — Unit Trust-Fixed — Unit holder",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Nirvana Trust — Family Trust — Yes (as trustee)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Nirvana Trust — Family Trust — Yes (as trustee)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "registeredDirectorshipsOfCompanies",
+   "label": "Company directorships",
+   "one": "directorship",
+   "many": "directorships",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Project Tableland Pty Ltd. Director. — Trustee of Project Tableland Environment Trust. The Trust exists to facilitate the shared ownership between unitholders of a single property, managed for the purposes of environment conservation and recreation.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Templeman Consulting Pty Ltd — Not operating",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Visa credit card — Macquarie Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage — Macquarie Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Visa credit card — Macquarie Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Visa credit card — St George Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 4,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings account x 2 — ANZ",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Cheque — ANZ",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Cash management — Macquarie",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — Rabobank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings account x 2 — ANZ",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Cheque — St George",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Cash management — Macquarie",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — Rabobank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Car - Mazda MX5",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-10-23"
+    },
+    {
+     "t": "Car Mazda CX3",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "PSA Superannuation",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 14,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "QANTAS Chairman's Lounge membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin club membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "FOXTEL complimentary subscription installed at Electorate Office",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "QANTAS Chairman's Lounge membership",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Club Membership",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "The Joan - Penrith Youth Orchestra - 25 May 2025 2 tickets\nFoxtel - Premiere of Mix Tape at Oxford Arts Factory - 11 June 2025 2 tickets\nPinchgut Opera - The Fairy Queen at Roslyn Packer Theatre - 7 June 2025 2 tickets\nBell Shakespeare - Coriolanus at the The Neilson Nutshell - 25 June 2025 2 tickets\nFoxtel - Mid Winter Ball - Parliament House - 27 August - 1 ticket\nBell Shakespeare - Romeo and Juliet at Canberra Playhouse - 31 August 2025 2tickets",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-03",
+     "unsure": false
+    },
+    {
+     "t": "Sydney Dance Company - Opening Night of Continuum - 22 October 2025 - 2 tickets\nNational Gallery of Australia Foundation - Gala Dinner - 1 November 2025 2 tickets\nOpening night Sydney Season ‘Echoing the Future’ – NAISDA - 20 November 2025 - 2 tickets\nWestern Sydney Wanderers FC - Western Sydney Wanderers FC v Sydney FC - 29 November 2025- 2 tickets",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-09",
+     "unsure": false
+    },
+    {
+     "t": "Sydney Philharmonia Choirs - Gloria! 7 March 2026 2 tickets\nOpera Australia - Eugene Onegin 17 March 2026 2 tickets",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-25",
+     "unsure": true
+    },
+    {
+     "t": "AFC Women's Asian Cup 2026 Sunday, March 8, 2026 08:00PM - 10:00PM Match 14: AUS v KOR - VVIP Guest - FGV Stadium Australia, Sydney 2 tickets and parking\nAFC Women's Asian Cup 2026 Wednesday, March 18, 2026 08:00PM - 10:00PM Match 24: W21 vs W22 - VVIP Guest - FGV Stadium Australia, Sydney AFC 2 tickets and parking\nWomen's Asian Cup 2026 Saturday, March 21, 2026 08:00PM - 10:00PM Match 27: Final - VVIP Guest - FGV Stadium Australia, Sydney 2 tickets and parking",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-25",
+     "unsure": true
+    },
+    {
+     "t": "CommBank Matildas Vs Mexico – Game 2, 9 June 2026 2 tickets from Football Australia",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-29",
+     "unsure": false
+    },
+    {
+     "t": "Guest on the Foxtel Group table at the Federal Parliament Press Gallery Midwinter Ball. Held on Wednesday 1 July in the Great Hall at Parliament House, Canberra.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-02",
+     "unsure": false
+    },
+    {
+     "t": "Two tickets to My Fair Lady - Opera Australia - Saturday 10 October 2026.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-28",
+     "unsure": false
+    },
+    {
+     "t": "11 November 2026 - Hawkesbury Local Business Awards\nClarendon - 2 Tickets",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-20",
+     "unsure": false
+    },
+    {
+     "t": "13 November 2026 - Sydney Peace Prize Gala Dinner, Sydney Peace Foundation - 1 Ticket",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-20",
+     "unsure": false
+    },
+    {
+     "t": "15 November 2026 - Beethoven's Pastoral, Australian Chamber Orchestra - 2 Tickets",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-20",
+     "unsure": false
+    },
+    {
+     "t": "18 November 2026 - ARIA Awards, guest of ARIA - 2 Tickets",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-20",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Trip to Papua New Guinea from 15 to 21 February 2026 as part of the Australian Regional Leadership Initiative to see the impact of Australia's overseas development assistance. Travel, accommodation and meals valued at approximately $5,000 and funded by the Gates Foundation.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-02-26",
+     "unsure": false
+    },
+    {
+     "t": "Self- Airfares and accommodation to participate in the ICA Study Tour - Europe, UK and US (27 Sept - 7 October 2026)\n(Self- Airfares and accommodation to participate in the AmCham/ICA US Study Tour (21 - 26 July 2024) provided by the American Chamber of Commerce in Australia and the Insurance Council of Australia.)",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-22",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Membership of: Hawkesbury Chamber of Commerce, Blue Mountains Cultural Centre, The Richmond Club, Windsor Leagues Club, Springwood Sports Club, Hazelbrook Bowling club, Australia Palestine Advocacy Network, Hawkesbury Environment Network, Windsor RSL, Media Entertainment and Arts Alliance, Emily's List Australia, Emu Plains Sporting and Recreation Club. Patron: Valley Heights Locomotive Heritage Museum, Blackheath RSL, Macquarie Towns Orchestra Honorary Member, Rotary Club of Springwood",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Media Entertainment and Arts Alliance",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Associate membership Australian Services Union 28 August 2025",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-03",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Patron of: Windsor Red Cross, Blackheath and Mount Victoria RSL Sub-branch, Valley Heights Rail Museum, Springwood Rotary Club, Blue Mountains Historical Society",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Patron of the Nepean District Historical Society 10 March 2026",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-25",
+     "unsure": true
+    }
+   ]
+  }
+ ],
+ "warnings": [
+  "alteration add 25/03/2026: 2 item labels but 3 entries; entries kept, category from the nearest label"
+ ]
+}

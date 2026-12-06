@@ -1,0 +1,411 @@
+{
+ "_about": "The vote watch list. Same rule for every bill: use the chamber's recorded vote on passing the bill (third reading / remaining stages / agreeing to the bill). If none was recorded, use the recorded vote on the bill's main idea (second reading). Never an amendment. 'checked' says how we confirmed what the vote was on. Descriptions are shortened from Parliament's own bill summary (linked).",
+ "issues": [
+  {
+   "id": "tax-reform-2026",
+   "short": "CGT and negative gearing changes",
+   "topic": "Tax",
+   "plain": "Replaces the 50% capital gains tax discount with indexation and a 30% minimum tax on gains, and limits negative gearing to new homes, from 1 July 2027.",
+   "bill": "Treasury Laws Amendment (Tax Reform No. 1) Bill 2026",
+   "aph": "r7493",
+   "house": {
+    "divisions": [
+     {
+      "id": "representatives/2026-06-04/16",
+      "stage": "Final vote (third reading)",
+      "checked": "Hansard: 'that this bill be now read a third time'",
+      "question": "The question is now that this bill be now read a third time."
+     }
+    ]
+   },
+   "senate": {
+    "divisions": [
+     {
+      "id": "senate/2026-06-25/22",
+      "stage": "Final vote (remaining stages)",
+      "checked": "Hansard: 'that the remaining stages of the bill be agreed to, and the bills be now passed'",
+      "question": "The question now is that the remaining stages of the bill be agreed to, and the bills be now passed."
+     }
+    ]
+   }
+  },
+  {
+   "id": "super-2026",
+   "short": "Extra tax on super over $3 million",
+   "topic": "Tax",
+   "plain": "Adds a 15% tax on earnings for super balances over $3 million, and a further 10% over $10 million.",
+   "bill": "Superannuation (Building a Stronger and Fairer Super System) Imposition Bill 2026",
+   "aph": "r7435",
+   "house": {
+    "divisions": [
+     {
+      "id": "representatives/2026-03-05/4",
+      "stage": "Main vote (second reading)",
+      "checked": "They Vote For You (edited): 'Second Reading - Agree with bill's main idea'"
+     }
+    ]
+   },
+   "senate": {
+    "divisions": [
+     {
+      "id": "senate/2026-03-10/20",
+      "stage": "Final vote (remaining stages)",
+      "checked": "They Vote For You (edited): 'Pass the bills'"
+     }
+    ]
+   }
+  },
+  {
+   "id": "firearms-2026",
+   "short": "Gun import and background-check laws",
+   "topic": "Crime and safety",
+   "plain": "Sets up firearms background checks, tightens import rules on some guns, and bans importing violent extremist material.",
+   "bill": "Combatting Antisemitism, Hate and Extremism (Firearms and Customs Laws) Bill 2026",
+   "aph": "r7421",
+   "house": {
+    "divisions": [
+     {
+      "id": "representatives/2026-01-20/3",
+      "stage": "Final vote (third reading)",
+      "checked": "Hansard: 'that the bill be read a third time'",
+      "question": "The question before the House is that the bill be read a third time."
+     }
+    ]
+   },
+   "senate": {
+    "divisions": [
+     {
+      "id": "senate/2026-01-20/7",
+      "stage": "Final vote (remaining stages)",
+      "checked": "They Vote For You (edited): 'Pass the bill'"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hate-laws-2026",
+   "short": "New hate and extremism laws",
+   "topic": "Crime and safety",
+   "plain": "New offences for preachers and leaders who advocate violence, bans on listed hate groups, tougher hate-symbol offences, and visa cancellation for hate conduct.",
+   "bill": "Combatting Antisemitism, Hate and Extremism (Criminal and Migration Laws) Bill 2026",
+   "aph": "r7422",
+   "house": {
+    "divisions": [
+     {
+      "id": "representatives/2026-01-20/5",
+      "stage": "Agreed to the bill (detail stage)",
+      "checked": "They Vote For You (edited): 'Agree with the bill'"
+     }
+    ]
+   },
+   "senate": {
+    "divisions": [
+     {
+      "id": "senate/2026-01-20/22",
+      "stage": "Final vote (remaining stages)",
+      "checked": "Hansard: 'that the remaining stages of the bill be agreed to and the bill be now passed'",
+      "question": "The question is that the remaining stages of the bill be agreed to and the bill be now passed."
+     }
+    ]
+   }
+  },
+  {
+   "id": "migration-2026",
+   "short": "Pause on some temporary visa arrivals",
+   "topic": "Immigration",
+   "plain": "Lets the government temporarily stop some temporary visa holders arriving when there's a higher risk they won't leave when their visa ends.",
+   "bill": "Migration Amendment (2026 Measures No. 1) Bill 2026",
+   "aph": "r7447",
+   "house": {
+    "divisions": [
+     {
+      "id": "representatives/2026-03-11/4",
+      "stage": "Agreed to the bill (detail stage)",
+      "checked": "They Vote For You (edited): 'Agree to the bill'"
+     }
+    ]
+   },
+   "senate": {
+    "divisions": [
+     {
+      "id": "senate/2026-03-12/24",
+      "stage": "Final vote (remaining stages)",
+      "checked": "They Vote For You (edited): 'Pass the bill'"
+     }
+    ]
+   }
+  },
+  {
+   "id": "trusts-2026",
+   "short": "30% minimum tax on family trusts",
+   "topic": "Tax",
+   "plain": "Sets a 30% minimum tax on the net income of discretionary (family) trusts from 1 July 2028.",
+   "bill": "Income Tax Rates Amendment (Minimum Tax on Discretionary Trusts) Bill 2026",
+   "aph": "r7555",
+   "house": {
+    "divisions": [
+     {
+      "id": "representatives/2026-10-29/10",
+      "stage": "Final vote (third reading)",
+      "checked": "Hansard: 'that the bill be now read a third time'",
+      "question": "The question is that the bill be now read a third time."
+     }
+    ]
+   },
+   "senate": {
+    "divisions": [],
+    "note": "No recorded Senate vote on passing this bill."
+   }
+  },
+  {
+   "id": "gambling-2026",
+   "short": "Betting ads and online gambling",
+   "topic": "Gambling",
+   "plain": "Bans betting ads during live sport, expands the BetStop self-exclusion register, bans online keno, and makes banks and online services block certain gambling payments and access.",
+   "bill": "Interactive Gambling Amendment (Gambling Reform) Bill 2026",
+   "aph": "r7520",
+   "house": {
+    "divisions": [
+     {
+      "id": "representatives/2026-08-18/11",
+      "stage": "Final vote (third reading)",
+      "checked": "Hansard: 'that the bill be read a third time'",
+      "question": "The question now is that the bill be read a third time."
+     }
+    ]
+   },
+   "senate": {
+    "divisions": [
+     {
+      "id": "senate/2026-08-19/17",
+      "stage": "Final vote (remaining stages)",
+      "checked": "Hansard: 'that the remaining stages of the bills be agreed to and the bills be now passed'",
+      "question": "The question is that the remaining stages of the bills be agreed to and the bills be now passed."
+     }
+    ]
+   }
+  },
+  {
+   "id": "duty-of-care-2026",
+   "short": "Online safety duty of care",
+   "topic": "Online",
+   "plain": "Makes online platforms legally responsible for keeping users safe, and gives the eSafety Commissioner more power.",
+   "bill": "Online Safety Amendment (Digital Duty of Care) Bill 2026",
+   "aph": "r7553",
+   "house": {
+    "divisions": [
+     {
+      "id": "representatives/2026-10-28/8",
+      "stage": "Final vote (third reading)",
+      "checked": "Hansard: 'that the bill be now read a third time'",
+      "question": "The question is that the bill be now read a third time."
+     }
+    ]
+   },
+   "senate": {
+    "divisions": [
+     {
+      "id": "senate/2026-11-24/4",
+      "stage": "Main vote (second reading)",
+      "checked": "Hansard: 'that the ... Bill 2026 be read a second time'",
+      "question": "The question now is that the Online Safety Amendment (Digital Duty of Care) Bill 2026 be read a second time."
+     }
+    ]
+   }
+  },
+  {
+   "id": "under16-2024",
+   "short": "Social media ban for under-16s",
+   "topic": "Online",
+   "plain": "Makes social media platforms take reasonable steps to stop under-16s having accounts.",
+   "bill": "Online Safety Amendment (Social Media Minimum Age) Bill 2024",
+   "aph": "r7284",
+   "house": {
+    "divisions": [
+     {
+      "id": "representatives/2024-11-27/8",
+      "stage": "Agreed to the bill (detail stage)",
+      "checked": "Hansard: 'that the bill be agreed to'",
+      "question": "The question is that the bill be agreed to."
+     }
+    ]
+   },
+   "senate": {
+    "divisions": [
+     {
+      "id": "senate/2024-11-28/65",
+      "stage": "Final vote (remaining stages)",
+      "checked": "Hansard: 'that the remaining stages of the bill be agreed to and the bill be now passed'",
+      "question": "The question now is that the remaining stages of the bill be agreed to and the bill be now passed."
+     }
+    ]
+   }
+  },
+  {
+   "id": "private-health-2026",
+   "short": "Private health rebate for over-65s",
+   "topic": "Health",
+   "plain": "Makes the private health insurance rebate for people 65 and over the same as for people under 65.",
+   "bill": "Private Health Insurance Amendment (Modernising the Private Health Insurance Rebate) Bill 2026 [No. 2]",
+   "aph": "r7564",
+   "house": {
+    "divisions": [
+     {
+      "id": "representatives/2026-11-25/6",
+      "stage": "Final vote (third reading)",
+      "checked": "Hansard heading 'Third Reading'"
+     }
+    ]
+   },
+   "senate": {
+    "divisions": [],
+    "note": "No recorded Senate vote on passing this bill."
+   }
+  },
+  {
+   "id": "electoral-2024",
+   "short": "Caps on political donations and spending",
+   "topic": "Elections",
+   "plain": "Caps donations and election spending, speeds up donation disclosure, and increases public election funding.",
+   "bill": "Electoral Legislation Amendment (Electoral Reform) Bill 2024",
+   "aph": "r7280",
+   "house": {
+    "divisions": [
+     {
+      "id": "representatives/2024-11-20/11",
+      "stage": "Final vote (third reading)",
+      "checked": "Hansard: 'that this bill be now read a third time'",
+      "question": "The question is that this bill be now read a third time."
+     }
+    ]
+   },
+   "senate": {
+    "divisions": [
+     {
+      "id": "senate/2025-02-12/42",
+      "stage": "Final vote (third reading)",
+      "checked": "They Vote For You (edited): 'Third Reading - Pass the bill'"
+     }
+    ]
+   }
+  },
+  {
+   "id": "net-zero-2024",
+   "short": "Net Zero Economy Authority",
+   "topic": "Energy",
+   "plain": "Sets up a government body to manage the economy's move to net zero emissions.",
+   "bill": "Net Zero Economy Authority Bill 2024",
+   "aph": "r7177",
+   "house": {
+    "divisions": [
+     {
+      "id": "representatives/2024-06-04/7",
+      "stage": "Agreed to the bill (detail stage)",
+      "checked": "They Vote For You (edited): 'Agree with the bill'"
+     }
+    ]
+   },
+   "senate": {
+    "divisions": [
+     {
+      "id": "senate/2024-08-22/28",
+      "stage": "Final vote (remaining stages)",
+      "checked": "Hansard: 'that the remaining stages of the bills be agreed to and the bills be now passed'",
+      "question": "The question now is that the remaining stages of the bills be agreed to and the bills be now passed."
+     }
+    ]
+   }
+  },
+  {
+   "id": "live-sheep-2024",
+   "short": "Ban on live sheep exports by sea",
+   "topic": "Farming",
+   "plain": "Bans exporting live sheep by sea from 1 May 2028, with money to help the industry move on.",
+   "bill": "Export Control Amendment (Ending Live Sheep Exports by Sea) Bill 2024",
+   "aph": "r7203",
+   "house": {
+    "divisions": [
+     {
+      "id": "representatives/2024-06-26/3",
+      "stage": "Main vote (second reading)",
+      "checked": "They Vote For You (edited): 'Agree with the bill's main idea'"
+     }
+    ]
+   },
+   "senate": {
+    "divisions": [
+     {
+      "id": "senate/2024-07-01/19",
+      "stage": "Final vote (remaining stages)",
+      "checked": "Hansard: 'that the remaining stages of the bill be agreed to and the bill be now passed'",
+      "question": "The question now is that the remaining stages of the bill be agreed to and the bill be now passed."
+     }
+    ]
+   }
+  },
+  {
+   "id": "help-to-buy-2024",
+   "short": "Help to Buy home scheme",
+   "topic": "Housing",
+   "plain": "Sets up a government shared-equity scheme to help low and middle income earners buy a home.",
+   "bill": "Help to Buy Bill 2023",
+   "aph": "r7123",
+   "house": {
+    "divisions": [
+     {
+      "id": "representatives/2024-02-28/1",
+      "stage": "Main vote (second reading)",
+      "checked": "They Vote For You (edited): 'Agree with the bills'"
+     }
+    ]
+   },
+   "senate": {
+    "divisions": [
+     {
+      "id": "senate/2024-11-26/4",
+      "stage": "Final vote (remaining stages)",
+      "checked": "Hansard: 'that the remaining stages of the bills be agreed to and the bills be now passed'",
+      "question": "The question now is that the remaining stages of the bills be agreed to and the bills be now passed."
+     }
+    ]
+   }
+  },
+  {
+   "id": "student-debt-2025",
+   "short": "20% cut to student debt",
+   "topic": "Education",
+   "plain": "Cuts HECS and other student debts by 20% and raises the income at which repayments start.",
+   "bill": "Universities Accord (Cutting Student Debt by 20 Per Cent) Bill 2025",
+   "aph": "r7342",
+   "house": {
+    "divisions": [],
+    "note": "No recorded House vote on passing this bill."
+   },
+   "senate": {
+    "divisions": [
+     {
+      "id": "senate/2025-07-31/4",
+      "stage": "Final vote (third reading)",
+      "checked": "They Vote For You (edited): 'Third Reading - Pass the bill'"
+     }
+    ]
+   }
+  }
+ ],
+ "pending": [
+  {
+   "id": "ndis-2026",
+   "short": "NDIS changes",
+   "bill": "National Disability Insurance Scheme Amendment (Securing the NDIS for Future Generations) Bill 2026",
+   "aph": "r7487",
+   "why": "We have not yet confirmed which recorded vote passed this bill in each chamber, so no votes are shown."
+  },
+  {
+   "id": "nuclear-2026",
+   "short": "Lifting the nuclear power ban",
+   "bill": "Environment and Other Legislation Amendment (Removing Nuclear Energy Prohibitions) Bill 2026",
+   "aph": "s1486",
+   "why": "Before the Senate. Added when it gets a recorded vote."
+  }
+ ]
+}

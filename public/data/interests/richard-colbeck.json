@@ -1,0 +1,266 @@
+{
+ "name": "Richard Colbeck",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/00AOL",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Devonport, Tasmania — Residence",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Devonport, Tasmania — Investment Property",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "AMP PTY LTD",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "partnerships",
+   "label": "Partnerships",
+   "one": "partnership",
+   "many": "partnerships",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Consulting/Contracting — R.M. & G.M. Colbeck — Partner",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Commonwealth Bank — Savings Accounts x 6",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Superannuation - AMP",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation - Spirit Super",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Motor Vehicles x 2",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Investment Property - Rent",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Complimentary Subscription Television (Foxtel) provided by ASTRA",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "15 September 2026 - Signed Tasmanian Devils Football Club VFL Jersey courtesy of the Tasmania Football Club",
+     "who": null,
+     "src": "added",
+     "date": "2026-09-21",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 7,
+   "others": [],
+   "entries": [
+    {
+     "t": "Qantas - Chairmans Lounge Membership",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin - Platinum Membership",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Parliamentary Delegation to Taiwan (18-22 Oct 2025). Flights, attendance and hospitality as guest of the Taipei Economic and Cultural Office",
+     "who": null,
+     "src": "added",
+     "date": "2025-12-01",
+     "unsure": false
+    },
+    {
+     "t": "27 December 2025 Attendance at Day 2 - The Ashes Boxing Day Test Australia v England - Melbourne - from Cricket Australia",
+     "who": null,
+     "src": "added",
+     "date": "2026-03-19",
+     "unsure": false
+    },
+    {
+     "t": "Flights, accommodation and hospitality provided by the Indonesian Government for travel to Cultural Immersion Program - Solo Royal Arts Mastery, Indonesia from 19-23 May 2026",
+     "who": null,
+     "src": "added",
+     "date": "2026-06-25",
+     "unsure": false
+    },
+    {
+     "t": "FIFA World Cup tickets - 14 June 2026 Turkey vs Australia  and 20 June 2026 USA vs Australia. Courtesy of Football Australia",
+     "who": null,
+     "src": "added",
+     "date": "2026-08-30",
+     "unsure": false
+    },
+    {
+     "t": "Corporate Box Tickets to  Seattle Mariners Major League Baseball Game - 16 June 2026. Courtesy of Football Australia",
+     "who": null,
+     "src": "added",
+     "date": "2026-08-30",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "officeHolderDonating",
+   "label": "Groups they hold office in or donate to",
+   "one": "group",
+   "many": "groups",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Vice President - Devonport Agricultural & Pastoral Society (DAPS)",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 10,
+   "others": [],
+   "entries": [
+    {
+     "t": "Membership of the Liberal Party of Australia (Tas Division)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Membership of the Devonport Chamber of Commerce and Industry Inc.",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Membership of the Devonport Agricultural & Pastoral Society Inc",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Membership of the Tasmanian Arboretum Inc",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Membership of the Emu Valley Rhododendron Society Inc",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Membership of the Essendon Football Club",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Membership of the Hungerford & Associated Memberships",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Membership of the Australian Parliamentary Sports Club",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Patron of the Mersey Leven Vietnam Veterans Association",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Membership of the Rotary Club of Devonport North Inc.",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  }
+ ]
+}

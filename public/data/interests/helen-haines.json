@@ -1,0 +1,427 @@
+{
+ "name": "Helen Haines",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/282335/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Wangaratta, Victoria (jointly held with spouse) — Family home, Beef and cattle farm business",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Northcote, Victoria (50% share of property jointly held with spouse) — Residential investment property",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Wangaratta, Victoria (jointly held with spouse) — Family home, Beef and cattle farm business",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Northcote, Victoria (50% share jointly held with spouse) — Residential investment property",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2025-12-16"
+    },
+    {
+     "t": "Northcote, Victoria\nResidential investment property held jointly with spouse",
+     "who": "partner",
+     "src": "added",
+     "date": "2025-12-16",
+     "unsure": false
+    },
+    {
+     "t": "Northcote, Victoria Residential investment property jointly held with spouse",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-16",
+     "unsure": false,
+     "removed": "2025-12-16"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "CBA jointly held with spouse",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "AMC, ANZ, BHP, CBA, CSL, IPL, NAB, ORA, SHV, TCL, TLS, WBC, WOW",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "registeredDirectorshipsOfCompanies",
+   "label": "Company directorships",
+   "one": "directorship",
+   "many": "directorships",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "P and H Haines Investments Pty Ltd ATF Haines Superannuation Fund MDA\nHeld jointly with spouse",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-14",
+     "unsure": true
+    }
+   ]
+  },
+  {
+   "key": "partnerships",
+   "label": "Partnerships",
+   "one": "partnership",
+   "many": "partnerships",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "PJ & HM Haines — Financial and Business Operation Partner — Farming",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "PJ & HM Haines — Financial and Business Operation Partner — Farming",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "investments",
+   "label": "Investments",
+   "one": "investment",
+   "many": "investments",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Held jointly with spouse\nP and H Haines Investments Pty Ltd ATF Haines Superannuation Fund MDA",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-14",
+     "unsure": true
+    },
+    {
+     "t": "Australian Equities Extension Fund\nAustralian Small and Mid-Cap\nWaveStone Australian Share I\nMulti Strategy Alternative 2\nCC JCB Active Bond B\nDiversified Australian Fixed Income Fund\nMutual Credit\nMutual High Yield\nAlceon Australian Property Fund\nCC Sage Capital Absolute Return\nMulti Strategy Alternative\nArrowstreet Global Equity No.2 Class E\nCustom Portfolio Solutions - Global Growth Fund\nGlobal Small and Mid-Cap\nMFS Concentrated Global Equity Trust\nVinva Global Alpha Extension Fund – Class F Units\nBetaShares U.S. Treasury Bond 20+ Year ETF – Currency Hedged\nClearBridge Global Infras Val\nResolution Capital Global Property Securities Fund (Unhedged) - Series II – Class B\nFindex MDA Equity Trust\nFindex MDA Fixed Income Trust",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-14",
+     "unsure": true
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Home loan mortgage CBA",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-16",
+     "unsure": false
+    },
+    {
+     "t": "Home loan mortgage CBA",
+     "who": "partner",
+     "src": "added",
+     "date": "2025-12-16",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings — CBA, ING, ANZ",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — CBA, ING, ANZ",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 3,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "P & H Haines PTY, LTD ATF Haines Self Managed Superannuation Fund (jointly with spouse)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Beef cattle herd (jointly with spouse)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Water use licence of 56.0ML in trading zone 9B King (jointly with spouse)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "P & H Haines PTY, LTD ATF Haines Self Managed Superannuation Fund (jointly with spouse)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Beef cattle herd (jointly with spouse)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Water use licence of 56.0ML in trading zone 9B King (jointly with spouse)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Beef cattle farm business partnership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Beef cattle farm business partnership",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation Income Pension",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 14,
+   "others": [],
+   "entries": [
+    {
+     "t": "June 3 2025 - Book: Careless People - A story of where I used to work by Sarah Wynn-Williams from Reset Tech. Value $29.75",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "June 5 2025 - Book: Pearl Bradshaw - Princess of Hotham by Stephen Whiteside from Stephen Whiteside. Value $29.99",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "09-Oct-25: 18 cans Little Creatures Pale Ale, 24 cans Carlton Draught, 24 cans Coopers Lager - from the Brewers Association of Australia\n29-Oct-25: Plush koala toy - from Australia Post\n25-Nov-25: Note book & pen - from Pathways to Politics\n27-Nov-25: Wally the Wombat Loaf Cake - from Woolworths",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-04",
+     "unsure": false
+    },
+    {
+     "t": "22-Jul-25 UNSW Hoodie from UNSW Alumni\n02-Sep-25 Book: Australia's Agricultural Identity by Joshua Gilbert from Farmers for Climate Action\n05-Sep-25 Framed Photo from Australian College of Midwives\n12-Sep-25 Jar of Olives from Gooramadda Olives",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-16",
+     "unsure": false
+    },
+    {
+     "t": "09-Dec-25 - Book: Step by Step - Living with Autism by Kirk Mercuri - from Kathleen Stewart\n12-Dec-25- Socks and Portable Power Bank - from The Royal Australian College of General Practitioners (RACGP)\n15-Dec-25 -Frank Green Ceramic Reusable Cup - from the Australian College of Midwives",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-16",
+     "unsure": false
+    },
+    {
+     "t": "23-Mar-26 Book: \"The Future of Sleep\" by Catherine Ball from Catherine Ball\n10-Apr-26 Socks from Australian College of Midwives",
+     "who": "self",
+     "src": "added",
+     "date": "2026-04-20",
+     "unsure": false
+    },
+    {
+     "t": "4 May 2026 - Various Body Image books from Embrace Kids",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-15",
+     "unsure": false
+    },
+    {
+     "t": "13-May-26 Book: The Junior Headmaster's Daughter by Joanna Mary from Joanna Mary\n18-May-26 Jar of Honey from Gundowring Red Cross\n02-Jun-26 Book: Many Colours of Home - A Record of Ukranians Seeking Refuge in Victoria from Dolli Dollimore\n04-Jun-26 Book: Power, Prosperity & Planet: Climate & Energy Policy for All by Thom Woodroofe from Thom Woodroofe\n09-Jun-26 Book: The View From Point Lookout - The story of Bill Spargo's Queensland Retirement by Stephen Whiteside from Stephen Whiteside",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-15",
+     "unsure": false
+    },
+    {
+     "t": "17-Jun-26 - Book: In History's Page - from Morgan Begg, Institute of Public Affairs",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-17",
+     "unsure": false
+    },
+    {
+     "t": "05-Aug-26 - Book: Unspeakable by Richard Hill & Jean Renouf - from Dr Jean Renouf",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-17",
+     "unsure": false
+    },
+    {
+     "t": "07-Sep-26- Book: New Games, New Rules by Allan Behm from The Australia Institute",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-29",
+     "unsure": false
+    },
+    {
+     "t": "07-Sep-26 - Book: More Fool Me by Richard Denniss from The Australia Institute",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-29",
+     "unsure": false
+    },
+    {
+     "t": "08-Sep-26 - Pin and note book from the Australian Public Sector Anti Corruption conference",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-29",
+     "unsure": false
+    },
+    {
+     "t": "23-Sep-26 - Third Prize ($100 IGA gift card) in the Euroa Gazette footy tipping competition - the prize was then donated to Euroa FoodShare",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-29",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "17-Oct-25: Entry to the Benalla Spring Show - from the Benalla Agricultural & Pastoral Society",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-04",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Australian Nurse Midwifery Federation (ANMF)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "College of Midwives",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  }
+ ],
+ "warnings": [
+  "alteration add 14/01/2026: 2 item labels but 3 entries; entries kept, category from the nearest label"
+ ]
+}

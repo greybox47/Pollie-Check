@@ -1,0 +1,410 @@
+{
+ "name": "Varun Ghosh",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/257613",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Crawley, WA — Investment",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Subiaco, WA — Residential",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "Macquarie Group Limited (ASX:MQG)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "CSL Limited (ASX:CSL)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Archer Roose LLC",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 7,
+   "others": [],
+   "entries": [
+    {
+     "t": "American Express — Business Credit Card",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "American Express — Personal Credit Card",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Macquarie Bank — Personal Credit Card",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Commonwealth Bank of Australia — Personal Credit Card",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Commonwealth Bank of Australia — Personal Credit Card",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Commonwealth Bank of Australia — Mortgage on Investment Property",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Macquarie Bank — Mortgage on Residential Property",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 6,
+   "others": [],
+   "entries": [
+    {
+     "t": "Macquarie Bank — Offset Account",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Commonwealth Bank of Australia — Business Online Saver Account",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Commonwealth Bank of Australia — Business Transaction Account",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Commonwealth Bank of Australia — Mortgage Interest Saver Account",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Commonwealth Bank of Australia — Everyday Offset Account",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Commonwealth Bank of Australia — Everyday Offset Account",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Life, TPD, IP Insurance – UniSuper / TAL",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation Account - UniSuper",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Rental Income from investment property",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Dividends from ASX shareholdings",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Qantas Chairman's Lounge Membership",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Australia Beyond Lounge Membership",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 17,
+   "others": [],
+   "entries": [
+    {
+     "t": "2 x tickets, Federal Parliamentary Press Gallery Midwinter Ball, Canberra, 27 August 2025, courtesy of Endeavour Group",
+     "who": null,
+     "src": "added",
+     "date": "2025-08-28",
+     "unsure": false
+    },
+    {
+     "t": "Return flights, accommodation, and hospitality to participate in the 2025 Australia-India Youth Dialogue in Mumbai and Delhi, India from 14 to 19 September 2025, courtesy of the Australia India Youth Dialogue.",
+     "who": null,
+     "src": "added",
+     "date": "2025-09-30",
+     "unsure": false
+    },
+    {
+     "t": "2 x tickets and hospitality to Australia v India ODI cricket match at Optus Stadium on 19 October 2025, guest of WA Cricket",
+     "who": null,
+     "src": "added",
+     "date": "2025-10-20",
+     "unsure": false
+    },
+    {
+     "t": "Ticket to 2025 Telethon Ball in Perth on 18 October 2025, guest of Australian Capital Equity",
+     "who": null,
+     "src": "added",
+     "date": "2025-10-20",
+     "unsure": false
+    },
+    {
+     "t": "Dinner in Canberra and bottle of wine received on Wednesday 5 November 2025 from Crop Life Australia.",
+     "who": null,
+     "src": "added",
+     "date": "2025-11-09",
+     "unsure": false
+    },
+    {
+     "t": "Ticket and hospitality to Australia v England test match at Adelaide Oval on 19 November 2025, guest of Blackwall Legal",
+     "who": null,
+     "src": "added",
+     "date": "2025-12-27",
+     "unsure": false
+    },
+    {
+     "t": "Ticket to Australia v England test match at Adelaide Oval on 20 November 2025 and 21 November 2025, courtesy of South Australian Cricket Association",
+     "who": null,
+     "src": "added",
+     "date": "2025-12-27",
+     "unsure": false
+    },
+    {
+     "t": "2 x tickets and hospitality to BBL Final - Perth Scorchers v Sydney Sixers - at Optus Stadium on 25 January 2026, guest of Cricket Australia",
+     "who": null,
+     "src": "added",
+     "date": "2026-01-27",
+     "unsure": false
+    },
+    {
+     "t": "Ticket and hospitality to day one of Women’s International Test (Australia v India) at WACA on 6 March 2026, guest of WA Cricket and Cricket Australia",
+     "who": null,
+     "src": "added",
+     "date": "2026-03-22",
+     "unsure": false
+    },
+    {
+     "t": "2 x tickets, Federal Parliamentary Press Gallery Midwinter Ball, Canberra, 1 July 2026, courtesy of Australian Investment Council",
+     "who": null,
+     "src": "added",
+     "date": "2026-07-08",
+     "unsure": false
+    },
+    {
+     "t": "2 x tickets and hospitality to AFL game - West Coast Eagles vs Adelaide Crows - at Optus Stadium on 3 July 2026, guest of West Coast Eagles",
+     "who": null,
+     "src": "added",
+     "date": "2026-07-08",
+     "unsure": false
+    },
+    {
+     "t": "Ticket and hospitality to AFL game - Adelaide Crows vs Collingwood Magpies - at Adelaide Oval on 23 July 2026, guest of Adelaide Crows Football Club",
+     "who": null,
+     "src": "added",
+     "date": "2026-07-28",
+     "unsure": false
+    },
+    {
+     "t": "2 x tickets and hospitality to AFL game - Fremantle Dockers v Hawthorn Hawks - at Optus Stadium on 3 September 2026, courtesy of Fremantle Football Club.",
+     "who": null,
+     "src": "added",
+     "date": "2026-09-06",
+     "unsure": false
+    },
+    {
+     "t": "2 x tickets to AFL Grand Final - Fremantle Dockers v Brisbane Lions - at Melbourne Cricket Ground on 26 September 2026, courtesy of Australian Football League.",
+     "who": null,
+     "src": "added",
+     "date": "2026-10-04",
+     "unsure": false
+    },
+    {
+     "t": "1 night accommodation at Caves House Hotel to speak at the Piddington Society Margaret River Conference, 19 September 2026, courtesy of the Piddington Society.",
+     "who": null,
+     "src": "added",
+     "date": "2026-10-04",
+     "unsure": false
+    },
+    {
+     "t": "Two tickets to 2026 Telethon Ball in Perth on 17 October 2026, guest of Australian Capital Equity",
+     "who": null,
+     "src": "added",
+     "date": "2026-10-19",
+     "unsure": false
+    },
+    {
+     "t": "Guest of BRI Ferrier at Melbourne Cup Lunch, Crown Perth, 3 November 2026",
+     "who": null,
+     "src": "added",
+     "date": "2026-11-11",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "officeHolderDonating",
+   "label": "Groups they hold office in or donate to",
+   "one": "group",
+   "many": "groups",
+   "count": 10,
+   "others": [],
+   "entries": [
+    {
+     "t": "WA Labor - donor",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Labor Party - donor",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "NSW Labor - donor",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Victorian Labor - donor",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Trillion Trees Australia - donor",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Ruah Community Services - donor",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Bush Heritage Australia - donor",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Indigenous Literacy Foundation - donor",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "WA Labor State Executive - member",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Book Review - donor",
+     "who": null,
+     "src": "added",
+     "date": "2026-08-10",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "The Shop, Distributive and Allied Employees' Association of WA – member",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "WA Labor – member",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  }
+ ]
+}

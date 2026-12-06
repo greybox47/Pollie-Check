@@ -1,0 +1,710 @@
+{
+ "name": "Nicolette Boele",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/26417/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 1,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "North Turramurra, NSW (joint) — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-08-18"
+    },
+    {
+     "t": "North Turramurra, NSW (joint) — Residential",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-05-14"
+    },
+    {
+     "t": "Potato Point, NSW — Residential",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Manly (part share), investment",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-18",
+     "unsure": false
+    },
+    {
+     "t": "Redfern residential Manly (part share) Investment",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-08-18",
+     "unsure": false
+    },
+    {
+     "t": "France (part share) investment",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-08-18",
+     "unsure": false
+    },
+    {
+     "t": "Eagle HoldCo Pty Ltd, Environmental Services",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-08-18",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 12,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Telstra TLS",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Ventures 2040 (trading as Climate Venture Capital Fund) (joint)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Betashares FAIR (joint)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Betashares ERTH (joint)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Betashares GBND (joint)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Betashares HETH (joint)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Ethical Australian Shares Fund (joint)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Dimensional Global Bond Sustainability Trust - AUD (joint)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Nanuk New World Fund (joint)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Stewart Investors Wholesale Worldwide Leaders Sustainability Fund (joint)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-08-18"
+    },
+    {
+     "t": "Vanguard Cash Reserve Fund (joint)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Ventures 2040 (trading as Climate Venture Capital Fund) (joint)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-05-14"
+    },
+    {
+     "t": "Betashares FAIR (joint)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-05-14"
+    },
+    {
+     "t": "Betashares ERTH (joint)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-05-14"
+    },
+    {
+     "t": "Betashares GBND (joint)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-05-14"
+    },
+    {
+     "t": "Betashares HETH (joint)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-05-14"
+    },
+    {
+     "t": "Australian Ethical Australian Shares Fund (joint)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-05-14"
+    },
+    {
+     "t": "Dimensional Global Bond Sustainability Trust - AUD (joint)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-05-14"
+    },
+    {
+     "t": "Nanuk New World Fund (joint)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-05-14"
+    },
+    {
+     "t": "Stewart Investors Wholesale Worldwide Leaders Sustainability Fund (joint)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-05-14"
+    },
+    {
+     "t": "Vanguard Cash Reserve Fund (joint)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-05-14"
+    },
+    {
+     "t": "Australian Ethical Altius Short Duration Bond Fund",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-18",
+     "unsure": false
+    },
+    {
+     "t": "Australian Ethical Emerging Companies Fund (wholesale)",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-18",
+     "unsure": false
+    },
+    {
+     "t": "AGL Energy Ltd\nAzur Tech Ltd\nCCM Technologies\nEagle HoldCo Pty Ltd\nPollination Global Holdings Ltd\nThrough externally managed investment portfolio:\nAoris International Fund\nHamilton Lane Global Private Assets Fund\nHamilton Lane Global Venture Capital and Growth Fund\nHamilton Lane Impact Fund II\nHyperion Small Growth Companies Fund\nMain Sequence Core Fund 3\nMain Sequence Opportunity Fund 3\nMA Prime Logistics Fund\nMunro Global Growth Fund\nMurray-Darling Water Basin Balanced Water Fund\nOphir Global High Conviction Fund\nPacific Equity Partners Capital Solutions Pathway Fund\nROC Private Investment Fund II\nStepstone Private Venture and Growth Fund\nSpire US Data Centre Colocation Fund II\nThe Impact Fund\n1851 Emerging Companies Fund",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-08-18",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "trusts",
+   "label": "Trusts",
+   "one": "trust",
+   "many": "trusts",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Gerabo Family Trust — Holds BT Panorama share portfolio and the Climate Venture Capital Fund. — Joint beneficiary",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Gerabo Family Trust — Holds BT Panorama share portfolio and the Climate Venture Capital Fund. — Joint beneficiary",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-05-14"
+    },
+    {
+     "t": "Sharpe Family Trust (holds investments in Eagle HoldCo Pty Ltd) Beneficiary",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-08-18",
+     "unsure": false
+    },
+    {
+     "t": "Frederick Sharpe Trust No 1 (holds investments, including externally managed investment portfolio Kilara Growth Fund, Pollination Global Holdings Ltd (in part), Azure Tech Ltd. Beneficiary",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-08-18",
+     "unsure": false
+    },
+    {
+     "t": "F Sharpe Super Fund (holds superannuation investment portfolio, including Pollination Global Holdings Ltd (in part) and CCM Technologies. Beneficiary",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-08-18",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "registeredDirectorshipsOfCompanies",
+   "label": "Company directorships",
+   "one": "directorship",
+   "many": "directorships",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Nixs Run Pty Ltd. — Political campaign, not for profit",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Gerabo Pty Ltd. — Manages family trust",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Gerabo Pty Ltd. — Manages family trust",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-05-14"
+    },
+    {
+     "t": "Climate Friendly Financial Services Pty Ltd, ASFL holder",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-08-18",
+     "unsure": false
+    },
+    {
+     "t": "Kilara Growth Fund, Limited Partner, Impact focused investment",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-08-18",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "partnerships",
+   "label": "Partnerships",
+   "one": "partnership",
+   "many": "partnerships",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Climate Venture Capital Fund, Limited Partner, VC fund (New Zealand)",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-18",
+     "unsure": false
+    },
+    {
+     "t": "Investment in credit fund (Apollo Asset Backed Credit Trust), Frederick Sharpe Trust No. 1 (as part of externally managed investment portfolio)",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-08-18",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "investments",
+   "label": "Investments",
+   "one": "investment",
+   "many": "investments",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Investment in credit fund (Community Capital Credit Fund), Frederick Sharpe Trust No 1 (as part of externally managed investment portfolio)",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-08-18",
+     "unsure": false
+    },
+    {
+     "t": "Investment in credit fund (Pantheon Global Credit Secondaries), Frederick Sharpe Trust No 1 (as part of externally managed investment portfolio)",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-08-18",
+     "unsure": false
+    },
+    {
+     "t": "Syndicated loan facility, Frederick Sharpe Trust No 1",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-08-18",
+     "unsure": false
+    },
+    {
+     "t": "Syndicated loan facility, F Sharpe Super Fund",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-08-18",
+     "unsure": false
+    },
+    {
+     "t": "Transaction account (personal) ANZ\nSavings account (personal) ANZ\nSavings account (personal) ANZ Plus\nCash Management Account (Sharpe Family Trust) Macquarie Bank\nAccelerator Savings Account (Sharpe Family Trust) Macquarie Bank\nCash management account (personal) Macquarie Bank\nAccelerator savings account (personal) Macquarie Bank\nAccelerator savings account (F Sharpe Super Fund) Macquarie Bank",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-08-18",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 11,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Everyday account 1 (personal) — Bendigo Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings account (personal) — Bendigo Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Business account transaction 1 (Nixs Run Pty Ltd.) — Bendigo Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Cash Management Account (Gerabo family trust) (joint) — Westpac",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Everyday account (joint) — Great Southern Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-05-14"
+    },
+    {
+     "t": "Savings account (joint) — Great Southern Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-05-14"
+    },
+    {
+     "t": "Business account transaction 2 (Nixs Run Pty Ltd.) — Bendigo Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Business account savings (Nixs Run Pty Ltd.) — Bendigo Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Everyday account (joint) — Great Southern Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-05-14"
+    },
+    {
+     "t": "Savings account (joint) — Great Southern Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-05-14"
+    },
+    {
+     "t": "Cash Management Account (Gerabo family trust) (joint) — Westpac",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-05-14"
+    },
+    {
+     "t": "Savings — Bank Australia",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Transaction — Bank Australia",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Personal transaction account - Bendigo Bank",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-19",
+     "unsure": false
+    },
+    {
+     "t": "Business transaction account (Nixs Run Pty Ltd) - Bendigo Bank",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-19",
+     "unsure": false
+    },
+    {
+     "t": "Cash Management Accelerator - Macquarie",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-14",
+     "unsure": false
+    },
+    {
+     "t": "Cash Management Account - Macquarie",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-14",
+     "unsure": false
+    },
+    {
+     "t": "Personal - AMP",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-14",
+     "unsure": false
+    },
+    {
+     "t": "Savings account (personal) AMP\nAccelerator savings account (personal) ING\nSavings account (personal) Beyond Bank",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-08-18",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Car",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Superannuation",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Car",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-05-14"
+    },
+    {
+     "t": "Superannuation",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-05-14"
+    },
+    {
+     "t": "Car",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-05-14"
+    },
+    {
+     "t": "Superannuation",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-05-14"
+    },
+    {
+     "t": "Cars (x2)\nSuperannuation (industry fund)",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-08-18",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Director's salary",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-08-18",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "FIFA World Cup 2026 jerseys",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-14",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 5,
+   "others": [],
+   "entries": [
+    {
+     "t": "Theatre tickets from Lateral",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-14",
+     "unsure": false
+    },
+    {
+     "t": "Mid-winter press ball tickets (pax 2) from Capital Media",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-18",
+     "unsure": false
+    },
+    {
+     "t": "Mid-winter press ball tickets (pax 2) from Capital Brief (previously incorrectly declared as from Capital Media)",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-21",
+     "unsure": false
+    },
+    {
+     "t": "Travel Sydney-Gold Coast return and overnight accommodation by Climate 200 for community town hall event.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-27",
+     "unsure": false
+    },
+    {
+     "t": "Return travel to Türkiye, accommodation and food in relation to attendance at COP31, courtesy of Nixs Run Pty Ltd (registered with AEC as an associated entity)",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-26",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Member, Australian Conservation Foundation",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2025-08-19"
+    },
+    {
+     "t": "Sponsor of Climate Capital Forum\nDirector and shareholder in Climate Friendly Pty Ltd",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-08-18",
+     "unsure": false
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

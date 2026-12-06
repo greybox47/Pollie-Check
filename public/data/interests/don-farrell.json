@@ -1,0 +1,386 @@
+{
+ "name": "Don Farrell",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/I0N",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Kingston, ACT — Residential",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Spring Farm, SA - Joint with spouse — Residential",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 7,
+   "others": [],
+   "entries": [
+    {
+     "t": "Westpac — Mortgage on Spring Farm residential property, SA - Joint with spouse",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Westpac — Mortgage on Kingston residential property, ACT",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Westpac — Mastercard",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Latitude — Go Mastercard",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "ANZ — Visa",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Toyota Finance — Vehicle Loan - Joint with spouse",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "BYD Finance — Vehicle Loan - Joint with spouse",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "St George Bank — Cheque account",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "NAB — Access account",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Superannuation - CareSuper",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 6,
+   "others": [],
+   "entries": [
+    {
+     "t": "Foxtel Subscription (Office)",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Qantas Lounge Membership",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Australia Club Membership",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Framed signed Adelaide Football Club jersey from MA Financial Group",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Backpack, polo shirt, shorts, drink bottles and beanies from the Australian Parliament Sports Club",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Model Plane from the Chairman and Chief Executive of Emirates Group.",
+     "who": null,
+     "src": "added",
+     "date": "2026-02-20",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 23,
+   "others": [],
+   "entries": [
+    {
+     "t": "Qatar Airways upgrade to business class on 28 June 2025.",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "2 tickets and hospitality to Adelaide Crows v Port Adelaide courtesy of Seppelt Wines on 26 July 2025.",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "USA Independence Day event ticket courtesy US Embassy on 29 July 2025",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Mawson's Huts Replica Museum ticket in Hobart courtesy of Mawson's Huts Foundation on 15 August 2025",
+     "who": null,
+     "src": "added",
+     "date": "2025-09-18",
+     "unsure": false
+    },
+    {
+     "t": "2 tickets and hospitality to the Brisbane Festival’s Riverfire 2025 at Sky Deck, Brisbane courtesy of Queensland Tourism Industry Council and Airbnb on 6 September 2025.",
+     "who": null,
+     "src": "added",
+     "date": "2025-10-10",
+     "unsure": false
+    },
+    {
+     "t": "2 tickets, hospitality and parking to the 2025 Toyota AFL Finals Official Function and Semi Final between the Adelaide Crows and Hawthorn at Adelaide Oval courtesy of the Adelaide Football Club and The Australian Football League on 12 September 2025.",
+     "who": null,
+     "src": "added",
+     "date": "2025-10-15",
+     "unsure": false
+    },
+    {
+     "t": "2 tickets and hospitality to the 2025 CCL Label Clare Valley Wine Show Trophy Presentation at the St Josephs School Auditorium courtesy of the Clare Valley Wine & Grape Association on 19 September 2025.",
+     "who": null,
+     "src": "added",
+     "date": "2025-10-22",
+     "unsure": false
+    },
+    {
+     "t": "2 tickets and hospitality to the AFL Grand Final at the Melbourne Cricket Ground courtesy of The Australian Football League on 27 September 2025.",
+     "who": null,
+     "src": "added",
+     "date": "2025-10-22",
+     "unsure": false
+    },
+    {
+     "t": "2 tickets and hospitality to the Treasury Wine Estates Event at Miss Collins, Melbourne courtesy of Treasury Wine Estates on 27 September 2025.",
+     "who": null,
+     "src": "added",
+     "date": "2025-10-22",
+     "unsure": false
+    },
+    {
+     "t": "Hospitality and accommodation to facilitate a briefing, tour and announcement at Olympic Dam, provided by BHP.",
+     "who": null,
+     "src": "added",
+     "date": "2025-11-03",
+     "unsure": false
+    },
+    {
+     "t": "Dinner hosted by the Governor of Utah in Sydney on 22nd October 2025.",
+     "who": null,
+     "src": "added",
+     "date": "2026-01-12",
+     "unsure": false
+    },
+    {
+     "t": "Three return travel fares to launch QANTAS direct flights between Perth and Johannesburg, including facilitation of media conference, bilateral engagements and briefing on 7th December 2025.",
+     "who": null,
+     "src": "added",
+     "date": "2026-01-13",
+     "unsure": false
+    },
+    {
+     "t": "4 x single day tickets to WOMADelaide on 6 March 2026, courtesy of WOMADelaide.",
+     "who": null,
+     "src": "added",
+     "date": "2026-03-23",
+     "unsure": false
+    },
+    {
+     "t": "2 tickets to RBG: Of Many, One at Adelaide Festival Theatre on 11 April 2026, courtesy of State Theatre Company South Australia.",
+     "who": null,
+     "src": "added",
+     "date": "2026-04-21",
+     "unsure": false
+    },
+    {
+     "t": "3 tickets and hospitality to the Adelaide 36ers v Sydney Kings at the Adelaide Entertainment Centre, on the 27 March 2026, courtesy of the NBL.",
+     "who": null,
+     "src": "added",
+     "date": "2026-04-21",
+     "unsure": false
+    },
+    {
+     "t": "2 tickets to The Australian Ballet on Tour at Adelaide Festival Theatre on 8 August 2026, courtesy of The Australian Ballet.",
+     "who": null,
+     "src": "added",
+     "date": "2026-09-11",
+     "unsure": false
+    },
+    {
+     "t": "2 tickets and hospitality to the Adelaide Crows v GWS Giants at Adelaide Oval, on the 22 August 2026, courtesy of the Adelaide Football Club.",
+     "who": null,
+     "src": "added",
+     "date": "2026-09-17",
+     "unsure": false
+    },
+    {
+     "t": "2 tickets to the Royal Adelaide Show at the Wayville Showgrounds courtesy of The Royal Agricultural and Horticultural Society of SA on 12 September 2026.",
+     "who": null,
+     "src": "added",
+     "date": "2026-10-16",
+     "unsure": false
+    },
+    {
+     "t": "Clare Valley Festival of the Lamb Dinner courtesy of the Mintaro Progress Association on 24 September 2026.",
+     "who": null,
+     "src": "added",
+     "date": "2026-10-26",
+     "unsure": false
+    },
+    {
+     "t": "2 tickets and hospitality to the AFL Grand Final at the Melbourne Cricket Ground courtesy of The Australian Football League on 26 September 2026.",
+     "who": null,
+     "src": "added",
+     "date": "2026-10-26",
+     "unsure": false
+    },
+    {
+     "t": "Ground transport for the G20 Trade Ministers Meeting, courtesy of the United States Trade Representative from 29th September to 1st October 2026.",
+     "who": null,
+     "src": "added",
+     "date": "2026-10-30",
+     "unsure": false
+    },
+    {
+     "t": "Four return travel fares for the Inaugural Jetstar flight between Western Sydney International Airport and Gold Coast Airport on 25th October 2026.",
+     "who": null,
+     "src": "added",
+     "date": "2026-11-27",
+     "unsure": false
+    },
+    {
+     "t": "2 tickets and hospitality to the Lexus Melbourne Cup courtesy of Lexus Australia on 3 November 2026.",
+     "who": null,
+     "src": "added",
+     "date": "2026-11-27",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "officeHolderDonating",
+   "label": "Groups they hold office in or donate to",
+   "one": "group",
+   "many": "groups",
+   "count": 12,
+   "others": [],
+   "entries": [
+    {
+     "t": "Australian Labor Party",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "South Australian Cricket Club",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "St Vincent de Paul",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "South Australian Ice Sports Federation",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "West Adelaide Football Club",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Rotary Club of Clare Inc",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Shop, Distributive & Allied Employees' Association Life Member",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Jesuit Mission",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Adelaide Football Club Ambassador",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Trees for Life",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Pilgrim 100",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Hutt Street Centre",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  }
+ ]
+}

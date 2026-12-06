@@ -1,0 +1,273 @@
+{
+ "name": "Michelle Landry",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/249764/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Lammermoor QLD — Home-Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Griffith ACT — Unit-Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Medibank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "National Australia Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Unit Loan (Residential) — National Australia Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Savings Account — National Australia Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 23,
+   "others": [],
+   "entries": [
+    {
+     "t": "Qantas Chairmans Lounge membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Club membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "ASTRA TV Complimentary Subscription",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Beef week 2024:",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Beef week entry ticket x1",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Commbank Nose to Tail dinner x1",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Cattle Australia Breakfast symposium ticket x1",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "More to Meat Campaign- Networking event ticket x1",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Beef week Woolworths Breakfast ticket x1",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Celebrity Chef lunch with Tom Hitchcock ticket x 2",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Beef Week welcome Reception ticket x1",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "AMPC National Beef Carcass competition awards dinner ticket x1",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Ray White Rural Industry Breakfast ticket x2",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Westpac sundowner drinks and canapes ticket x1",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Meat and Livestock Sundowner drinks and canapes ticket x2",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rural Press Club Breakfast ticket x1",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Westpac High Tea ticket x1",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "NAB Ladies Lunch ticket x1",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "World Butchers Challenge Dinner tickets x2",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Gala Beef Ball tickets x4",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "2 x VIP passes to 2026 Rocky Nats provided by Advance Rockhampton",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-08",
+     "unsure": false
+    },
+    {
+     "t": "2 x tickets to Great Northern Brewing Company and GDL Calcutta sport Luncheon\n2 x tickets to Members Lounge Lunch-The Rocky Amateurs Race Day\nSupplied by Central Queensland Amateur Racing Club Inc",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-08",
+     "unsure": false
+    },
+    {
+     "t": "2 tickets to Heart of Australia Gala. Complimentary tickets provided by Heart of Australia",
+     "who": "self",
+     "src": "added",
+     "date": "2026-10-26",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 4,
+   "others": [],
+   "entries": [
+    {
+     "t": "Bowen River Utilities - Flight from Rockhampton to Collinsville return 29/6/2020 - 30/6/2020 (Visit to Urannah Dam site)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "1 x ticket to the North Qld Cowboys vs Canberra Raiders NRL game on 4 March 2023 - Bravus Corporate Box",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "2 x return tickets to Carmichael Mine from Rockhampton- Bravus Mining and Resources (24th October 2023)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Beam In Awards Gala 1x ticket- Guest of Compass House",
+     "who": "self",
+     "src": "added",
+     "date": "2025-07-28",
+     "unsure": false
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

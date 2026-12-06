@@ -1,0 +1,322 @@
+{
+ "name": "Andrew Leigh",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/BU8/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Hackett (ACT) — Residential (jointly owned)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Hackett (ACT) — Residential (jointly owned)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "BetaShares Australia 200 ETF (A200)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Vanguard Ethically Conscious International Shares Index ETF (VESG)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mortgage on residential home — Well Nigh Capital No. 1 Pty Ltd (via Mortgage Ezy)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on residential home — Well Nigh Capital No. 1 Pty Ltd (via Mortgage Ezy)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 2,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings account (joint) — Commonwealth Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings account (joint) — Commonwealth Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings accounts — Commonwealth Bank",
+     "who": "children",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Wise account",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-04",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Australian Super account",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Super account",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Life insurance policies from Prudential and New York Life",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [
+    "children",
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Royalties and payments related to writings",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Salary from the University of Canberra",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Dividends from shareholdings",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Salary from the ACT Government",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-05-04",
+     "unsure": false
+    },
+    {
+     "t": "Son works part-time at Woolworths.",
+     "who": "children",
+     "src": "added",
+     "date": "2026-05-06",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 3,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Qantas, Rex and Virgin lounge memberships",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Qantas, Rex and Virgin lounge memberships",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "One year's membership to the National Press Club (provided by the Press Club as a gift for giving a speech there on 10 June 2026)",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-11",
+     "unsure": false
+    },
+    {
+     "t": "Entry into the 2026 Sydney Marathon facilitated by race sponsor Tata Consultancy Services. I paid the applicable registration fee personally. Tata Consultancy Services provided access to an entry place in the event. No registration fee or other associated race costs were paid by Tata Consultancy Services.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-10",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 6,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Fellow of the Academy of Social Sciences in Australia",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Fellow of IZA - Institute of Labor Economics",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Fellow of the Economic Society of Australia",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Fellow of the CESifo Research Network",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member of the Australian Institute of Landscape Architects",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member of the American Society of Landscape Architects",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member of the Institute for the Economy and the Future of Work, Rockwool Foundation Berlin (RFBerlin)",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-04",
+     "unsure": false
+    },
+    {
+     "t": "National Press Club (2026-27)",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-11",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Serves as the ACT Government Landscape Architect",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-05-04",
+     "unsure": false
+    },
+    {
+     "t": "Donation by Australian Information Industry Association (AIIA) directly to Hands Across Canberra in appreciation of my contribution as a speaker at an AIIA event on 4 August 2026.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-08-10",
+     "unsure": false
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

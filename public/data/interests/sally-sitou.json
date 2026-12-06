@@ -1,0 +1,560 @@
+{
+ "name": "Sally Sitou",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/298121/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Marrickville (Joint ownership with spouse) — Investment",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Homebush (Joint ownership with spouse) — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Marrickville (Joint ownership with spouse) — Investment",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Homebush (Joint ownership with spouse) — Residential",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Telstra (TLS)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "AUSTRALIAN ASX SHARES",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Cochlear (COH)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Endeavour (EDV)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Resmed (RMD)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Vanguard Australian Shares ETF (VAS)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Vanguard Internationsal Shares ETF (VGS)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Commonwealth Bank of Australia (CBA)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "AGL (AGL)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "BHP (BHP)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Fortescue (FMG)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Vanguard Asia Ex Japan Shares ETF (VAE)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Vanguard Diversified High Growth ETF (VDHG)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Vanguard International Small Companies ETF (VISM)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-09-07"
+    },
+    {
+     "t": "PRIVATE AUSTRALIAN COMPANY",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Beer Cartel",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "US SHARES",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Aecom (NYSE: ACM)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Advanced Micro Devices (NASDAQ: AMD)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Costco Wholesale (NASDAQ: COST)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "General Electric (NYSE: GE)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "GE Vernova (NYSE: GEV)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Meta Platforms (NASDQ: META)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Maximus Inc (NYSE: MMS)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Qualcomm (NASDAQ: QCOM)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Consumer Staples Vanguard ETF (NYSE: VDC)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Purchased IBM shares on 3 March",
+     "who": "partner",
+     "src": "added",
+     "date": "2026-03-24",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "investments",
+   "label": "Investments",
+   "one": "investment",
+   "many": "investments",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Crypto currency (Ripple) — Coinspot",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Gold — ABC bullion",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "credit card — Commonwealth Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "savings — ING",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "savings — Commonwealth Bank",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "savings — ING",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "savings — Commonwealth Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Unisuper - superannuation",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Retirement Trust - superannuation",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Retirement Trust - life insurance",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Vehicle - Polestar",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Income from investments",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Income from investments",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Salary",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 10,
+   "others": [],
+   "entries": [
+    {
+     "t": "Qantas chairman's lounge membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Advanced Political Leadership 2025 provided by McKinnon Institute for Political Leadership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Cost: The total cost of the program is $32,000 (plus GST).",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "This covers full scholarship funded by the McKinnon Institute, covering the costs of tuition, induction, residential intensive and workshop (accommodation for 7-9 nights) and all meals and refreshments.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Advanced Political Leadership is a cohort based, face-to-face program designed to help you prepare for ministerial life, and enhance impact and influence through your career. This program challenges participants to lead effectively, legitimately and with an understanding of their democratic stewardship responsibilities. It has been developed with insights from experienced and successful political leaders, and evolved with detailed feedback from past participants. The curriculum is practical and applied, and challenges participants to prepare for their future roles through a combination of self-reflection, structured small group work and whole-of-cohort dialogues.",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "University of Sydney water bottle and windbreaker",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-14",
+     "unsure": false
+    },
+    {
+     "t": "4 x Football Jerseys from Football Australia (Jerseys are worth $150.00 each). Total value $600.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-02",
+     "unsure": false
+    },
+    {
+     "t": "4 x Tickets and Hospitality for AFC Women's Asian Cup - from the Local Organising Committee. 2 x Tickets on 8th March and 2 x Tickets on 15th March.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-19",
+     "unsure": false
+    },
+    {
+     "t": "4 x Netball Tickets @ $275 each from Netball NSW. NSW Swifts v GIANTS Derby, Ken Roswell Arena on 25th April, 2026.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-05-06",
+     "unsure": false
+    },
+    {
+     "t": "AFC Women's Asian Cup 2026 from the Local Organising Committee. Three x tickets and hospitality to the AFC Final, Saturday 21 March, 2026.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-07",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 7,
+   "others": [],
+   "entries": [
+    {
+     "t": "Two tickets and hospitality to AFL game between Giants and Fremantle on 17 May 2025",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Two tickets and hospitality to AFL game between Giants and Hawthorn on 6 September 2025",
+     "who": "self",
+     "src": "added",
+     "date": "2025-09-24",
+     "unsure": false
+    },
+    {
+     "t": "Six tickets and hospitality to Basketball game between the Sydney Kings and Fremantle on 19 October 2025",
+     "who": "self",
+     "src": "added",
+     "date": "2025-10-31",
+     "unsure": false
+    },
+    {
+     "t": "Dinner on 3 November hosted by the University of Sydney marking the University's 175th Anniversary.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-11-14",
+     "unsure": false
+    },
+    {
+     "t": "Parliamentary delegation visit to Japan (11 - 18 October) partially funded by the Ministry of Foreign Affairs of Japan, including flights, accommodation, meals and ground transportation.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-10",
+     "unsure": false
+    },
+    {
+     "t": "Sydney Kings – three tickets and hospitality to the Sydney Kings match on 29 March, Qudos Bank Arena.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-04-09",
+     "unsure": false
+    },
+    {
+     "t": "2 x $200 tickets to the Midwinter Ball, Parliament House, Canberra, on 1st July 2026 from the Australian Investment Council. Total amount $400.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-06-18",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 9,
+   "others": [],
+   "entries": [
+    {
+     "t": "Australian Labor Party",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Western Suburbs District Cricket Club (patron)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Concord Junior Soccer Club (patron)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Canterbury & District Soccer Football Association (patron)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "National Serviceman's Association - NSW Branch (patron)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Rotary Club - Strathfield (honorary member)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "NSW Labor Enabled (patron)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member of the Transport Workers Union",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Member of the United Services Union",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

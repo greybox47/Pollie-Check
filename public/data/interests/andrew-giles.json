@@ -1,0 +1,270 @@
+{
+ "name": "Andrew Giles",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/243609/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Clifton Hill, Vic — Residential",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Clifton Hill, Vic — Residential",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Telstra",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Wesfarmers",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mortgage on residential property — Westpac",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage on residential — Westpac",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings — Westpac",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — Westpac",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — Commonwealth Bank",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Salary from the University of Melbourne",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 11,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Qantas Chairman's lounge membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Club membership",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Qantas Chairman's lounge membership",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Club membership",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "7 July 2025: unrequested upgrade from economy to business class. QF1274",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-15",
+     "unsure": false
+    },
+    {
+     "t": "Thursday 26 June 2025: unrequested upgrade from economy to business class. QF1277",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-15",
+     "unsure": false
+    },
+    {
+     "t": "Thursday 19 June 2025: AmCham luncheon. Gifted by BHP.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-15",
+     "unsure": false
+    },
+    {
+     "t": "Wednesday 11 June 2025: Honorary WorldSkills 'Skillaroo' Medals. Gifted by WorldSkills",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-15",
+     "unsure": false
+    },
+    {
+     "t": "Monday 28 June 2025. Black Forest Cake gifted by SEEK",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-15",
+     "unsure": false
+    },
+    {
+     "t": "4 August 2025: Two boxes of mangoes gifted by a Pakistani parliamentary delegation.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-15",
+     "unsure": false
+    },
+    {
+     "t": "13 August 2025. Unrequested upgrade from economy to business. QF1274.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-15",
+     "unsure": false
+    },
+    {
+     "t": "26 December 2025. Gift of two tickets to the Boxing Day Test. Gifted by Cricket Australia.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-02-19",
+     "unsure": false
+    },
+    {
+     "t": "1 ticket to the AFL match Carlton vs Melbourne at the MCG on Saturday 29 August 2026. Provided by the AFL.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-08",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Australian Services Union",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Australian Labor Party",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Employed at University of Melbourne",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

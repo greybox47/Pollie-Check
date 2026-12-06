@@ -1,0 +1,440 @@
+{
+ "name": "Ash Ambihaipahar",
+ "source": "https://interests-register-api-public.aph.gov.au/api/members/315618/statement/48",
+ "checked": "2026-12-05",
+ "read": "2026-12-05",
+ "kind": "house",
+ "how": "Read word for word from the member's statement on Parliament's register.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Beverley Park, NSW — Residential (with Spouse)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Kingston, ACT — Investment (with Spouse)",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Beverley Park, NSW — Residential (with A Ambihaipahar)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Kingston, ACT — Investment (with A Ambihaipahar)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "shareHoldings",
+   "label": "Shares",
+   "one": "shareholding",
+   "many": "shareholdings",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Manowarriors Pty Ltd",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "NEXTGEN WEALTH PTY LTD",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Betashares Australian High Interest Cash ETF (AAA)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "SPDR S&P/ASX 200 ETF (STW)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "iShares Asia 50 ETF (IAA)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "iShares Europe ETF (IEU)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "iShares Core Composite Bond ETF (IAF)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Russell Investments Australian Select Corporate (RCB)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "iShares S&P 500 ETF (IVV)",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Nextgen Capital Solutions Pty Ltd",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "registeredDirectorshipsOfCompanies",
+   "label": "Company directorships",
+   "one": "directorship",
+   "many": "directorships",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Manowarriors Pty Ltd — eCommerce",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "NEXTGEN WEALTH PTY LTD — Tax Agent",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Nextgen Capital Solutions Pty Ltd — Not operating- No longer used for mortgage broking services",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "investments",
+   "label": "Investments",
+   "one": "investment",
+   "many": "investments",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Composite Bond ETF — iShares Core",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 3,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Mortgage for Primary Residence — ANZ",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage for Investment Property — ANZ",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Credit card — Citi",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage for Primary Residence — ANZ",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage for Investment Property — ANZ",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Credit card — ANZ",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 2,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Savings — ANZ",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — Westpac",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — ANZ",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Savings — CBA",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Investment — Raiz",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 1,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Superannuation",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Toyota Corolla",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement",
+     "removed": "2026-07-06"
+    },
+    {
+     "t": "Superannuation",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherIncome",
+   "label": "Other income",
+   "one": "income source",
+   "many": "income sources",
+   "count": 0,
+   "others": [
+    "partner"
+   ],
+   "entries": [
+    {
+     "t": "Income from investments set out above",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Salary for full-time employment",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "Income from Board role NSW Health",
+     "who": "partner",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Sliver ship in display box from Human Appeal Australia",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    },
+    {
+     "t": "St George Dragons supporter pack including backpack, jerseys, hat and scarf",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-02",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 8,
+   "others": [],
+   "entries": [
+    {
+     "t": "Event partly hosted by Anacta - 23 July 2025",
+     "who": "self",
+     "src": "added",
+     "date": "2025-08-20",
+     "unsure": false
+    },
+    {
+     "t": "Parliamentary delegation visit to Japan (11-18 October 2025) partially funded by the Ministry of Foreign Affairs of Japan, including flights, accommodation, meals and ground transportation.",
+     "who": "self",
+     "src": "added",
+     "date": "2025-12-12",
+     "unsure": false
+    },
+    {
+     "t": "x2 Tickets Day2 Ashes Pink Test SCG 5 Jan 2026 from Cricket NSW Premium Hospitality",
+     "who": "self",
+     "src": "added",
+     "date": "2026-01-08",
+     "unsure": false
+    },
+    {
+     "t": "x2 NSW Rugby League 2026 passes from St George D.R.L.F.C",
+     "who": "self",
+     "src": "added",
+     "date": "2026-02-24",
+     "unsure": false
+    },
+    {
+     "t": "Trip to Papua New Guinea from 15 to 21 February 2026 as part of the Australian Regional Leadership Initiative to see the impact of Australia's overseas development assistance. Travel, accommodation and meals valued at approximately $5000 and funded by the Gates Foundation.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-03-02",
+     "unsure": false
+    },
+    {
+     "t": "x2 tickets - Raiders v Dragons match from St George Venues in Raiders Corporate Box",
+     "who": "self",
+     "src": "added",
+     "date": "2026-07-06",
+     "unsure": false
+    },
+    {
+     "t": "Use of a meeting room at St George Leagues Club at no cost for the purpose of hosting a Barton community not-for-profit forum.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-16",
+     "unsure": false
+    },
+    {
+     "t": "Use of a meeting room at Ramsgate RSL at no cost for the purpose of hosting a Barton Defence Community Council meeting.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-11-16",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "memberships",
+   "label": "Memberships",
+   "one": "membership",
+   "many": "memberships",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "United Workers Union, The Law Society of NSW",
+     "who": "self",
+     "asWritten": false,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Name of organisation: McKinnon Institute for Political Leadership (MKI)\nName of the Program: Advanced Political Leadership 2026\nDates:\nInduction, 12 – 13 June 2026, Victoria\nResidential Intensive, 12 – 17 July 2026, South Australia\nWorkshop & Graduation, 11 – 12 September 2026, Australian Capital Territory\nScholarship Value: $32,000.00 (excluding GST)\nWhat this Scholarship covers: The nine-day professional development program for successful applicants of MKI's Advanced Political Leadership 2026 program. The scholarship covers the cost of program tuition, including international and domestic subject matter experts, accommodation and catering.\nSummary of the program: In its sixth year, the Advanced Political Leadership program is a practical and cohort\nbased, non-partisan program purpose designed to prepare MPs to be effective ministers. Developed by experienced political leaders, shaped by detailed feedback from past participants and grounded in applied research and contemporary insights, the program translates leadership theory into practical ministerial capability. Participants build the judgement, discipline and strategic skill required to govern effectively, with a clear understanding of their democratic stewardship responsibilities.",
+     "who": "self",
+     "src": "added",
+     "date": "2026-09-30",
+     "unsure": false
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

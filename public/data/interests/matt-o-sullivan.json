@@ -1,0 +1,216 @@
+{
+ "name": "Matt O'Sullivan",
+ "source": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/Senators_Interests_Register/283585",
+ "checked": "2026-12-05",
+ "kind": "senate",
+ "how": "Parliament's Senate register data, word for word.",
+ "cats": [
+  {
+   "key": "realEstate",
+   "label": "Property",
+   "one": "property",
+   "many": "properties",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Aubin Grove WA — Residential - jointly owned with spouse",
+     "who": null,
+     "src": "statement",
+     "removed": "2026-08-02"
+    },
+    {
+     "t": "Purchased PPR in Oakford WA",
+     "who": null,
+     "src": "added",
+     "date": "2026-08-02",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "liabilities",
+   "label": "Loans and debts",
+   "one": "loan or debt",
+   "many": "loans and debts",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "ANZ — Mortgage - jointly held with spouse",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "NAB — Credit Card",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Mortgage and Credit Card with Commonwealth Bank",
+     "who": null,
+     "src": "added",
+     "date": "2026-08-02",
+     "unsure": false
+    },
+    {
+     "t": "Mortgage and Credit Card closed with ANZ",
+     "who": null,
+     "src": "removal",
+     "removed": "2026-08-02",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "savingsOrInvestmentAccounts",
+   "label": "Bank and investment accounts",
+   "one": "account",
+   "many": "accounts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "ANZ — Savings account",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Savings with Commonwealth Bank",
+     "who": null,
+     "src": "added",
+     "date": "2026-08-02",
+     "unsure": false
+    },
+    {
+     "t": "Closed Savings with ANZ",
+     "who": null,
+     "src": "removal",
+     "removed": "2026-08-02",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherAssets",
+   "label": "Other assets",
+   "one": "other asset",
+   "many": "other assets",
+   "count": 2,
+   "others": [],
+   "entries": [
+    {
+     "t": "Superannuation Account held with Australian Super",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Life insurance and TPD with Australian Super",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "gifts",
+   "label": "Gifts",
+   "one": "gift",
+   "many": "gifts",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Foxtel subscription for Electorate Office",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  },
+  {
+   "key": "sponsoredTravelOrHospitality",
+   "label": "Sponsored travel and hospitality",
+   "one": "trip or hospitality",
+   "many": "trips and hospitality",
+   "count": 3,
+   "others": [],
+   "entries": [
+    {
+     "t": "QANTAS - Chairman's Lounge Membership",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Virgin Australia - The Club Membership",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Guest of Cricket Australia to Day 2 two of the Ashes test at Optus Stadium, Perth including function and hospitality.",
+     "who": null,
+     "src": "added",
+     "date": "2025-12-08",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "officeHolderDonating",
+   "label": "Groups they hold office in or donate to",
+   "one": "group",
+   "many": "groups",
+   "count": 6,
+   "others": [],
+   "entries": [
+    {
+     "t": "Liberal Party of Western Australia",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Donation to Nations Church",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Donation to Transform Cambodia",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Donation to Compassion Australia",
+     "who": null,
+     "src": "statement"
+    },
+    {
+     "t": "Sponsored the Byford Christmas Carols",
+     "who": null,
+     "src": "added",
+     "date": "2025-12-08",
+     "unsure": false
+    },
+    {
+     "t": "Salvation Army",
+     "who": null,
+     "src": "added",
+     "date": "2025-12-08",
+     "unsure": false
+    }
+   ]
+  },
+  {
+   "key": "otherInterest",
+   "label": "Other interests",
+   "one": "other interest",
+   "many": "other interests",
+   "count": 1,
+   "others": [],
+   "entries": [
+    {
+     "t": "Perth airport parking pass",
+     "who": null,
+     "src": "statement"
+    }
+   ]
+  }
+ ]
+}
