@@ -216,6 +216,21 @@ function PayDetail({ p }: { p: Person }) {
   );
 }
 
+/** Plain names for IPEA's top-level categories, worded from IPEA's own explanatory notes
+ *  (https://www.ipea.gov.au/node/102297). The IPEA name is always shown underneath. */
+const SPEND_PLAIN: Record<string, string> = {
+  "Scheduled Commercial Transport": "Flights, trains, buses and ferries",
+  "Unscheduled Commercial Transport": "Taxis, hire cars and charters",
+  "Other Car Costs": "Government cars and parking",
+  "Travel Allowance": "Allowance for nights away",
+  "International Travel": "Overseas trips",
+  "Office Facilities": "Office premises",
+  "Office Administration": "Office running costs",
+  "Telecommunications": "Phone and internet",
+  "Family or Nominee Travel": "Family travel",
+  "Employee Travel": "Staff travel",
+};
+
 function SpendDetail({ p }: { p: Person }) {
   const qs = p.expenses.quarters;
   if (!qs.length) return <p className="text-muted">No spending reported for this person in the last four quarters IPEA has published. <Src href={SITE.meta.ipeaPage} label="IPEA" /></p>;
@@ -231,18 +246,26 @@ function SpendDetail({ p }: { p: Person }) {
             <summary className="cursor-pointer list-none">
               <div className="flex items-center justify-between gap-2 text-sm">
                 <span>{quarterLabel(q.q)}</span>
-                <span className="flex items-center gap-1">
-                  <span className="font-semibold">{money(q.total)}<Src href={f?.file} label="data file" /></span>
-                  <ChevronDown className="size-4 shrink-0 text-subtle transition group-open/q:rotate-180" />
-                </span>
+                <span className="font-semibold">{money(q.total)}<Src href={f?.file} label="data file" /></span>
               </div>
               <div className="mt-1 h-2.5 rounded-full bg-bg-elevated">
                 <div className="h-2.5 rounded-full bg-primary" style={{ width: `${Math.max(2, (q.total / max) * 100)}%` }} />
               </div>
+              <span className="mt-1 inline-flex items-center gap-1 text-sm font-medium text-primary">
+                <span className="group-open/q:hidden">Show breakdown</span>
+                <span className="hidden group-open/q:inline">Hide</span>
+                <ChevronDown className="size-4 shrink-0 transition group-open/q:rotate-180" />
+              </span>
             </summary>
             <div className="mt-2 rounded-md bg-bg-elevated px-3 py-2 text-sm">
               {cats.map(([c, v]) => (
-                <div key={c} className="flex justify-between py-0.5"><span>{c}</span><span>{money(v)}</span></div>
+                <div key={c} className="flex items-start justify-between gap-3 py-1">
+                  <span>
+                    <span className="block">{SPEND_PLAIN[c] ?? c}</span>
+                    {SPEND_PLAIN[c] && <span className="block text-xs text-subtle">IPEA: {c}</span>}
+                  </span>
+                  <span className="shrink-0">{money(v)}</span>
+                </div>
               ))}
               {q.repaid > 0 && <div className="flex justify-between py-0.5 text-ok"><span>Paid back</span><span>{money(q.repaid)}</span></div>}
             </div>
